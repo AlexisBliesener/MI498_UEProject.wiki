@@ -2,7 +2,7 @@
 - [[Onboarding]]
 - [[How-To-Markdown]]
 - [Org-Chart](https://www.canva.com/design/DAG-Q_H53kY/wSjTGjO4aSEqfjzir4r7aw/edit?utm_content=DAG-Q_H53kY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
-- [[Capacity]]
+- [Capacity](https://docs.google.com/spreadsheets/d/1PjOKKvoBMAUSc57elyWoV5I5Wh5AvZTtBP-l0ulq6Mg/edit?usp=sharing)
 
 ## Design
 
