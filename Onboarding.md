@@ -8,7 +8,7 @@ This is a large topic, so a separate wiki page has been created specifically for
 [[Git-Use]]
 
 ## Standup
-Standup is required Monday through Friday; weekends are optional. Each morning, a thread will be created and everyone will be pinged to post their standup. In that thread, you should include what you worked on the previous day, what you plan to work on today, and whether you have any questions, need assistance, or are facing any challenges. Standup replaces the need for more frequent meetings.
+Standup is required Monday through Friday, weekends are optional. Each morning, a thread will be created and everyone will be pinged to post their standup. In that thread, you should include what you worked on the previous day, what you plan to work on today, and whether you have any questions, need assistance, or are facing any challenges. Standup replaces the need for more frequent meetings.
 
 ## Hours and Tasks
 All members are required to commit at least 7 hours per week outside of class to completing tasks. Since this is a 3-credit course, with an expected 3–4 hours of work per credit hour, 7 hours outside of class is a reasonable minimum. Many people may choose to commit more time. Please message Alexis at least one day before sprint tasks are created if you need to adjust your hours.
