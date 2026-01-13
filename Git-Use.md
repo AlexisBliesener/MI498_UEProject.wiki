@@ -16,7 +16,7 @@ Following this workflow ensures that:
 4. [**How to request a review**](#Requesting-a-Review)
 5. [**How and when your work gets merged into `main`**](#Merging-into-Main)
 
-You should never work directly on the `main` branch. Always use a separate branch for your features, fixes, or tasks.
+You should never work directly on the `main` branch. Always use a separate branch for your tasks.
 
 By following this process, we keep the codebase organized, reduce merge conflicts, and maintain high code quality across the project.
 
@@ -27,7 +27,7 @@ By following this process, we keep the codebase organized, reduce merge conflict
    - Click Fetch origin, then Pull to get the latest changes.
 2. Go to the branch dropdown and select New branch.
 3. Name your branch following our branch naming conventions.
-   - start with the name of your team (production, programming, art, audio, design)
+   - start with the name of your team (programming, art, etc)
    - add a /
    - add the name of what you are working on
    - use _ instead of spaces
@@ -61,7 +61,7 @@ Rebase frequently to avoid large merge conflicts later on:
 ### Opening a Pull Request (PR)
 
 When your changes are complete and tested:
-1. Go to the Code tab in GitHub, then open the Branches view.
+1. Go to the Code tab in Github Repo, then click the Branches button.
 2. Find your branch and click it.
 3. Click the Contribute button, then choose Open pull request.
 4. Fill out the pull request template thoroughly.
@@ -73,6 +73,7 @@ When your changes are complete and tested:
 
 After opening your PR:
 1. Notify your lead in the #request-review channel on Discord.
+2. To do so make a thread with a link to your pull request in it and a ping to your lead.
 2. Your lead will review your code as soon as they're able.
 
 --- 
