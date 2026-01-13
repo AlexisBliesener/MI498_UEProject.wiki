@@ -3,6 +3,11 @@
 ## Annoucements
 All announcements will be made in the announcements channel on Discord. Any important information or reminders will be posted there. Additionally, extra meetings will be announced in the additional-meeting-announcements channel.
 
+## Documentation
+All documentation should be written in, or linked to, this wiki. All text-based documents should be written directly in Markdown. If you are unfamiliar with Markdown, here is a how-to guide: [[How-To-Markdown]].
+
+For other types of documentation (such as spreadsheets), feel free to create them elsewhere and then link the document in the appropriate location within the wiki.
+
 ## Github usage 
 This is a large topic, so a separate wiki page has been created specifically for it. You can read more here:
 [[Git-Use]]
