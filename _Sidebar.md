@@ -6,7 +6,8 @@
 - [Capacity](https://docs.google.com/spreadsheets/d/1PjOKKvoBMAUSc57elyWoV5I5Wh5AvZTtBP-l0ulq6Mg/edit?usp=sharing)
 
 ## Design
-- [Brain-Storm](https://docs.google.com/document/d/1L6GyC4gWGQ7-2VRa7sa5LUiUgOxnHIgg1LJ1gzJPoQA/edit?usp=sharing)
+- [Brain Storm](https://docs.google.com/document/d/1L6GyC4gWGQ7-2VRa7sa5LUiUgOxnHIgg1LJ1gzJPoQA/edit?usp=sharing)
+- [High Concept](https://docs.google.com/document/d/1y7TXF8hWoRVUnCY0O7IiF8TwYakI8iQo/edit?usp=sharing&ouid=100497716124256357058&rtpof=true&sd=true)
 
 ## UI
 
