@@ -3,9 +3,9 @@
 
 ## Agenda
 1. Explain project workflows
-  - Go over [[Onboarding]]
+    - Go over [[Onboarding]]
 2. Continue brainstorm
-  - [[Brain-Storm]]
+    - [Brain Storm](https://github.com/AlexisBliesener/MI498_UEProject/wiki/Onboarding)
 
 ## Goals
-1. Decided on a game idea
+1. Decide on a game idea
