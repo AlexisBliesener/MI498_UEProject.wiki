@@ -5,6 +5,7 @@
 - [Capacity](https://docs.google.com/spreadsheets/d/1PjOKKvoBMAUSc57elyWoV5I5Wh5AvZTtBP-l0ulq6Mg/edit?usp=sharing)
 
 ## Design
+- [Brain-Storm](https://docs.google.com/document/d/1L6GyC4gWGQ7-2VRa7sa5LUiUgOxnHIgg1LJ1gzJPoQA/edit?usp=sharing)
 
 ## UI
 
