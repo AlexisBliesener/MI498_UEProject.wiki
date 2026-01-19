@@ -27,3 +27,8 @@ Your tasks for the sprint will be assigned by Wednesday morning at the latest. Y
 All of your tasks will list you as the assignee, which you can see in the top-right corner of each card. To view more details, click the card title to open it. In this view, you will see the task description, success criteria, and any additional notes. On the side, you will also see the estimated number of hours the task is expected to take, a place to log your hours, the sprint the task is due in, and its priority.
 
 Work on higher-priority tasks first. When working on a task, make sure to log your hours and move your card into the In Progress section of the project board. Once your task is completely finished, follow the review step outlined in the [[Git-Use]] document.
+
+# Artist Only
+When implementing your work into the game the requirements are as follow:
+  - Place art into the correct folder
+  - Place art into your own testing scene called <YourName>_Testing
