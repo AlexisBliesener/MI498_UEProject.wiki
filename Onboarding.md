@@ -31,4 +31,4 @@ Work on higher-priority tasks first. When working on a task, make sure to log yo
 ## Artist Only
 When implementing your work into the game the requirements are as follow:
   - Place art into the correct folder
-  - Place art into your own testing scene called YourName_Testing
+  - Place art into your own testing scene called (YourName)_Testing
