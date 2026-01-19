@@ -7,8 +7,9 @@
     - Understand team composition, show [Org Chart](https://www.canva.com/design/DAG-Q_H53kY/wSjTGjO4aSEqfjzir4r7aw/edit?utm_content=DAG-Q_H53kY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 2. Further game explaination
     - Show [High Concept](https://docs.google.com/document/d/1y7TXF8hWoRVUnCY0O7IiF8TwYakI8iQo/edit?usp=sharing&ouid=100497716124256357058&rtpof=true&sd=true)
-2. Show current art progress
+3. Show current art progress
     - Show [Mood Board](https://www.figma.com/design/HEsLruxJywGeHJHkK9hiVX/498?node-id=0-1&p=f)
+4. Questions
 
 ## Goals
 1. Ensure to cover the following (Project workflows)
