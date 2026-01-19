@@ -19,7 +19,7 @@ Standup is required Monday through Friday, weekends are optional. Each morning, 
 All members are required to commit at least 7 hours per week outside of class to completing tasks. Since this is a 3-credit course, with an expected 3–4 hours of work per credit hour, 7 hours outside of class is a reasonable minimum. Many people may choose to commit more time. Please message Alexis at least one day before sprint tasks are created if you need to adjust your hours.
 
 ## Sprints
-We will be running weekly sprints from Thursday to Thursday. Tasks will be due Tuesday night, leaving Wednesday for reviews by leads and any necessary changes. All tasks must be 100% complete by Wednesday at 11:59 PM to ensure there is time to make a build before class the following morning. New sprint tasks will be assigned Wednesday morning, allowing team members to start early if reviews are completed quickly.
+We will be running weekly sprints from Wednesday to Thursday. Tasks will be due Tuesday night, leaving Wednesday for reviews by leads and any necessary changes. All tasks must be 100% complete by Wednesday at 11:59 PM to ensure there is time to make a build before class the following morning. New sprint tasks will be assigned Wednesday morning, allowing team members to start early if reviews are completed quickly.
 
 ## Tasks
 Your tasks for the sprint will be assigned by Wednesday morning at the latest. You will find them on the GitHub project boards linked to this repository. You can access these by clicking the Projects tab at the top of the repository and then viewing any board relevant to you.
