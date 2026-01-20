@@ -2,7 +2,7 @@
 
 - All in-person members present for meeting
 - Shared log-line, feature brainstorms, mood-boards, our initial timelines and org charts
-- Different mechanics described include environments, missions, gameplay & mechanics, progression, enemies, combat
+  - Different mechanics described include environments, missions, gameplay & mechanics, progression, enemies, combat
 - Themed presentations helps with professionalism and a good idea of where to go, can be reused later
 - Ship vs. Ship? - mostly up-top on deck
 - Combat is moment to moment, looting in between enemies
