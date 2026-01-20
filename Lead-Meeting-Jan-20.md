@@ -4,7 +4,7 @@
 ## Agenda
 1. Project Concerns / Comments
 2. Sprint 1 Task assignment
-3. Artist responsiblities distribution
+3. Artist responsiblities distribution (zoie only)
 
 ## Goals
 1. Remove potential game issues early
