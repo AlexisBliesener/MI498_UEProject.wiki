@@ -1,0 +1,26 @@
+1/20/2026 Meeting with Brian and Ricardo for Ideation
+
+- All in-person members present for meeting
+- Shared log-line, feature brainstorms, mood-boards, our initial timelines and org charts
+- Different mechanics described include environments, missions, gameplay & mechanics, progression, enemies, combat
+- Themed presentations helps with professionalism and a good idea of where to go, can be reused later
+- Ship vs. Ship? - mostly up-top on deck
+- Combat is moment to moment, looting in between enemies
+- Ricardo likes the idea!
+- Likes the idea of going from ship to ship
+- Do research for visual unity, especially in relation to steampunk. Show that things are being powered or have different explanations, and make sure we do the proper research. 
+- Make sure things are connected visually.
+- Ricardo likes the presentation, and shows a clear horizon.
+- Halo is a potentially strange target on the mood-board, mostly representative of Bungie, making sure to stay thematic and in the right areas for inspiration.
+- Dishonored for reference?
+- An email to Bungie has been sent, we have not gotten a response yet.
+- The game will live and die based on the player controller and how the weapons feel: MAKE SURE TO GET THESE DOWN QUICK!
+- Camera isn’t as much of a consideration in first-person, but still something to explore. Break out for cutscenes? Different actions?
+- Consider the lore of the world, urged not to go deep into lore and storytelling in the game, but give some motivation for the player that’s tight enough to fit into this small game.
+- Ship piloting is not planned at this time, but far off could be considered for extra stuff.
+- Maybe a cutscene of the ship’s colliding or dropping you off at the start of levels.
+- Think about what kind of atmosphere we want, such as lights and atmosphere. Blue skies, nighttime, thunderstorms, etc.? Varied weather, depending on level?
+- Unreal will take care of atmospheric stuff once we set it, but need to make sure to set it up.
+- Try to get industry partner meetings as soon as possible, and present ideas to run them by them and listen to potential feedback, listen to feedback from everywhere available, including other instructors and students.
+- Looking for music composition, hopefully will be close to getting something sometime soon.
+- For future meetings: Come in with a plan, especially in relation to who is the guest of the day, and try to ask questions around what their expertise would be.
