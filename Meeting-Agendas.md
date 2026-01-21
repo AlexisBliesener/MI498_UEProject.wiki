@@ -1,3 +1,5 @@
+[[In-Class Jan 22]]
+
 [[Lead Meeting Jan 20]]
 
 [[Outsourced Artists Onboarding Jan 20]]
