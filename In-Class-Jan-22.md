@@ -3,9 +3,12 @@
 
 ## Agenda
 1. Get Unreal Set up
-2. Work time!
+2. Design Questions
+3. Work time!
 
 ## Goals
 1. Everyone can open the project
+2. Answer design questions, get base design docs covering these issues.
 
 ## Notes
+[In Class Jan 22]
