@@ -20,5 +20,6 @@
 
 ## Art
 - [Mood Board](https://www.figma.com/design/HEsLruxJywGeHJHkK9hiVX/498?node-id=0-1&p=f)
+- [[Color Palette]]
 
 ## Audio
