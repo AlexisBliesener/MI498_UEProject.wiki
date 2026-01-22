@@ -11,4 +11,4 @@
 2. Answer design questions, get base design docs covering these issues.
 
 ## Notes
-[In Class Jan 22]
+[[In-Class Jan 22]]
