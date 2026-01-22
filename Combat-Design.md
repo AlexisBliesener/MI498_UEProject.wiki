@@ -2,12 +2,12 @@
 
 This includes Weapons, enemies, certain interactables, moment to moment gameplay.
 
-##WEAPONS
+## WEAPONS
 - Can switch between weapons at will (mouse scroll wheel) + Numbers (1,2,3)
 - All have infinite ammunition, but Harpoon Gun and Blunderbuss need to reload (uses R button)
 - Each weapon has a specific action with each mouse button (abbreviated as LMB and RMB)
 
-###Harpoon Gun
+### Harpoon Gun
 Best at long range and large movements
 LMB: Shoot harpoon, after shooting holding this button reels in the player to the object
 - Single shot, long reload that despawns previous harpoon
@@ -22,7 +22,7 @@ RMB: Hold to aim down sights
 Pros: High damage and range, best movement
 Cons: Hardest to hit moving target with, slow to fire, having harpoon out limits other movement
 
-###Blunderbuss
+### Blunderbuss
 Medium range with bullet spread, comfortable generalist weapon
 LMB: Shoot shotgun blast
 - Decent area damage, multiple projectiles with their own low damage that spread in a predictable pattern OR one blast with damage falloff
@@ -38,7 +38,7 @@ RMB: Shoots BOTH shots
 Pros: Highest burst DPS, can hit multiple enemies, vertical movement, two shots
 Cons: Recoil messes with vision, long reload time, short range of best damage, can miss some spread shots
 
-###Sword
+### Sword
 Short range fast attack, doesn’t have to reload and deals consistent DPS
 LMB: Hold to slash repeatedly with sword
 - Low damage but can swing really quickly
