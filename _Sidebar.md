@@ -10,7 +10,7 @@
 - [Brain Storm](https://docs.google.com/document/d/1L6GyC4gWGQ7-2VRa7sa5LUiUgOxnHIgg1LJ1gzJPoQA/edit?usp=sharing)
 - [High Concept](https://docs.google.com/document/d/1y7TXF8hWoRVUnCY0O7IiF8TwYakI8iQo/edit?usp=sharing&ouid=100497716124256357058&rtpof=true&sd=true)
 - [Design-Pillars](Design-Pillars)
-- Combat Design](Combat-Design)
+- [Combat Design](Combat-Design)
 
 ## UI
 
