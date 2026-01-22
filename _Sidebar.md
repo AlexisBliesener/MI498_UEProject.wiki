@@ -11,6 +11,7 @@
 - [High Concept](https://docs.google.com/document/d/1y7TXF8hWoRVUnCY0O7IiF8TwYakI8iQo/edit?usp=sharing&ouid=100497716124256357058&rtpof=true&sd=true)
 - [Design-Pillars](Design-Pillars)
 - [Combat Design](Combat-Design)
+- [Player Design](Player-Design)
 
 ## UI
 
