@@ -12,6 +12,7 @@
 - [Design-Pillars](Design-Pillars)
 - [Combat Design](Combat-Design)
 - [Player Design](Player-Design)
+- [Narrative](Narrative-Landing)
 
 ## UI
 
