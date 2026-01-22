@@ -36,3 +36,75 @@
   - A limited number of hits?
 - Will the player have multiple lives?
 - Should fall damage be included?
+
+
+# Decisions
+
+couple different sizes of ships
+outer ships should be smaller than the main one
+
+
+some objects in captians
+ - in the back of the ship
+ - wheel on top of this
+ - start at the front of the ship 
+ - used in heist and escape mision
+perhaps just a desk and chair
+
+deck stuctures/obstacles:
+ - only door is for the interactable areas
+ - going down into the ship is covered
+ - exploding barrels
+ - cannons
+ - moving platforms
+ - levers 
+   - doors
+   - moving platforms
+ - crows nest/mast/sails
+ - crates
+ - railings
+ - ladder/stairs
+ - gears
+ - steering wheel
+ - flags
+ - torches/lamps
+
+Time of day:
+ - dusk
+
+Cannon System:
+ - Fixed point A to point B
+ - Can use weapons in flight, physics based
+
+Harpoon gun:
+ - hold to pull in
+ - dont hold to swing
+ - let go to fall
+
+Weapons and Ammon:
+ - Infinite mags
+ - limited ammo
+ - auto reload and manual reload - blunderbuss
+ - manual reload - harpoon gun
+ - reload all at once
+ - all weapons can have
+
+combat incentives:
+ - missions
+ - or score
+
+Movement balance:
+ - 2-3 seconds reload for blunderbuss
+ - 2 shots for the blunderbuss
+ - one button one shot
+ - second button both at once
+ - harpoon gun one button to fire one to aim
+ - Sword dash 1 sec reload
+ - sword one button attack one button dash
+
+Player health:
+ - One life
+ - drops from enemies
+ - health bar
+ - no fall damage
+
