@@ -3,4 +3,4 @@ Steampunk Skyways, Sky-high Brigands, Blasting Brigands, Sky-high Scallywags, Sk
 
 ## Log Line: 
 
-Sky-high Scallywags is a first-person shooter where the player will jump, swing, and blast their way across enemy ships in the sky in order to take down their enemies and steal anything not bolted down. Machinery has brought the seven seas to the clouds, and it’s your job to plunder as much as possible from the other residents of the sky.
+Skybooter is a first-person shooter where the player will jump, swing, and blast their way across enemy ships in the sky in order to take down their enemies and steal anything not bolted down. Machinery has brought the seven seas to the clouds, and it’s your job to plunder as much as possible from the other residents of the sky.
