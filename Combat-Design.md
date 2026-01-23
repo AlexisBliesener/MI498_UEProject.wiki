@@ -50,3 +50,10 @@ Short range fast attack, doesn’t have to reload and deals consistent DPS
   - 1 second cooldown
 - Pros: Simple to understand, consistent DPS, freedom of movement
 - Cons: Short range, low single hit damage, can’t move super far
+
+## GAME LOOPS
+<img width="800" height="600" alt="Short_Game_Loop" src="https://github.com/user-attachments/assets/172a996e-33ad-4842-a741-0a07dc99a675" />
+<img width="800" height="600" alt="Mid_Game_Loop" src="https://github.com/user-attachments/assets/ea7bfe47-7f38-43f5-8332-3c4c1c45b498" />
+<img width="800" height="600" alt="Heist_Game_Loop" src="https://github.com/user-attachments/assets/97216620-d60b-40a6-9703-bfdb4ec0ed2e" />
+<img width="800" height="600" alt="Headhunt_Game_Loop" src="https://github.com/user-attachments/assets/fecd98da-3927-4801-9234-85bfbac2d7dd" />
+<img width="800" height="600" alt="Bomb_Game_Loop" src="https://github.com/user-attachments/assets/08ab8b1f-f098-4762-b2f9-00ab4395f81c" />
