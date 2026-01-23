@@ -52,8 +52,8 @@ Short range fast attack, doesn’t have to reload and deals consistent DPS
 - Cons: Short range, low single hit damage, can’t move super far
 
 ## GAME LOOPS
-<img width="800" height="600" alt="Short_Game_Loop" src="https://github.com/user-attachments/assets/172a996e-33ad-4842-a741-0a07dc99a675" />
-<img width="800" height="600" alt="Mid_Game_Loop" src="https://github.com/user-attachments/assets/ea7bfe47-7f38-43f5-8332-3c4c1c45b498" />
-<img width="800" height="600" alt="Heist_Game_Loop" src="https://github.com/user-attachments/assets/97216620-d60b-40a6-9703-bfdb4ec0ed2e" />
-<img width="800" height="600" alt="Headhunt_Game_Loop" src="https://github.com/user-attachments/assets/fecd98da-3927-4801-9234-85bfbac2d7dd" />
-<img width="800" height="600" alt="Bomb_Game_Loop" src="https://github.com/user-attachments/assets/08ab8b1f-f098-4762-b2f9-00ab4395f81c" />
+![ShortGameLoop](https://github.com/user-attachments/assets/3e01f99e-048f-49fd-992f-5f8a09df54d9)
+![ExplorationGameLoop](https://github.com/user-attachments/assets/4604eea3-ba05-4e84-bdb1-cb4a0b61b279)
+![HeistGameLoop](https://github.com/user-attachments/assets/603a0d7b-d4b3-457b-8944-4ba20f784e5b)
+![HeadhuntGameLoop](https://github.com/user-attachments/assets/2e92b562-5556-40e4-ba3e-43a246ed94db)
+![BombGameLoop](https://github.com/user-attachments/assets/554857b3-d344-45e2-9b28-338243b0991b)
