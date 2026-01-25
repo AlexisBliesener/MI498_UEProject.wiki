@@ -1,3 +1,5 @@
 [[Player Controller]]
 
 [[Blunderbuss]]
+
+[[Sword]]
