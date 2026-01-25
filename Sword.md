@@ -2,7 +2,7 @@
 The sword is the one the weapons the player can use. Created based on [[Combat Design]].
 
 ## How to Edit
-The sword blue print is located in the Weapons folder and is called BP_Sword.
+The sword blueprint is located in the Weapons folder and is called BP_Sword.
 
 ## Variables
 ### Sword
