@@ -1,6 +1,6 @@
 # Bungie Meet and Greet
 
-## Speaker Backgrounds
+## Backgrounds
 
 - **Xavier**
   - Graduated from Michigan State University in 2014
