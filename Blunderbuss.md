@@ -2,7 +2,7 @@
 Blunderbuss is the one the weapons the player can use. Created based on [[Combat Design]].
 
 ## How to Edit
-The blunderbuss blue print is located in the Weapons folder and is called BP_Blunderbuss.
+The blunderbuss blueprint is located in the Weapons folder and is called BP_Blunderbuss.
 
 ## Variables
 ### Blunderbuss
