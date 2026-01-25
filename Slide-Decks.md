@@ -1,4 +1,6 @@
-[Milestone 1 Pitch](https://www.canva.com/design/DAG_P4JZ53g/0tLG9jjJ5K-jhAyrkElw_g/edit?utm_content=DAG_P4JZ53g&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+[Game Design Checkin Jan 27](https://www.canva.com/design/DAG_YQbXMuA/fmZL2sKactbilb3vfGK_7g/edit?utm_content=DAG_YQbXMuA&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
+[Milestone 1 Pitch Jan 29](https://www.canva.com/design/DAG_P4JZ53g/0tLG9jjJ5K-jhAyrkElw_g/edit?utm_content=DAG_P4JZ53g&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 [Bungie Meet and Greet Jan 22](https://www.canva.com/design/DAG_GwzOLb4/WxTXPgG-CXtAb50LrY24uA/edit?utm_content=DAG_GwzOLb4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
