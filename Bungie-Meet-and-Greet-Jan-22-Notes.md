@@ -1,4 +1,4 @@
-# Bungie Guest Speaker Notes
+# Bungie Meet and Greet
 
 ## Speaker Backgrounds
 
