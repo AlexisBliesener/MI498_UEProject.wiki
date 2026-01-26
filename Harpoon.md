@@ -1,5 +1,5 @@
 # Overview
-The harpoon is the projectile from the harpoon gun. 
+The harpoon is the projectile from the [[Harpoon Gun]].
 
 ## How to Edit
 The harpoon blueprint is located in the Weapons folder and is called BP_Harpoon.
