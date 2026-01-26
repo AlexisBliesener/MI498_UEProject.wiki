@@ -3,3 +3,5 @@
 [[Blunderbuss]]
 
 [[Sword]]
+
+[[Harpoon Gun]]
