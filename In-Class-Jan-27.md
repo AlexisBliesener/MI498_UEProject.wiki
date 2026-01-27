@@ -12,6 +12,8 @@
 
 ## Notes
 
+[[In-Class Notes Jan 27]]
+
 - Weapons will of course be shown during the gameplay
 - Can you harpoon onto anything? Yes.
 - Show the perspective of the game before the abilities, so to set the stage of how things will work. Show what the player sees before what they're doing.
