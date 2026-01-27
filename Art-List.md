@@ -1,10 +1,11 @@
 Ship modular kit
 * Floors/Wood Panels
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
-* Walls & Barrier
-  - [ ] Model
+* Walls Barrier
+  - [x] Model
   - [ ] Texture
+
 * Railings
   - [ ] Model
   - [ ] Texture
