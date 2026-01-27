@@ -19,4 +19,8 @@ The backbone of any good crew, this random scallywag comes equipped with a flask
 
 - Bombardier
 
+The light-footed lookouts of the enemy ships may not capable enough to spot your ship incoming, but they sure can swing on a rope. These tricky bombers will swing from side to side in the canopy of rigging and sails, cackling madly as they launch bombs from above at your silly head. Their laughter does leave them open to a good shot every few seconds though, so take advantage of their inability to have a sense of self-worth.
+
 - Brute/Muscle
+
+Any ship won't get far without some decent muscle in their crew, and these large hunks of sailors prove their worth. What they don't know in weapons skills, they make up for with a few guns of their own, strapped with tattoos and plenty of attitude. Make sure to keep these ones tied up, either on the deck or off the rails. get close though... and you'll be seeing anchors in your vision long before you even best one of them in an arm wrestling contest.
