@@ -136,7 +136,7 @@
 
 ## 11. Audio & Music
 
-- Brian reached out to a composer (Trey, Bungie composer).
+- Brian reached out to a composer (Trey, Bungie composer from last year).
 
   - No response yet.
 - 3–4 other composers have expressed interest.
