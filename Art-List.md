@@ -5,7 +5,9 @@ Ship modular kit
 * Walls Barrier
   - [x] Model
   - [ ] Texture
-
+* Barrier
+  - [ ] Model
+  - [ ] Texture
 * Railings
   - [ ] Model
   - [ ] Texture
@@ -71,13 +73,14 @@ Decor/Interactables
 
 Player
 * Player model (and weapon arm base)
-  - [ ] Model
+  - [x] Model low poly
+  - [ ] Model high poly
   - [ ] Texture
 * Harpoon gun
   - [ ] Model
   - [ ] Texture
 * Blunderbuss
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 * Sword
   - [ ] Model
@@ -85,13 +88,16 @@ Player
 
 Enemies 
 * Average guy model
-  - [ ] Model
+  - [ ] Model low poly
+  - [ ] Model high poly
   - [ ] Texture
 * Swinging guy model
-  - [ ] Model
+  - [ ] Model low poly
+  - [ ] Model high poly
   - [ ] Texture
 * Brute model
-  - [ ] Model
+  - [ ] Model low poly
+  - [ ] Model high poly
   - [ ] Texture
 * Pistol (for average guy)
   - [ ] Model
