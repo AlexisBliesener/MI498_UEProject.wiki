@@ -1,5 +1,5 @@
 ## Player Character
-Name: Skye Saoirse / Captain Saoirse
+Name: Saoirse Skye / Captain Skye
 - Skye, literally meaning sky, in English 
 - Saoirse is Irish for 'freedom'
 
