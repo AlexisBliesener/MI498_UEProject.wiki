@@ -38,7 +38,7 @@ Ship modular kit
 
 Decor/Interactables
 * Cannons
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 * Moving Platforms
   - [ ] Model
@@ -59,7 +59,7 @@ Decor/Interactables
   - [ ] Model
   - [ ] Texture
 * Exploding Barrel
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 * Crates
   - [ ] Model
