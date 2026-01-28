@@ -1,8 +1,8 @@
 Ship modular kit
-* Floors/Wood Panels
+* Floors/Wood Panels 8x8 meters
   - [x] Model
   - [ ] Texture
-* Walls Barrier
+* Walls Barrier 8x8 meters
   - [x] Model
   - [ ] Texture
 * Barrier
