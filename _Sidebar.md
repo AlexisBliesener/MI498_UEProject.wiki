@@ -26,6 +26,7 @@
 - [Mood Board](https://www.figma.com/design/HEsLruxJywGeHJHkK9hiVX/498?node-id=0-1&p=f)
 - [[Color Palette]]
 - [[Art List]]
+- [[Concept Art]]
 
 ## Audio
 - [Mood Board](https://docs.google.com/presentation/d/1g4KEWn5bKhqaVjOPa7SbPhNZoVN3KfQHjfFEcU6YXJM/edit?usp=sharing)
