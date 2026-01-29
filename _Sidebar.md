@@ -15,6 +15,7 @@
 - [Player Design](Player-Design)
 - [Narrative](Narrative-Landing)
 - [Level-Design](Level-Design)
+- [Interactables](Interactable-Objects)
 
 ## UI
 - [Design](https://www.figma.com/design/wvsGarY5TpgROLMWgNx0oX/Alexander-Durand-Hollis-s-team-library?node-id=3313-2&p=f)
