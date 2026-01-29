@@ -1,3 +1,5 @@
+[[In-Class Jan 29]]
+
 [[In-Class Jan 27]]
 
 [[Bungie Meet and Greet Jan 22]]
