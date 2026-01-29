@@ -40,6 +40,9 @@ Decor/Interactables
 * Cannons
   - [x] Model
   - [ ] Texture
+* Cannon Balls
+  - [ ] Model
+  - [ ] Texture
 * Moving Platforms
   - [ ] Model
   - [ ] Texture
@@ -55,19 +58,70 @@ Decor/Interactables
 * Keys
   - [ ] Model
   - [ ] Texture
-* Loot / treasure chest
+* Treasure chest
+  - [ ] Model
+  - [ ] Texture
+* Piles of loot / gear
   - [ ] Model
   - [ ] Texture
 * Exploding Barrel
   - [x] Model
   - [ ] Texture
-* Crates
+* Barrel Stand
+  - [ ] Model
+  - [ ] Texture
+* Anchor
+  - [ ] Model
+  - [ ] Texture
+* Rope Pile
+  - [ ] Model
+  - [ ] Texture
+* Rope Ratlines
+  - [ ] Model
+  - [ ] Texture
+* Chains
+  - [ ] Model
+  - [ ] Texture
+* Crates & Open top Crates
   - [ ] Model
   - [ ] Texture
 * Pirate flags
   - [ ] Model
   - [ ] Texture
 * Lighting (lamps/torches)
+  - [ ] Model
+  - [ ] Texture
+* Bottles (yellow light)
+  - [ ] Model
+  - [ ] Texture
+* Telescope (yellow light)
+  - [ ] Model
+  - [ ] Texture
+* Map (yellow light)
+  - [ ] Model
+  - [ ] Texture
+* Table (yellow light)
+  - [ ] Model
+  - [ ] Texture
+* Chair (yellow light)
+  - [ ] Model
+  - [ ] Texture
+* Stool (yellow light)
+  - [ ] Model
+  - [ ] Texture
+* Candles (yellow light)
+  - [ ] Model
+  - [ ] Texture
+* Buckets (yellow light)
+  - [ ] Model
+  - [ ] Texture
+* Sack Bags (yellow light)
+  - [ ] Model
+  - [ ] Texture
+* Wood Plank (yellow light)
+  - [ ] Model
+  - [ ] Texture
+* Wood Pallets (yellow light)
   - [ ] Model
   - [ ] Texture
 
