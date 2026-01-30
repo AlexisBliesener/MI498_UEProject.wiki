@@ -1,3 +1,5 @@
+[[Bungie Weekly Meeting Jan 29]]
+
 [[In-Class Jan 29]]
 
 [[In-Class Jan 27]]
