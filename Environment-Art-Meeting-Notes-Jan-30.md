@@ -1,0 +1,7 @@
+- 8x8 meters for scale of wall and floors 
+- Walls will be captains quarters walls
+- Floors are for the deck
+- Bungie wanted something in the game to the realistic style
+  - The cannon will be this object
+  - Kristina thinks they probably do want texturing
+  - Once the cannon is done we will decide if we need the texture or not to achieve this
