@@ -27,7 +27,7 @@ This page will have specifics on everything the player will be able to interact 
 
 ## The Treasure
 - Mission item for Heist
-- Comically large golden pocket watch?
+- Huge fancy treasure chest!
 - E to pick up
 
 ## Levers
