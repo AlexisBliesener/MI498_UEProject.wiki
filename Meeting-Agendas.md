@@ -1,3 +1,5 @@
+[[Environment Art Meeting Jan 30]]
+
 [[Bungie Weekly Meeting Jan 29]]
 
 [[In-Class Jan 29]]
