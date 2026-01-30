@@ -45,7 +45,7 @@ This page will have specifics on everything the player will be able to interact 
 ## Explosive Barrels
 - Fun red barrel with skull and crossbones
 - Explosion should defeat all enemies in a radius except for Brute (deals 50% of their HP damage?)
-- Should deal 50% of player's HP in damage
+- Should deal 50% of player's HP in damage and send them FLYING
 - Destroys breakable walls
 - E to pick up and carry around?
 
