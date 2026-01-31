@@ -9,3 +9,5 @@
 [[Enemies]]
 
 [[Cannons]]
+
+[[Moving Platforms and Levers]]
