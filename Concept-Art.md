@@ -14,7 +14,7 @@
 <img alt="MainCharacterConceptArt" src="https://github.com/user-attachments/assets/b08d3236-9e16-40c0-9ff6-5ea5bcb97079" />
 
 # Enemies
-<img width="688" height="385" alt="image" src="https://github.com/user-attachments/assets/55cfe038-7256-4374-a28b-e0f5822d1e8a" />
+<img alt="image" src="https://github.com/user-attachments/assets/55cfe038-7256-4374-a28b-e0f5822d1e8a" />
 
 # Weapons
 <img alt="WeaponConcept" src="https://github.com/user-attachments/assets/694a81bd-07e8-4768-86f9-845400b19d8c" />
