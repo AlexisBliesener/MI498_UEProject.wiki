@@ -8,4 +8,4 @@
 <img width="688" height="385" alt="image" src="https://github.com/user-attachments/assets/55cfe038-7256-4374-a28b-e0f5822d1e8a" />
 
 # Ship Environment
-<img width="1920" height="1080" alt="ShipConcept" src="https://github.com/user-attachments/assets/fe31dbba-0e56-4e11-9124-095c608fd749" />
+<img alt="ShipConcept" src="https://github.com/user-attachments/assets/fe31dbba-0e56-4e11-9124-095c608fd749" />
