@@ -10,7 +10,19 @@ The blunderbuss blueprint is located in the Weapons folder and is called BP_Blun
   - This variable is how much for will be used to launch the player backwards when they fire the weapon off of the ground. 
 - Camera Recoil
   - This variable is how much the camera will pitch upwards when firing. (adding negative pitch moves the camera upwards).
+- Double Shot Damage Multiplier
+  - This variable is a multipler to the base damage that will apply when the player uses the secondary attack.
+- Primary Attack Needed Ammo
+  - How much ammo that the primary attack will use
+- Secondary Attack Needed Ammo
+  - How much ammo that the secondary attack will use
 
 ### Weapon Base
 - Range
    - How far the blunderbuss will fire. No enemy will be detected if further than this range.
+- Damage 
+  - The max amount of damage that the primary attack will do 
+- Max Ammo
+  - The max amount of ammo that the blunderbuss can hold at once
+- Reload Time
+  - How load it takes the blunderbuss to reload
