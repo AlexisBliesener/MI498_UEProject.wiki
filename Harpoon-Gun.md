@@ -10,3 +10,9 @@ Other related variables will be in the [[Harpoon]] blueprint.
 ### Weapon Base
 - Range
    - How far the harpoon will go, if the harpoon has not hit something at this point it will despawn.
+- Damage
+  - NOT WORKING CURRENTLY
+- Max Ammo
+  - NOT WORKING CURRENTLY
+- Reload Time
+  - NOT WORKING CURRENTLY
