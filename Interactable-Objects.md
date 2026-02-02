@@ -54,3 +54,4 @@ This page will have specifics on everything the player will be able to interact 
 - In main ship Captain's Quarters
 - E to activate escape timer and spawn new enemies
 - Alternatively, could be main Captain's desk and we just put the bomb down, cos why would the bomb already be there?
+  - Comment from Tristan: Could be a highlight/ghost image of the bomb planted there before we place the item, then it spawns in with full colors and opacity.
