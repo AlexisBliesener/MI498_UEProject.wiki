@@ -7,8 +7,9 @@
   - Plant the bomb!
     - Likely either within a certain range, or can see the location visibly. The range should be very small, but somewhat obvious, such as either the captain's quarters or up by the steering wheel.
 ## - After planting the bomb
-  - Get to the escape Ship!
-## - If the ship isn't reached within time limit
+  - ~~Get to the escape Ship!~~
   - Get to the escape cannon!
-## - Once within range of the ship to jump or the escape cannon
-  - Escape the Blast! Jump/Fire!
+## - ~~If the ship isn't reached within time limit~~
+  - Get to the escape cannon!
+## - Once within range of ~~the ship to jump or~~ the escape cannon
+  - Escape the Blast! Fire!
