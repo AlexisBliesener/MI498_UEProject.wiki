@@ -6,7 +6,7 @@
 - Cap the player's velocity on tick at some high number. This would also prevent edge cases where physics bugs out and sends the player flying at mach 1000
 - Interpolate the player's FOV based on their current velocity (stationary = 90 degree fov, max (capped) velocity = 110, for example, and change dynamically with velocities in between)
 
-## Bugine Weekly Meeting Concerns:
+## Bungie Weekly Meeting Concerns:
 - Liked using the blunderbuss while grappling, keep this?
 - Replace sword dash cooldown with charge system
 - How to make enemies fun to interact with with the weapons
