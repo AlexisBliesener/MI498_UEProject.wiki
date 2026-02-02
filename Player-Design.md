@@ -3,6 +3,7 @@ This is where we will make decisions on player stats such as movement, health, a
 
 ## Basic Controls
 - W A S D keys: Basic walking
+- Left Shift (hold): Sprint
 - Move Mouse: Turn
 - Space: Jump (should be only slightly than less distance with than sword dash with no iframes)
 - E key: Interact with thing
