@@ -1,4 +1,4 @@
-Questions:
+## Questions:
 - Do we want the vertical standing poles on the ship
 - Moving platforms can launch the player, is this a feature we want, do we see ways we can use this
 - We need to add more verticality to the ship, ideas on how to do this
@@ -6,7 +6,7 @@ Questions:
 - Cap the player's velocity on tick at some high number. This would also prevent edge cases where physics bugs out and sends the player flying at mach 1000
 - Interpolate the player's FOV based on their current velocity (stationary = 90 degree fov, max (capped) velocity = 110, for example, and change dynamically with velocities in between)
 
-Bugine Weekly Meeting Concerns:
+## Bugine Weekly Meeting Concerns:
 - Liked using the blunderbuss while grappling, keep this?
 - Replace sword dash cooldown with charge system
 - How to make enemies fun to interact with with the weapons
@@ -16,7 +16,7 @@ Bugine Weekly Meeting Concerns:
 - Cut sprint? If there is no reason to have it why have it
 - Every challenge needs to lead back to movement, how are we going to do this in each mission
 
-Sprint Milestone feedback:
+## Sprint Milestone feedback:
 - Add in unique air based mechanics or skills?
 - Combat with the grappling hook seems cool but how will this work?
 - Consider switching to thrid person view for grappling or cannon firing
