@@ -12,3 +12,9 @@ The sword blueprint is located in the Weapons folder and is called BP_Sword.
 ### Weapon Base
 - Range
    - How far the sword will attack. No enemy will be detected if further than this range.
+- Damage
+  - How much damage each sword attack will do
+- Max ammo
+  - Ignore for now
+- Reload Time
+  - Ignore for now
