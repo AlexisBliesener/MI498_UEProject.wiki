@@ -28,7 +28,7 @@ In the right-hand side, within the Details panel, you'll find a section near the
 * If this is checked, the velocity of the platform will transfer to the player when the platform stops moving. This can be used to launch the player into the air. _CAUTION:_ This feature is very sensitive. A really fast moving platform will launch the player very, very far!
 
 **"Move Away Curve" (Curve)**
-* A curve that describes the vector interpolation of the platform's location, towards the "Move to Location". See the video for a more detailed explanation, including use cases. _NOTE: Setting this variable is optional. If let unset, the platform's curve will be ease-in-out._
+* A curve that describes the vector interpolation of the platform's location, towards the "Move to Location". See the video for a more detailed explanation, including use cases. _NOTE: Setting this variable is optional. If let unset, the platform's curve will be ease-in-out. Curves can be found in Technical/Curves._
 
 **"Move Back Curve" (Curve)**
-* A curve that describes the vector interpolation of the platform's location, towards the original location. See the video for a more detailed explanation, including use cases. _NOTE: Setting this variable is optional. If let unset, the platform's curve will be ease-in-out._
+* A curve that describes the vector interpolation of the platform's location, towards the original location. See the video for a more detailed explanation, including use cases. _NOTE: Setting this variable is optional. If let unset, the platform's curve will be ease-in-out. Curves can be found in Technical/Curves._
