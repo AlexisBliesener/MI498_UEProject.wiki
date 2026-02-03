@@ -28,12 +28,12 @@ This is where we will make decisions on player stats such as movement, health, a
 ### Cutlass Controls
 - Left Mouse Button: Sword slash
 - Right Mouse Button: Quick dash, half second of iframes and one second cooldown
-- R key: I think it should also be the dash key, idk though
 - Can dash into the air for basically a double jump!
 
 ## Player Health
 - With only 3 enemies, should be designed around their damage
 - Basic enemy should do 10-15% HP
 - Brawler should do 30% HP
-- Explosive Barrels and Swinger bomb should do 50-60% HP
+- Swinger bomb does 40% HP
+- Explosive Barrels should do 60% HP
 - If swinger has a different attack after bombs, should do like 10% HP
