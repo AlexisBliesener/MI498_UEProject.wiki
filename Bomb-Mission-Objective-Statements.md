@@ -1,3 +1,5 @@
+# This needs to be redone with the new mission type in mind
+
 ## - Start mission
   - Board the next ship!
 ## - Once on ship with objective
