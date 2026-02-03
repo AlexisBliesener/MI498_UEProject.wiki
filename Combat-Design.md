@@ -47,7 +47,7 @@ Short range fast attack, doesn’t have to reload and deals consistent DPS
   - Burst movement, moves in the direction that the player is looking
   - Gives about a half-second of invincibility frames while dashing
   - Can be used for high jump/vertical movement but doesn’t get a ton of range
-  - 1 second cooldown
+  - 3 charges that reset upon touching ground
 - Pros: Simple to understand, consistent DPS, freedom of movement
 - Cons: Short range, low single hit damage, can’t move super far
 
