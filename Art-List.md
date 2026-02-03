@@ -127,7 +127,7 @@ Decor/Interactables
 
 Player
 * Player model (and weapon arm base)
-  - [x] Model low poly
+  - [x] Model blockout
   - [ ] Model high poly
   - [ ] Texture
 * Harpoon gun
@@ -142,15 +142,15 @@ Player
 
 Enemies 
 * Average guy model
-  - [ ] Model low poly
+  - [x] Model blockout
   - [ ] Model high poly
   - [ ] Texture
 * Swinging guy model
-  - [ ] Model low poly
+  - [ ] Model blockout
   - [ ] Model high poly
   - [ ] Texture
 * Brute model
-  - [ ] Model low poly
+  - [x] Model blockout
   - [ ] Model high poly
   - [ ] Texture
 * Pistol (for average guy)
