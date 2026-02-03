@@ -1,1 +1,2 @@
-[[Average Guy]]
+* [[Average Enemy]]
+* [[Brute Enemy]]
