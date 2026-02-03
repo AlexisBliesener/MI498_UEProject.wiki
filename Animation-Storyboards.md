@@ -1,0 +1,24 @@
+## Harpoon Reel In
+https://github.com/user-attachments/assets/43b082d1-2ae0-4dc5-8e40-b0fd070b18dd
+
+## Harpoon to Blunderbuss
+https://github.com/user-attachments/assets/ae879621-ce39-4be4-b6d4-9017cab19162
+
+## Sword to Harpoon
+https://github.com/user-attachments/assets/f0987dee-7da0-493a-89ef-316ad49fbf27
+
+## Blunderbuss to Sword
+https://github.com/user-attachments/assets/e8c0ab9d-b998-4a4e-bad1-2de8eede33de
+
+## Blunderbuss Reload
+https://github.com/user-attachments/assets/f4861fbc-e7d1-4c6f-a037-ae14693e5a40
+
+## Harpoon Miss
+https://github.com/user-attachments/assets/e08b3776-7279-4901-9e56-8569a499cb09
+
+## Sword Swing
+https://github.com/user-attachments/assets/e7dd1af9-b2d0-41fc-a912-46e827c8c00b
+
+## Sword Reload
+https://github.com/user-attachments/assets/b3f6f168-abe5-42e8-bb2b-92ad14da7e07
+
