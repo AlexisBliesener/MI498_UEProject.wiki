@@ -1,3 +1,5 @@
+[[Player Character]]
+
 [[Player Controller]]
 
 [[Blunderbuss]]
