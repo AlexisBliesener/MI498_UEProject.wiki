@@ -1,9 +1,9 @@
 # This is what players will hear during the bomb mission, along with when they would trigger.
 
 ## - Start mission
-  - "Captain Skye! Way to stick the landing! Looks like your cloud legs are still functioning properly."
-  - "That central ship has got some serious boosters on it. If we want to get out of here in one piece, you've got to take it out."
-  - "Find where that bomb you've got would make the biggest boom! Now get moving!"
+  - "Captain Skye! Way to stick the landing! Looks like yer cloud legs are still working right."
+  - "That central ship has got some serious boosters on it. If we ta get out of here in one piece, you've got to take er down."
+  - "Find where that bomb ye got would make the biggest boom! Now get a moving!"
 ## - Once on ship with objective
   - "Great shot Captain!"
   - "You gave those scallywags what for!"
