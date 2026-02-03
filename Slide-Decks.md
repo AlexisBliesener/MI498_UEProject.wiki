@@ -1,3 +1,5 @@
+[Art Direction Checkin Feb 3](https://www.canva.com/design/DAHACO681LY/Q-iX9tB-KwCh4PmY3hw1VQ/edit?utm_content=DAHACO681LY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
 [Game Design Checkin Jan 27](https://www.canva.com/design/DAG_YQbXMuA/fmZL2sKactbilb3vfGK_7g/edit?utm_content=DAG_YQbXMuA&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 [Milestone 1 Pitch Jan 29](https://www.canva.com/design/DAG_P4JZ53g/0tLG9jjJ5K-jhAyrkElw_g/edit?utm_content=DAG_P4JZ53g&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
