@@ -14,5 +14,9 @@ Other related variables will be in the [[Harpoon]] blueprint.
   - NOT WORKING CURRENTLY
 - Max Ammo
   - NOT WORKING CURRENTLY
+- Primary Attack Needed Ammo
+  - NOT WORKING CURRENTLY
+- Secondary Attack Needed Ammo
+  - NOT WORKING CURRENTLY
 - Reload Time
   - NOT WORKING CURRENTLY
