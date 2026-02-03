@@ -3,7 +3,7 @@
 This component will control the Average Enemy. Based on [High Concept Document](https://docs.google.com/document/d/1y7TXF8hWoRVUnCY0O7IiF8TwYakI8iQo/edit)
 
 ## How to Edit
-The Average Enemy blueprint is located in the Enemies/ folder and is called BP_AverageEnemy
+The Average Enemy blueprint is located in the `Enemies/AverageEnemy` folder and is called `BP_AverageEnemy`
 
 ## Variables 
 ### Health
@@ -14,7 +14,7 @@ The Average Enemy blueprint is located in the Enemies/ folder and is called BP_A
   - The weapon blueprint for the enemy 
 
 ## How to Change the damage amount for this enemy? 
-To change the damage amount go to `Content\Weapons\BP_Pistol.uasset` and then weapon base and damage 
+To change the damage amount go to `Content\Weapons\BP_Pistol.uasset` and then `weapon base` and `damage`
 
 ## How to Change AI settings for this enemy? 
 Go to `Content\AI\StateTrees\AverageEnemy\ST_AverageEnemy.uasset` 
