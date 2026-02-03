@@ -8,6 +8,10 @@ The sword blueprint is located in the Weapons folder and is called BP_Sword.
 ### Sword
 - Dash Force
   - This variable controls how much for is added to the player when they use the dash.
+- Secondary Cooldown
+  - How long it takes for the dash to recharge
+- Dash Invincibility Seconds
+  - How many seconds of invincibility the player will get after dashing
 
 ### Weapon Base
 - Range
@@ -16,5 +20,9 @@ The sword blueprint is located in the Weapons folder and is called BP_Sword.
   - How much damage each sword attack will do
 - Max ammo
   - Ignore for now
+- Primary Attack Needed Ammo
+  - How much ammo is needed for the sword hit (should be kept at 1)
+- Secondary Attack Needed Ammo
+  - Ignore this
 - Reload Time
-  - Ignore for now
+  - How long inbetween sword swings when holding attack
