@@ -18,10 +18,10 @@ Ship modular kit
   - [ ] Model
   - [ ] Texture
 * Sails 
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
-* Mast
-  - [ ] Model
+* Mast LxWxH 1x1x40 1x1x30
+  - [x] Model 
   - [ ] Texture
 * Doors
   - [ ] Model
@@ -37,7 +37,7 @@ Ship modular kit
   - [ ] Texture
 
 Decor/Interactables
-* Cannons
+* Cannons LxWxH 3.78 x 3.78 x 0.319 
   - [x] Model
   - [ ] Texture
 * Cannon Balls
@@ -46,8 +46,8 @@ Decor/Interactables
 * Moving Platforms
   - [ ] Model
   - [ ] Texture
-* Levers
-  - [ ] Model
+* Levers LxH 0.5x0.8
+  - [x] Model
   - [ ] Texture
 * Mechanical things/gears
   - [ ] Model
@@ -64,7 +64,7 @@ Decor/Interactables
 * Piles of loot / gear
   - [ ] Model
   - [ ] Texture
-* Exploding Barrel
+* Exploding Barrel 
   - [x] Model
   - [ ] Texture
 * Barrel Stand
