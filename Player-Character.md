@@ -1,5 +1,5 @@
 # Overview
-This component will control base movement of the player. Based on [[Player Design]]
+This component will control the player. Based on [[Player Design]]
 
 ## How to Edit
 The player blueprint is located in the Player folder and is called BP_PlayerCharacter
