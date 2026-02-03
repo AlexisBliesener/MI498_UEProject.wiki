@@ -17,7 +17,7 @@ Ship modular kit
 * stairs
   - [ ] Model
   - [ ] Texture
-* Sails 
+* Sails LxWxH 1x21x1 1x17x1
   - [x] Model
   - [ ] Texture
 * Mast LxWxH 1x1x40 1x1x30
