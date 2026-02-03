@@ -1,5 +1,3 @@
-# This needs to be redone with the new mission type in mind
-
 ## - Start mission
   - Look for scattered bomb parts across the major ships! 0/3(or 4)
     - The tracker should go up every time the player collects a new part.
