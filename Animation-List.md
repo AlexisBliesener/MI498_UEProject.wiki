@@ -7,6 +7,7 @@
 - [ ] Took damage
 - [ ] Died 
 - [ ] Idle
+- [ ] Fired from cannon
 
 ## Blunderbuss 
 - [x] Primary fire
