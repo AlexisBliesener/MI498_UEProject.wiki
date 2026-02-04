@@ -22,3 +22,18 @@ https://github.com/user-attachments/assets/e7dd1af9-b2d0-41fc-a912-46e827c8c00b
 ## Sword Reload
 https://github.com/user-attachments/assets/b3f6f168-abe5-42e8-bb2b-92ad14da7e07
 
+## Harpoon Fire
+https://github.com/user-attachments/assets/61a20139-6279-4743-8ff2-628bc421c055
+
+## Blunderbuss Fire
+https://github.com/user-attachments/assets/680ed7cf-f0e7-4469-9508-adc2118e13a3
+
+## Harpoon ADS
+https://github.com/user-attachments/assets/7608332f-7f94-44b3-925d-b63702285cf1
+
+## Harpoon Fire
+https://github.com/user-attachments/assets/3608c334-5deb-4f8a-b962-5289d549d661
+
+
+
+
