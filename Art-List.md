@@ -64,7 +64,7 @@ Decor/Interactables
 * Piles of loot / gear
   - [ ] Model
   - [ ] Texture
-* Exploding Barrel 
+* Exploding Barrel LxWxH 0.6x0.6x0.85
   - [x] Model
   - [ ] Texture
 * Barrel Stand
