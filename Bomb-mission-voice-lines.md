@@ -4,7 +4,7 @@
 
 ##  Start mission
   - "Captain Skye! Way to stick the landing! Looks like yer cloud legs are still working right."
-  - "That central ship has got some serious booty in her coffers! But also has a large hunking fault."
+  - "That central ship has got some serious booty in her coffers! But also has a large hunking vault."
   - "To get in, you're going to need a big hunking bomb. I'm sure that lousy crew left some pieces lying around."
   - "Try to find some items for it, and start moving towards our next payday!"
 ##  Once 1 piece has been collected
