@@ -23,7 +23,7 @@
 ## Harpoon Gun
 - [ ] Fire harpoon
 - [ ] Hang from harpoon in hand (include legs)
-- [ ] Hang from harpoon attacked to side (include legs)
+- [ ] Hang from harpoon attached to side (include legs)
 - [ ] Reload harpoon
 - [ ] Pull player to harpoon
 - [ ] ADS
