@@ -58,3 +58,94 @@
   - Yes
   - no saving...
 
+# Mission & Mechanics Design Notes
+
+## Mission Types
+
+**Sources of direction / validation**
+- Mentioned by Andrew
+- Mentioned by Bungie-style mission structure
+- Reinforced by peer feedback
+- Designed to cut scope while keeping core fun intact
+
+**Rejected / Reduced Scope Ideas**
+- Carrying the bomb objective
+  - Cuts too much into movement and combat flow
+  - Not fun in playtests
+  - Slows down core gameplay loop
+
+## Core Mission Loop — Bomb Assembly & Ship Destruction
+
+### Objective Structure
+- Player must **find different bomb parts across ships**
+- Bomb is assembled after collecting required parts
+- Focus on exploration + combat rather than escort/carry mechanics
+
+### Ship Layout
+- 3 main ships contain bomb pieces
+- 1 command ship (final objective location)
+- Smaller ships scattered throughout the level
+
+### Vault Phase
+- Bomb parts are collected automatically while inside the vault
+- Enemy waves spawn during this phase
+- High-pressure combat encounter
+
+---
+
+## Timer & Risk–Reward System
+
+### Timers
+- Player has **2 minutes** to assemble/place the bomb
+- Once bomb is placed:
+  - More time is added
+  - Ship destruction becomes imminent
+
+### Extraction Window
+- After placement:
+  - +1 minute to escape and loot
+  - Encourages risk vs reward decision-making
+
+### Risk–Reward Choice
+- Leave immediately → safer escape
+- Stay longer → more loot but higher death risk
+
+---
+
+## Final Objective Beats
+
+- Blow open the safe on the last ship
+- Explosion causes:
+  - Remaining ship systems to fail
+  - Engines destroyed
+  - Decks collapsing
+- Ship begins falling slowly
+  - Reduced gravity (~¼ gravity feel)
+  - Only one engine initially broken → escalating destruction
+
+---
+
+## Harpoon Gun Mechanics
+
+- Should **not swing automatically** while reeling in
+- Flow:
+  - Zip to target first
+  - Hold input to begin swinging
+- Swinging Features:
+  - Momentum builds while swinging
+  - Add rope pull-in effect before reaching max rope range
+  - Movement control and readability prioritized
+
+## Score & Progression
+
+### Scoring Rules
+- Score only awarded after the level is fully completed
+- On death:
+  - Show stats only
+  - No score awarded
+
+### Mission Flow
+- After completing a side mission:
+  - Replace it with a new side mission
+  - Keeps mission pool fresh and replayable
+
