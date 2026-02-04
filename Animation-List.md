@@ -41,18 +41,21 @@
 - [ ] Jog
 - [ ] Idle
 - [ ] Took damage
+- [ ] Died
 
 ## Average Enemy
 - [ ] Primary attack
 - [ ] Jog
 - [ ] Idle
 - [ ] Took damage
+- [ ] Died
 
 ## Swinging Enemy
 - [ ] Primary attack
 - [ ] Swing from rope
 - [ ] Idle
 - [ ] Took damage
+- [ ] Died
 
 
 
