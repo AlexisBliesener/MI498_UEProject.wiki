@@ -42,11 +42,11 @@ https://github.com/user-attachments/assets/f4861fbc-e7d1-4c6f-a037-ae14693e5a40
 ***
 
 ## Sword Swing
-Note: switching this to stationary twirl - don't go up diagonally
-
 https://github.com/user-attachments/assets/e7dd1af9-b2d0-41fc-a912-46e827c8c00b
 
 ## Sword Reload
+Note: switching this to stationary twirl - don't go up diagonally
+
 https://github.com/user-attachments/assets/b3f6f168-abe5-42e8-bb2b-92ad14da7e07
 
 
