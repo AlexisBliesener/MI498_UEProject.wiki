@@ -24,3 +24,4 @@ This page will go into detail on game objectives and game loops.
 ## GAME LOOPS
 ![ShortGameLoop](https://github.com/user-attachments/assets/3e01f99e-048f-49fd-992f-5f8a09df54d9)
 ![ExplorationGameLoop](https://github.com/user-attachments/assets/4604eea3-ba05-4e84-bdb1-cb4a0b61b279)
+![Combat Design.pdf](https://github.com/user-attachments/files/25079747/Combat.Design.pdf)
