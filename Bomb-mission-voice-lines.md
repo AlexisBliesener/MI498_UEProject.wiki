@@ -1,6 +1,7 @@
 # This is what players will hear during the bomb mission, along with when they would trigger.
 
 # New Revision
+
 ##  Start mission
   - "Captain Skye! Way to stick the landing! Looks like yer cloud legs are still working right."
   - "That central ship has got some serious booty in her coffers! But also has a large hunking fault."
