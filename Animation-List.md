@@ -25,6 +25,8 @@
 - [ ] Hang from harpoon attacked to side
 - [ ] Reload harpoon
 - [ ] Pull player to harpoon
+- [ ] ADS
+- [ ] Fire harpoon ADS
 
 ## Transistions
 - [ ] Sword to Harpoon Gun
