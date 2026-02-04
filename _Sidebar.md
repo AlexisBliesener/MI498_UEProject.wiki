@@ -17,6 +17,7 @@
 - [Narrative](Narrative-Landing)
 - [Level-Design](Level-Design)
 - [Interactables](Interactable-Objects)
+- [Mission](Mission-Overview)
 
 ## UI
 - [Design](https://www.figma.com/design/wvsGarY5TpgROLMWgNx0oX/Alexander-Durand-Hollis-s-team-library?node-id=3313-2&p=f)
