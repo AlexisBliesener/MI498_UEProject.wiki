@@ -1,5 +1,5 @@
 ## Player
-- [ ] Jog
+- [x] Jog
 - [ ] Jump
 - [ ] Land
 - [ ] Grab ledge
@@ -9,8 +9,8 @@
 - [ ] Idle
 
 ## Blunderbuss 
-- [ ] Primary fire
-- [ ] Secondary fire
+- [x] Primary fire
+- [x] Secondary fire
 - [ ] Reload
 
 ## Sword
