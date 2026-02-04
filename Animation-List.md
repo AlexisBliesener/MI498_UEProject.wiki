@@ -1,0 +1,55 @@
+## Player
+- [ ] Jog
+- [ ] Jump
+- [ ] Land
+- [ ] Grab ledge
+- [ ] Pull up from ledge
+- [ ] Took damage
+- [ ] Died 
+- [ ] Idle
+
+## Blunderbuss 
+- [ ] Primary fire
+- [ ] Secondary fire
+- [ ] Reload
+
+## Sword
+- [ ] Slash
+- [ ] Dash
+- [ ] Recharge dashes
+
+## Harpoon Gun
+- [ ] Fire harpoon
+- [ ] Hang from harpoon in hand
+- [ ] Hang from harpoon attacked to side
+- [ ] Reload harpoon
+- [ ] Pull player to harpoon
+
+## Transistions
+- [ ] Sword to Harpoon Gun
+- [ ] Sword to Blunderbuss
+- [ ] Blunderbuss to Sword
+- [ ] Blunderbuss to Harpoon Gun
+- [ ] Harpoon Gun to Sword
+- [ ] Harpoon Gun to Blunderbuss
+
+## Brute
+- [ ] Primary attack
+- [ ] Jog
+- [ ] Idle
+- [ ] Took damage
+
+## Average Enemy
+- [ ] Primary attack
+- [ ] Jog
+- [ ] Idle
+- [ ] Took damage
+
+## Swinging Enemy
+- [ ] Primary attack
+- [ ] Swing from rope
+- [ ] Idle
+- [ ] Took damage
+
+
+
