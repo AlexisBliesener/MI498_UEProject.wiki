@@ -7,6 +7,7 @@
 - [ ] Took damage
 - [ ] Died 
 - [ ] Idle
+- [ ] Falling
 - [ ] Fired from cannon
 
 ## Blunderbuss 
