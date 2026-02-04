@@ -4,8 +4,8 @@ This page will have specifics on everything the player will be able to interact 
 ## Cannons
 - Let the player move between ships easily
 - E to enter cannon, shifts perspective to look down cannon and then launches player
+- 1.5 second fuse time to allow player to aim and see their trajectory
 - Player has control of movement after being shot
-- 1.5 second fuse time to allow player to aim
 - Should ALWAYS land player on deck of target ship if they don't move
 
 ## Exit Cannon
@@ -14,22 +14,24 @@ This page will have specifics on everything the player will be able to interact 
 
 ## Treasure Pickups
 - Grab these to increase score, randomly scattered around the map
-- Small treasure chest full of gold and gears
+- Treasure chest full of gold and gears
 - E to pick up
 
-## Keys
-- 3 of these required in Heist mission
-- One on the first ship in Bomb mission to get to placing the bomb
-- Pick up with E, use all held keys at a locked door with E
+## Bomb Parts
+- 3 of these required to open command ship's Vault and add 1 minute to the timer
+- Pick up with E, use all held pieces at the vault door with E
 
 ## Locked Door
-- Big clockwork vault door, can't be destroyed
-- Requires keys, E to insert all held keys
+- Clockwork submarine-looking door, can't be destroyed
+- Opened by lever
 
-## The Treasure
-- Mission item for Heist
-- Huge fancy treasure chest!
-- E to pick up
+## Vault Door
+- BIG clockwork vault door, requires 3 bomb pieces to destroy it
+- E to place bomb, which gives +1 minute to time, blows out side engine on ships to reduce gravity, and gives access to Vault
+
+## Vault Treasure
+- Big gold and gears pile in vault
+- Gradually increases score while in room and spawns waves of enemies
 
 ## Levers
 - E to flip
@@ -50,9 +52,3 @@ This page will have specifics on everything the player will be able to interact 
 - Should deal 60% of player's HP in damage and send them FLYING
 - Destroys breakable walls
 - E to pick up and carry around
-
-## Super Bomb
-- Bomb mission item
-- In main ship Captain's Quarters
-- E to activate escape timer and spawn new enemies
-- Highlight/ghost image of the bomb planted on the captain's desk before players plant the bomb, then it spawns in with full colors and opacity.
