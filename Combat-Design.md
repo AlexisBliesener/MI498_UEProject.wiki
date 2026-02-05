@@ -9,12 +9,12 @@ This includes Weapons, enemies, certain interactables, moment to moment gameplay
 
 ### Harpoon Gun
 Best at long range and large movements
-- LMB: Shoot harpoon, after shooting holding this button reels in the player to the object
+- LMB: Shoot harpoon, after shooting the player will zip-line to the point it attached to.
   - Single shot, long reload that despawns previous harpoon
   - Highest single shot damage, should one-shot Average Guy enemy
   - Harpoon remains stuck into target until reloaded
   - Has pendulum physics from harpoon anchor point
-  - When harpoon is already fired, hold button to pull player quickly towards where it landed
+  - When harpoon is already fired, hold button to swing the player around the object.
   - Visual indicator: have a cable going from barrel of harpoon gun to harpoon object anchor point
   - R key to reload, which despawns the old harpoon
 - RMB: Hold to aim down sights
