@@ -1,3 +1,5 @@
+[[In-Class Feb 5]]
+
 [[In-Class Feb 3]]
 
 [[Environment Art Meeting Jan 30]]
