@@ -28,6 +28,7 @@ This is where we will make decisions on player stats such as movement, health, a
 - R key: Reload harpoon
 - Firing slugs moves view upwards
 - Blunderbuss shots move player while airborne
+- Can use while grappling.
 
 ### Cutlass Controls
 - Left Mouse Button: Sword slash
@@ -43,3 +44,9 @@ This is where we will make decisions on player stats such as movement, health, a
 - Swinger bomb does 40% HP
 - Explosive Barrels should do 60% HP
 - If swinger has a different attack after bombs, should do like 10% HP
+
+## Additional Player related items
+- Air Control: Player can strafe side to side while in the air, but can not change their forward momentum. 90% control? Experiment with this.
+- Velocity Cap: There is a cap on player maximum velocity to prevent edge cases and bugs that send the player to the horizon basically. Start with a cap of 1,000. Experiment from there.
+- FOV change with momentum: Regular FOV is set to 90, as the player gets faster it will scale upwards, with a cap at 110, changing dynamically with velocity.
+- While aiming Cannon fire: Player POV will zoom out to 3rd person, to be able to see the arc of the shot.
