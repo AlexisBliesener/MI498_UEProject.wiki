@@ -11,5 +11,3 @@ The player blueprint is located in the Player folder and is called BP_PlayerChar
 ### Player Character
 - Max Walk Speed
   - The speed the player will walk when not sprinting
-- Max Sprint Speed
-  - The speed the player will walk when sprinting 
