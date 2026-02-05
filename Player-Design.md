@@ -11,12 +11,16 @@ This is where we will make decisions on player stats such as movement, health, a
 - 2 key: Switch to Blunderbuss
 - 3 key: Switch to Sword
 - Scroll Wheel: Switch between weapons
+- Jump when at a ledge: Player can vault when at head height or lower to get on top of obstacles. Can be performed on ground or in air.
 
 ### Harpoon Gun Controls
-- Left Mouse Button: Fire harpoon OR reel self towards harpoon
+- Left Mouse Button: Fire harpoon or Begin to reel towards the point once again
 - Right Mouse Button: Aim down sights
 - R key: Reload harpoon
 - While harpoon is out, can't move further from it without reloading
+- Harpoon will start by zipping to the point, like a zip-line
+  - Players can reactivate the button to then swing on the rope instead of zipping to the point.
+- Press reload button to detach the harpoon point early.
 
 ### Blunderbuss Controls
 - Left Mouse Button: Fire one slug
@@ -27,7 +31,9 @@ This is where we will make decisions on player stats such as movement, health, a
 
 ### Cutlass Controls
 - Left Mouse Button: Sword slash
-- Right Mouse Button: Quick dash, half second of iframes and one second cooldown
+- Right Mouse Button: Quick dash, half second of iframes. 3 charges.
+  - Charges reset upon touching back down on the ground
+  - On the ground, effectively have infinite charges. Currently, this is intentional.
 - Can dash into the air for basically a double jump!
 
 ## Player Health
