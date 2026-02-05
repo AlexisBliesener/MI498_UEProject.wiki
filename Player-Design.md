@@ -38,12 +38,12 @@ This is where we will make decisions on player stats such as movement, health, a
 - Can dash into the air for basically a double jump!
 
 ## Player Health
-- With only 3 enemies, should be designed around their damage
-- Basic enemy should do 10-15% HP
-- Brawler should do 30% HP
-- Swinger bomb does 40% HP
-- Explosive Barrels should do 60% HP
-- If swinger has a different attack after bombs, should do like 10% HP
+- Player has 20 HP (same system as enemies for standardization, and because swinger bombs + explosive barrels can affect both player and enemies)
+- Basic enemy does 3 damage
+- Brawler does 6 damage
+- Swinger bomb does 8 damage
+- Swinger melee does 2 damage
+- Explosive Barrels do 12 damage
 
 ## Additional Player related items
 - Air Control: Player can strafe side to side while in the air, but can not change their forward momentum. 90% control? Experiment with this.
