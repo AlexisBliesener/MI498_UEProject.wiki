@@ -13,9 +13,9 @@
   - "I'll see myself out. Let me know when ye find more."
 ##  Once all pieces collected for the bomb and on final ship with vault
   - "Terrrific work Captain!"
-  - "Now get to that vault, and let's see what's inside!"
+  - "Now get to that vault, and let's a see what's inside!"
 ##  Once within range of the bomb location
-  - "Looks like you can blow that vault on the side, as well as knock out one of the engines."
+  - "Looks like ye can blow the vault on the side, as well as knock out one of the engines."
   - "Hehe, two bounties, one explosion. Perfect."
 ##  After planting the bomb
   - "I'd stand back a touch if me was ye by the way..."
@@ -25,8 +25,8 @@
   - "Looks like ye've got everything. Now time te get back in once piece."
   - "Get back to that first ship, and launch back over 'ere."
 ##  Once within range of the escape cannon
-  - "Quickly Captain, we're getting out of here!"
-  - "Blast yourself back to the ship!"
+  - "Quickly Captain, we're a getting out of 'ere!"
+  - "Blast ye' self back to the ship!"
 
 
 # Old version - Saved for process and posterity
