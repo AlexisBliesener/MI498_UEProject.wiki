@@ -16,6 +16,7 @@ This page will go into detail on game objectives and game loops.
 
 ## Stage 3: Loot and Leave
 - Reduced gravity (50% of original) as ships are now falling, +1 minute to timer
+  - This is more for the ships, player should still fall at the same pace.
 - Parts of lower ships are destroyed (yellow light)
 - Vault gives constant score increase for time spent in it, enemies will spawn in waves to attack
 - All treasure score is doubled after vault is opened
