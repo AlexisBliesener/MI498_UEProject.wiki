@@ -66,15 +66,16 @@ Short range fast attack, doesn’t have to reload and deals consistent DPS
 ### Brute
 - Speed: Should be about 60% player speed
 - Attack: Big punch attack. Should deal 6 damage and be very accurate. Has about a second of windup before the hit but should attack fast, since avoiding him won't be difficult. Same range as sword.
-- Health: 30 HP
+- Health: 30 HP (probably will be decreasing)
 - Behavior: Sight range is about the same as the blunderbuss range. Chases player down once he has line of sight, then doesn't stop until they're outside that range again.
 
 ### Swinger
 - Speed: Set speed and distance while swinging, after throwing bomb should be about 80% player speed
-- Attack: Throws bomb, which is a slow projectile and should have about half the explosion radius of the explosive barrel. Should be easy to avoid with movement abilities but hard to outrun and deal 8 damage (can also hit enemies and destroy breakable walls).
-   - After throwing the bomb, he could use a knife or something to deal 2 damage in half the range of the sword.
+- Attack: Throws bomb, which is a slow projectile and should have about half the explosion radius of the explosive barrel. Should be easy to avoid with movement abilities but hard to outrun and deal 8 damage (can also hit enemies and destroy breakable walls). Can throw a bomb once every 5 seconds.
+   - If the player is too close, he uses a knife to deal 2 damage in half the range of the sword.
 - Health: 10 HP, drops bomb with a 3-second fuse time if he dies before throwing it.
-- Behavior: Swings along path until he sees player within blunderbuss range. Could go to nearest solid ground near his path to throw bomb, or just drop it at the closest point of his swing once they're within a quarter of blunderbuss range.
+- Behavior: Swings along path until he sees player within blunderbuss range. Could go to nearest solid ground near his path to throw bomb, or just drop it at the closest point of his swing once they're within half of blunderbuss range.
+   - If the player gets within about 3x sword range, he rushes in for melee attacks.
 
 ### Other Info
 - Player should have 20 HP, and Explosive Barrels should do 12 damage. The player and Brute should be the only things able to survive it.
