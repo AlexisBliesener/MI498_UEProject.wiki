@@ -28,7 +28,8 @@
   - "Quickly Captain, we're a getting out of 'ere!"
   - "Blast ye' self back to the ship!"
 
-
+# Google folder with lines recorded
+https://drive.google.com/drive/folders/19POzlbQUhHZAqcPfelQkKD81qAwbdUV9?usp=drive_link
 # Old version - Saved for process and posterity
 
 ##  Start mission
