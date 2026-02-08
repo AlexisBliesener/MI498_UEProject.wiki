@@ -23,7 +23,7 @@
   - "OH. ME. TREASURE! START A PLUNDERING!"
 ##  Once you leave the Vault room/reach maximum loot
   - "Looks like ye've got everything. Now time te get back in once piece."
-  - "Get back to that first ship, and launch back over 'ere."
+  - "Get back to that first ship, and launch back yerself over 'ere."
 ##  Once within range of the escape cannon
   - "Quickly Captain, we're a getting out of 'ere!"
   - "Blast ye' self back to the ship!"
