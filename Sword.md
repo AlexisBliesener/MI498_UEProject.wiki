@@ -8,8 +8,12 @@ The sword blueprint is located in the Weapons folder and is called BP_Sword.
 ### Sword
 - Dash Force
   - This variable controls how much for is added to the player when they use the dash.
+- Secondary Reload Time
+  - The amount of time it takes to reload sword charges when landing
 - Secondary Cooldown
-  - How long it takes for the dash to recharge
+  - The wait time inbetween using each dash charge
+- Dash Charges
+  - The max amount of dash charges 
 - Dash Invincibility Seconds
   - How many seconds of invincibility the player will get after dashing
 
