@@ -7,6 +7,8 @@ The harpoon blueprint is located in the Weapons folder and is called BP_Harpoon.
 ## Variables
 ### Harpoon
 - PullStrength
-  - The strength at which the rope will pull against the player
+  - The strength at which the rope will pull against the player when hanging
+- Zip Pull Strength
+   - The strength at which the harpoon will pull the player towards it
 - Speed 
-  - The speed at which the harpoon will travel
+  - The speed at which the harpoon will travel when fired
