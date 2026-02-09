@@ -1,3 +1,5 @@
+[Technical Design Checkin Feb 10](https://www.canva.com/design/DAHAzH1XUws/T0AFexVt5C4iRXBiMp9-nw/edit?utm_content=DAHAzH1XUws&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
 [Art Direction Checkin Feb 3](https://www.canva.com/design/DAHACO681LY/Q-iX9tB-KwCh4PmY3hw1VQ/edit?utm_content=DAHACO681LY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 [Game Design Checkin Jan 27](https://www.canva.com/design/DAG_YQbXMuA/fmZL2sKactbilb3vfGK_7g/edit?utm_content=DAG_YQbXMuA&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
