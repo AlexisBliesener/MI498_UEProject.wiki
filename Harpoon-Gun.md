@@ -11,12 +11,17 @@ Other related variables will be in the [[Harpoon]] blueprint.
 - Range
    - How far the harpoon will go, if the harpoon has not hit something at this point it will despawn.
 - Damage
-  - NOT WORKING CURRENTLY
+  - Damage when harpoon hits and enemy
 - Max Ammo
-  - NOT WORKING CURRENTLY
+  - Not used
 - Primary Attack Needed Ammo
-  - NOT WORKING CURRENTLY
+  - Not used
 - Secondary Attack Needed Ammo
-  - NOT WORKING CURRENTLY
+  - Not used
 - Reload Time
-  - NOT WORKING CURRENTLY
+  - Not used
+### Harpoon Gun
+- ADSFOV
+  - The FOV that the camera while switch to when ADS
+- ADS Slow Movement Percentage
+  - The percent by which movement and look speed will be slowed when ADS
