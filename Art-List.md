@@ -11,7 +11,7 @@ Ship modular kit
 * Barrier 
   - [ ] Model
   - [ ] Texture
-* Railings 4x.5x2
+* Railings LxWxH 4m x .5m x 2m
   - [ ] Model
   - [ ] Texture
 * Ladders
