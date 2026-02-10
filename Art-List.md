@@ -5,13 +5,13 @@ Ship modular kit
 * Walls Captains quaters 4x4 meters
   - [x] Model
   - [ ] Texture
-* Curvied wall 
+* Curvied wall 4x4 m
   - [ ] Model
   - [ ] Texture
-* Barrier
+* Barrier 
   - [ ] Model
   - [ ] Texture
-* Railings
+* Railings 4x.5x2
   - [ ] Model
   - [ ] Texture
 * Ladders
