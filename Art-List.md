@@ -129,7 +129,7 @@ Decor/Interactables
   - [ ] Texture
 
 Player
-* Player model (and weapon arm base)
+* Player model (and weapon arm base) 1.85m Tall
   - [x] Model blockout
   - [ ] Model high poly
   - [ ] Texture
