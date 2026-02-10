@@ -6,6 +6,7 @@
 - [x] Footsteps
 - [ ] grab ledge and pull up
 - [ ] Take damage
+- [ ] Low health indicator
 - [ ] Die
 
 ## Blunderbuss
@@ -32,15 +33,19 @@
 - [ ] Punch
 - [ ] Take damage
 
-## Swining enemy
+## Swinging enemy
 - [ ] Throw bomb
 - [ ] Punch
 - [ ] Take damage
+- [ ] Swing Noise
 
 ## Environment
 - [x] Cannon fire
 - [ ] Toggle lever
 - [ ] Platform movement
+- [ ] Ambience
+- [ ] Bomb piece pick up
+- [ ] Loot pick up
 
 ## UI
 - [ ] Button click
