@@ -64,7 +64,10 @@ Decor/Interactables
 * Treasure chest
   - [ ] Model
   - [ ] Texture
-* Piles of loot / gear
+* Piles of loot / gear pickups LxWxH .8x.8x.5
+  - [ ] Model
+  - [ ] Texture
+* Piles of loot / gears not pickups
   - [ ] Model
   - [ ] Texture
 * Exploding Barrel LxWxH 0.6x0.6x0.85
@@ -85,7 +88,7 @@ Decor/Interactables
 * Chains
   - [ ] Model
   - [ ] Texture
-* Crates & Open top Crates
+* Crates & Open top Crates 1.5m x 1.5m x 1.5m
   - [ ] Model
   - [ ] Texture
 * Pirate flags
