@@ -2,10 +2,10 @@ Ship modular kit
 * Floors/Wood Panels 4x4 meters
   - [x] Model
   - [ ] Texture
-* Walls Captains quaters 4x4 x .7m meters
+* Walls Captains quaters LxWxH 4m x 0.7m x 4m
   - [x] Model
   - [ ] Texture
-* Curvied wall 4x4 m
+* Curvied wall LxWxH 4m x 0.7m x 4m
   - [ ] Model
   - [ ] Texture
 * Barrier 
