@@ -46,6 +46,15 @@ Decor/Interactables
 * Cannon Balls
   - [ ] Model
   - [ ] Texture
+* Bomb peices x3
+  - [ ] Model
+  - [ ] Texture
+* Bomb
+  - [ ] Model
+  - [ ] Texture
+* Landing gear bars
+  - [ ] Model
+  - [ ] Texturw
 * Moving Platforms
   - [ ] Model
   - [ ] Texture
@@ -135,6 +144,9 @@ Player
 * Player model (and weapon arm base) 1.85m Tall
   - [x] Model blockout
   - [ ] Model high poly
+  - [ ] Texture
+* Prosthetic Connection
+  - [ ] Model
   - [ ] Texture
 * Harpoon gun
   - [ ] Model
