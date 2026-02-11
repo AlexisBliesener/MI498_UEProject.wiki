@@ -5,7 +5,22 @@ Ship modular kit
 * Walls Captains quaters LxWxH 4m x 0.7m x 4m
   - [x] Model
   - [ ] Texture
-* Curvied wall LxWxH 4m x 0.7m x 4m
+* Middle curived wall bottom LxWxH 4m x 0.7m x 4m
+  - [ ] Model
+  - [ ] Texture
+* Transition curived wall top LxWxH 4m x 0.7m x 4m
+  - [ ] Model
+  - [ ] Texture
+* Transition curived wall bottom LxWxH 4m x 0.7m x 4m
+  - [ ] Model
+  - [ ] Texture
+* Front curived wall top LxWxH 4m x 0.7m x 4m
+  - [ ] Model
+  - [ ] Texture
+* Front curived wall bottom LxWxH 4m x 0.7m x 4m
+  - [ ] Model
+  - [ ] Texture
+* Middle curived wall top LxWxH 4m x 0.7m x 4m
   - [ ] Model
   - [ ] Texture
 * Barrier 
