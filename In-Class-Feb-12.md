@@ -2,7 +2,7 @@
 50 min
 
 ## Agenda
-1. Sprint work
+1. Sprint work share out
 
 ## Goals
 
