@@ -1,5 +1,5 @@
 ## Player Character
-<img alt="image" src="https://github.com/user-attachments/assets/ccfcedf6-9539-4fb8-8435-65d259070a6d" />
+<img alt="image" src="https://github.com/user-attachments/assets/967b45dc-7973-4d05-b3fe-1c808dd412d3" />
 
 ## Brute
 <img alt="image" src="https://github.com/user-attachments/assets/3c384880-71d9-4995-8e2a-474030a1b9e5" />
