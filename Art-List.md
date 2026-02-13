@@ -112,7 +112,7 @@ Decor/Interactables
 * Chains
   - [ ] Model
   - [ ] Texture
-* Crates & Open top Crates 1.5m x 1.5m x 1.5m
+* Crates & Open top Crates small 1m x 1m x 1m (stack) medium 1.5m x 1.5m x 1.5m large 3m x 3m x 3m
   - [ ] Model
   - [ ] Texture
 * Pirate flags
