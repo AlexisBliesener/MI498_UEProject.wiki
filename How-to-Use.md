@@ -12,6 +12,8 @@
 
 [[Old Cannon (Legacy, Non Aimable)]]
 
+[[Aimable Cannon]]
+
 [[Moving Platforms and Levers]]
 
 [[Mission System]]
