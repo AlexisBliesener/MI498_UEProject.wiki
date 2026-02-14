@@ -10,7 +10,7 @@
 
 [[Enemies]]
 
-[[Old Cannon (Legacy, Non‐Aimable)]]
+[[Old Cannon (Legacy, Non Aimable)]]
 
 [[Moving Platforms and Levers]]
 
