@@ -40,7 +40,7 @@
 - [ ] Swing Noise
 
 ## Environment
-- [x] Cannon fire
+- [ ] Cannon fire NEED TO FIX
 - [ ] Toggle lever
 - [ ] Platform movement
 - [ ] Ambience
