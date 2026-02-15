@@ -22,6 +22,7 @@
 
 ## UI
 - [Design](https://www.figma.com/design/wvsGarY5TpgROLMWgNx0oX/Alexander-Durand-Hollis-s-team-library?node-id=3313-2&p=f)
+- [[UI Style Guide]]
 
 ## Development
 - [[Git Use]]
