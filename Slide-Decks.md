@@ -1,5 +1,7 @@
 [Milestone 2 Feb 19](https://www.canva.com/design/DAHBPQ9wBdg/UalXXOw495yhE_fUdFnLrg/edit?utm_content=DAHBPQ9wBdg&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
+[Game and Character Art Checkin Feb 17](https://www.canva.com/design/DAHBXE1wm84/bpGvzcXzuovVM9UjkCHJRw/edit?utm_content=DAHBXE1wm84&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
 [Technical Design Checkin Feb 10](https://www.canva.com/design/DAHAzH1XUws/T0AFexVt5C4iRXBiMp9-nw/edit?utm_content=DAHAzH1XUws&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 [Art Direction Checkin Feb 3](https://www.canva.com/design/DAHACO681LY/Q-iX9tB-KwCh4PmY3hw1VQ/edit?utm_content=DAHACO681LY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
