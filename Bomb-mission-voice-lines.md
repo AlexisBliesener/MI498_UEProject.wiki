@@ -12,7 +12,7 @@
   - N: "That central ship has got some serious booty in her coffers! But she also has a large hunking vault."
   - N: "Te' get in, ye're going to need a big hunking bomb. I'm sure that lousy crew left some pieces lying around."
   - N: "Try te find some items for it, and start moving towards our next payday!"
-  - S: " Alright, I'm going in! Keep the ship at a safe distance!
+  - S: "Alright, I'm going in! Keep The Lightening Raider at a safe distance!" (This is the ship name of the player)
 ##  Once 1 piece has been collected
   - N: "That's it Captain. Now just a few more and we can blow that vault... Skye high?"
   - N: "Yeh I know, that one was bad."
