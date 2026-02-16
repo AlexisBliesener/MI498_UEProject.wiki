@@ -24,3 +24,8 @@ Most of these will be bullet points. Each line is separate from others, and shou
 - "No more swinging monkeys!"
 - "Get down from there!"
 - "Here's some advice: Get the last laugh AFTER you win!"
+
+## Killed an enemy while in mid-air
+- "Trick shot!"
+- "Chalk up another one!"
+- "Whoop whoop!"
