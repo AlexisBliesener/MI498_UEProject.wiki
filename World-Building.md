@@ -6,6 +6,7 @@
   - Brutal Reds = Survive/kill all enemies
 
 - Name of potential mention of pirate city: Untethered Airspace (yellow light)
+- Name of Player ship: The Lightening Raider
 
 - Name of technology: Cog Science (general)
 - Name of flying devices: Skybound Cogs
