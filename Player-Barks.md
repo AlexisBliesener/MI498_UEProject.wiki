@@ -12,3 +12,15 @@ Most of these will be bullet points. Each line is separate from others, and shou
 - "Another gold piece for the pile!"
 - "Should I treat myself to a new peg leg with this?"
 - "Oooohhh, Shiny"
+
+### The next few lines will be randomly fired after their completion requirements have been met, but still won't always fire, otherwise it would get really annoying
+
+## Killed a brute
+- "Big hands, big fall!"
+- "Mine's better!"
+- "Should have bought some guns instead of hunks of metal!"
+
+## Killed a swinging enemy
+- "No more swinging monkeys!"
+- "Get down from there!"
+- "Here's some advice: Get the last laugh AFTER you win!"
