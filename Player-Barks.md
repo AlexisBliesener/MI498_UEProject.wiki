@@ -9,6 +9,6 @@ Most of these will be bullet points. Each line is separate from others, and shou
 
 
 ## Treasure acquired
-- 
-- 
-- 
+- "Another gold piece for the pile!"
+- "Should I treat myself to a new peg leg with this?"
+- "Oooohhh, Shiny"
