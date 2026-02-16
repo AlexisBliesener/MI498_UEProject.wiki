@@ -10,7 +10,7 @@
 
 ##  Start mission
   - N: "Captain Skye! Way to stick the landing! Looks like yer cloud legs are still working right."
-  - S: "It'll take a lot more than a new peg leg to slow me down! What's the scoop on this score?"
+  - S: "It'll take a lot more than a missing leg to slow me down! What's the scoop on this score?"
   - N: "That central ship has got some serious booty in her coffers! But she also has a large hunking vault."
   - N: "Te' get in, ye're going to need a big hunking bomb. I'm sure that lousy crew left some pieces lying around."
   - N: "Try te find some items for it, and start moving towards our next payday!"
@@ -39,12 +39,17 @@
   - N: "I'd stand back a touch if me was ye by the way..."
   - **No voice: Wait until after the bomb explodes, so hold this next voice line for a few seconds**
   - N: "OH. ME. TREASURE! START A PLUNDERING!"
+  - S: "Way ahead of ya! Oohh, shiny new peg leg, here I come!"
 ##  Once you leave the Vault room/reach maximum loot
   - N: "Looks like ye've got everything. Now time te get back in once piece."
-  - N: "Get back to that first ship, and launch back yerself over 'ere."
+  - N: "Get back to that first ship, and launch yerself back over 'ere."
+  - S: "Well, no time like the present to escape immanent death. (if this line is hard to say, feel free to switch up the wording, such as immanent death -> certain death)
 ##  Once within range of the escape cannon
   - N: "Quickly Captain, we're a getting out of 'ere!"
   - N: "Blast ye' self back to the ship!"
+
+## After blasting out of the final escape ship, basically while in air.
+  - S: "Get us out of here! Punch it!"
 
 # Google folder with lines recorded
 https://drive.google.com/drive/folders/19POzlbQUhHZAqcPfelQkKD81qAwbdUV9?usp=drive_link
