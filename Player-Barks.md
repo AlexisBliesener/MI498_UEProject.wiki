@@ -7,6 +7,11 @@ Most of these will be bullet points. Each line is separate from others, and shou
 - "Ah! Why you-!"
 - "Agh! Fine! Now I'm serious!"
 
+## Regain Health (if we do this somehow (I think we will in some way))
+- "Ooh, that hit the spot."
+- "Rub some gunpowder on it, it'll be fine"
+- "Whooh, way better now"
+
 
 ## Treasure acquired
 - "Another gold piece for the pile!"
