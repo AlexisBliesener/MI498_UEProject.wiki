@@ -2,31 +2,35 @@
 
 # New Revision
 
+### key:
+- S = Captain Skye
+- N = Navigator/Narrator
+
 ##  Start mission
-  - "Captain Skye! Way to stick the landing! Looks like yer cloud legs are still working right."
-  - "That central ship has got some serious booty in her coffers! But she also has a large hunking vault."
-  - "Te' get in, ye're going to need a big hunking bomb. I'm sure that lousy crew left some pieces lying around."
-  - "Try te find some items for it, and start moving towards our next payday!"
+  - N: "Captain Skye! Way to stick the landing! Looks like yer cloud legs are still working right."
+  - N: "That central ship has got some serious booty in her coffers! But she also has a large hunking vault."
+  - N: "Te' get in, ye're going to need a big hunking bomb. I'm sure that lousy crew left some pieces lying around."
+  - N: "Try te find some items for it, and start moving towards our next payday!"
 ##  Once 1 piece has been collected
-  - "That's it Captain. Now just a few more and we can blow that vault... Skye high?"
-  - "Yeh I know, that one was bad."
-  - "I'll see myself out. Let me know when ye find more."
+  - N: "That's it Captain. Now just a few more and we can blow that vault... Skye high?"
+  - N: "Yeh I know, that one was bad."
+  - N: "I'll see myself out. Let me know when ye find more."
 ##  Once all pieces collected for the bomb and on final ship with vault
-  - "Terrrific work Captain!"
-  - "Now get ta that vault, and let's a see what's inside!"
+  - N: "Terrrific work Captain!"
+  - N: "Now get ta that vault, and let's a see what's inside!"
 ##  Once within range of the bomb location
-  - "Looks like ye can blow the vault on the side, as well as knock out one of dem engines."
-  - "Hehe, two bounties, one explosion. Perfect."
+  - N: "Looks like ye can blow the vault on the side, as well as knock out one of dem engines."
+  - N: "Hehe, two bounties, one explosion. Perfect."
 ##  After planting the bomb
-  - "I'd stand back a touch if me was ye by the way..."
+  - N: "I'd stand back a touch if me was ye by the way..."
   - **No voice: Wait until after the bomb explodes, so hold this next voice line for a few seconds**
-  - "OH. ME. TREASURE! START A PLUNDERING!"
+  - N: "OH. ME. TREASURE! START A PLUNDERING!"
 ##  Once you leave the Vault room/reach maximum loot
-  - "Looks like ye've got everything. Now time te get back in once piece."
-  - "Get back to that first ship, and launch back yerself over 'ere."
+  - N: "Looks like ye've got everything. Now time te get back in once piece."
+  - N: "Get back to that first ship, and launch back yerself over 'ere."
 ##  Once within range of the escape cannon
-  - "Quickly Captain, we're a getting out of 'ere!"
-  - "Blast ye' self back to the ship!"
+  - N: "Quickly Captain, we're a getting out of 'ere!"
+  - N: "Blast ye' self back to the ship!"
 
 # Google folder with lines recorded
 https://drive.google.com/drive/folders/19POzlbQUhHZAqcPfelQkKD81qAwbdUV9?usp=drive_link
