@@ -1,5 +1,5 @@
 ## This will be a spot for random lines that the player character will say during the game, in response to certain events.
-Most of these will be bullet points. Each line is separate from others, and should fire as a standalone occurrence.
+Most of these will be bullet points. Each line is separate from others, and should fire as a standalone occurrence. These lines should NOT override the main narrative lines, i.e: if the mission statement lines are playing, these ones shouldn't.
 
 
 ## Low Health
