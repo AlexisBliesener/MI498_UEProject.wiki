@@ -5,6 +5,8 @@
 ### key:
 - S = Captain Skye
 - N = Navigator/Narrator
+- ( ) = Tone/notes about the section. Feel free to forget them, but this is the way it was written in mind. If you can come up with something that sounds even better, or you want to try something else, go for it, but try to do at least 1 take with the written tone, please and thank you :)
+
 
 ##  Start mission
   - N: "Captain Skye! Way to stick the landing! Looks like yer cloud legs are still working right."
@@ -14,15 +16,25 @@
   - N: "Try te find some items for it, and start moving towards our next payday!"
   - S: "Alright, I'm going in! Keep The Lightening Raider at a safe distance!" (This is the ship name of the player)
 ##  Once 1 piece has been collected
+  - S: "Wires, gunpowder, and a few spare parts..."
   - N: "That's it Captain. Now just a few more and we can blow that vault... Skye high?"
+  - S: "Ohhh, no you didn't-" (Aghast at the pun)
   - N: "Yeh I know, that one was bad."
   - N: "I'll see myself out. Let me know when ye find more."
+  - S: "Get back to work" (lighthearted, mostly joking)
+## Additional Piece collected
+  - S: "I can not believe the stuff they lay lying around" (incredulous/disbelief)
+  - S: "Like seriously? Detonators and fuse timers?"
 ##  Once all pieces collected for the bomb and on final ship with vault
+  - S: "Alright, that should be enough."
+  - S: "I'll make the bomb on the way through."
   - N: "Terrrific work Captain!"
   - N: "Now get ta that vault, and let's a see what's inside!"
 ##  Once within range of the bomb location
   - N: "Looks like ye can blow the vault on the side, as well as knock out one of dem engines."
   - N: "Hehe, two bounties, one explosion. Perfect."
+  - S: "Make sure to have the ship prepared."
+  - S: "This is going to have to be a hot exit."
 ##  After planting the bomb
   - N: "I'd stand back a touch if me was ye by the way..."
   - **No voice: Wait until after the bomb explodes, so hold this next voice line for a few seconds**
