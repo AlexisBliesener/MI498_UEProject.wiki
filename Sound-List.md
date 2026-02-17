@@ -4,10 +4,10 @@
 - [x] General switch weapon
 - [x] Jump
 - [x] Footsteps
-- [ ] grab ledge and pull up
-- [ ] Take damage
-- [ ] Low health indicator
-- [ ] Die
+- [x] grab ledge and pull up
+- [x] Take damage
+- [x] Low health indicator
+- [x] Die
 
 ## Blunderbuss
 - [x] Primary Fire
@@ -49,3 +49,8 @@
 
 ## UI
 - [ ] Button click
+
+## VA
+- [x] Objective VA
+- [ ] Player VA
+- [ ] Enemy VA
