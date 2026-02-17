@@ -1,13 +1,40 @@
 ## Player
 - [x] Jog
-- [ ] Jump
-- [ ] Land
+  - [ ] Blunderbuss
+  - [ ] Sword
+  - [ ] Harpoon gun
+- [x] Jump
+  - [ ] Blunderbuss
+  - [ ] Sword
+  - [ ] Harpoon gun
+- [x] Land
+  - [ ] Blunderbuss
+  - [ ] Sword
+  - [ ] Harpoon gun
 - [ ] Grab ledge
+  - [ ] Blunderbuss
+  - [ ] Sword
+  - [ ] Harpoon gun
 - [ ] Pull up from ledge
+  - [ ] Blunderbuss
+  - [ ] Sword
+  - [ ] Harpoon gun
 - [ ] Took damage
+  - [ ] Blunderbuss
+  - [ ] Sword
+  - [ ] Harpoon gun
 - [ ] Died 
+  - [ ] Blunderbuss
+  - [ ] Sword
+  - [ ] Harpoon gun
 - [ ] Idle
-- [ ] Falling
+  - [ ] Blunderbuss
+  - [ ] Sword
+  - [ ] Harpoon gun
+- [x] Falling
+  - [ ] Blunderbuss
+  - [ ] Sword
+  - [ ] Harpoon gun
 - [ ] Fired from cannon
 
 ## Blunderbuss 
