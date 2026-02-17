@@ -1,3 +1,5 @@
+[[Meeting with Susan Bonner]]
+
 [[In-Class Feb 17]]
 
 [[Bungie Weekly Meeting Feb 12]]
