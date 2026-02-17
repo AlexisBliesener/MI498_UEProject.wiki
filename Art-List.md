@@ -52,6 +52,9 @@ Decor/Interactables
 * Bomb
   - [ ] Model
   - [ ] Texture
+* Health pickup
+  - [ ] Model
+  - [ ] Texture
 * Landing gear bars
   - [ ] Model
   - [ ] Texturw
