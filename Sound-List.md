@@ -45,6 +45,7 @@
 - [ ] Platform movement
 - [ ] Ambience
 - [ ] Bomb piece pick up
+- [ ] Explode vault
 - [ ] Loot pick up
 
 ## UI
