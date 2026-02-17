@@ -8,6 +8,7 @@ Or as the game would tell you:
 - [Narrative Characters](Narrative-Characters)
 - [Narrative Ships](Narrative-Ships)
 - [Weapons](Narrative-Weapons)
+- [Piratey-feel](Piratey-Feel-Ideation)
 
 ## In-game stuff
 - [[Bomb-mission voice lines]]
