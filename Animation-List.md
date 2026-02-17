@@ -1,14 +1,14 @@
 ## Player
-- [x] Jog
-  - [ ] Blunderbuss
+- [ ] Jog
+  - [x] Blunderbuss
   - [ ] Sword
   - [ ] Harpoon gun
-- [x] Jump
-  - [ ] Blunderbuss
+- [ ] Jump
+  - [x] Blunderbuss
   - [ ] Sword
   - [ ] Harpoon gun
-- [x] Land
-  - [ ] Blunderbuss
+- [ ] Land
+  - [x] Blunderbuss
   - [ ] Sword
   - [ ] Harpoon gun
 - [ ] Grab ledge
@@ -31,11 +31,14 @@
   - [ ] Blunderbuss
   - [ ] Sword
   - [ ] Harpoon gun
-- [x] Falling
-  - [ ] Blunderbuss
+- [ ] Falling
+  - [x] Blunderbuss
   - [ ] Sword
   - [ ] Harpoon gun
 - [ ] Fired from cannon
+  - [ ] Blunderbuss
+  - [ ] Sword
+  - [ ] Harpoon gun
 
 ## Blunderbuss 
 - [x] Primary fire
