@@ -58,6 +58,9 @@ Decor/Interactables
 * Moving Platforms
   - [ ] Model
   - [ ] Texture
+* Moving Platform Piston
+  - [ ] Model
+  - [ ] Texture
 * Levers LxH 0.5x0.8
   - [x] Model
   - [ ] Texture
