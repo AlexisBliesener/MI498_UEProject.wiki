@@ -1,44 +1,14 @@
 ## Player
-- [ ] Jog
-  - [x] Blunderbuss
-  - [ ] Sword
-  - [ ] Harpoon gun
-- [ ] Jump
-  - [x] Blunderbuss
-  - [ ] Sword
-  - [ ] Harpoon gun
-- [ ] Land
-  - [x] Blunderbuss
-  - [ ] Sword
-  - [ ] Harpoon gun
+- [x] Jog
+- [x] Jump
+- [x] Land
 - [ ] Grab ledge
-  - [ ] Blunderbuss
-  - [ ] Sword
-  - [ ] Harpoon gun
 - [ ] Pull up from ledge
-  - [ ] Blunderbuss
-  - [ ] Sword
-  - [ ] Harpoon gun
 - [ ] Took damage
-  - [ ] Blunderbuss
-  - [ ] Sword
-  - [ ] Harpoon gun
 - [ ] Died 
-  - [ ] Blunderbuss
-  - [ ] Sword
-  - [ ] Harpoon gun
 - [ ] Idle
-  - [ ] Blunderbuss
-  - [ ] Sword
-  - [ ] Harpoon gun
-- [ ] Falling
-  - [x] Blunderbuss
-  - [ ] Sword
-  - [ ] Harpoon gun
+- [x] Falling
 - [ ] Fired from cannon
-  - [ ] Blunderbuss
-  - [ ] Sword
-  - [ ] Harpoon gun
 
 ## Blunderbuss 
 - [x] Primary fire
@@ -46,8 +16,8 @@
 - [ ] Reload
 
 ## Sword
-- [ ] Slash
-- [ ] Dash
+- [x] Slash
+- [x] Dash
 - [ ] Recharge dashes
 
 ## Harpoon Gun
