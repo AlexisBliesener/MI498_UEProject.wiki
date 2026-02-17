@@ -5,29 +5,14 @@ Ship modular kit
 * Walls Captains quaters LxWxH 4m x 0.7m x 4m
   - [x] Model
   - [ ] Texture
-* Middle curived wall bottom LxWxH 4m x 0.7m x 4m
-  - [ ] Model
-  - [ ] Texture
-* Transition curived wall top LxWxH 4m x 0.7m x 4m
-  - [ ] Model
-  - [ ] Texture
-* Transition curived wall bottom LxWxH 4m x 0.7m x 4m
-  - [ ] Model
-  - [ ] Texture
-* Front curived wall top LxWxH 4m x 0.7m x 4m
-  - [ ] Model
-  - [ ] Texture
-* Front curived wall bottom LxWxH 4m x 0.7m x 4m
-  - [ ] Model
-  - [ ] Texture
-* Middle curived wall top LxWxH 4m x 0.7m x 4m
-  - [ ] Model
+* Side Hull Peice LxWxH 4m x 0.7m x 4m
+  - [x] Model
   - [ ] Texture
 * Barrier 
   - [ ] Model
   - [ ] Texture
 * Railings LxWxH 4m x .5m x 2m
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 * Ladders
   - [ ] Model
@@ -89,7 +74,7 @@ Decor/Interactables
   - [ ] Model
   - [ ] Texture
 * Piles of loot / gear pickups LxWxH .8x.8x.5
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 * Piles of loot / gears not pickups
   - [ ] Model
@@ -113,7 +98,7 @@ Decor/Interactables
   - [ ] Model
   - [ ] Texture
 * Crates & Open top Crates small 1m x 1m x 1m (stack) medium 1.5m x 1.5m x 1.5m large 3m x 3m x 3m
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 * Pirate flags
   - [ ] Model
@@ -161,7 +146,7 @@ Player
   - [ ] Model high poly
   - [ ] Texture
 * Prosthetic Connection
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 * Harpoon gun
   - [ ] Model
@@ -170,7 +155,7 @@ Player
   - [x] Model
   - [ ] Texture
 * Sword
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 
 Enemies 
