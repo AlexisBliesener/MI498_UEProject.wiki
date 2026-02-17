@@ -1,3 +1,29 @@
 ## Notes from the talk with Bonner
 
-- 
+- Tattoo that says tattoo was funny to professors
+- Cannon is controllable?
+  - Yes
+- Way to target?
+  - Yes, showing player arc
+- Should likely make a kill box if we don't have it yet already
+- Are we doing player model and going to show 3rd person at all?
+   - Planning to pull out and certain parts, which is why we'll need it.
+- Is light just a place holder at the moment?
+  - Yes. Bloom is really strong right now, will need some more adjustment.
+- The gears on the blunderbuss feel like they're just glued on without function, but that might be ok...
+- Is style more steam-punk funny in a way, or should it be functional? The thick and chubby stuff adds to the comedy more than functionality right now.
+- Largest challenge is making things look functional in non-realistic settings. Feels like right now they look tacked/glued on, not like they're operating the weapon.
+- All the other weapons from concepts look functional, the blunderbuss looks more comical due to the gears.
+  - Gauge instead of gears perhaps?
+- Might be good to have 3 different crosshairs, so each one is unique
+- Some kind of indicator on the health bar to show that it is health.
+  - Can show stylization in the UI to bring out what we're looking for.
+  - Use gears, pipes, other things we want to have in our major theme play into the UI
+- Susan liked the looks more of what the UI wireframes are looking like in Figma than the current in-engine stuff (no duh)
+- Susan likes the overall idea so far, likes the prosthetics a lot. Could maybe even exaggerate the idea even more?
+- Needs to find the mood of comic or serious or funny. If funny and comical, stylization needs to be exaggerated more. 
+- Current blunderbuss looks more like a regular weapon, not a prosthetic.
+  - Show where the arm connects?
+  - Strapping the weapon on and off?
+- Asking about the score system, what does a pirate want, what do they think is fun?
+  - Score is more a way to show off the loot and what they're doing, as a sort of fun, replay able grading.
