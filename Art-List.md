@@ -57,7 +57,7 @@ Decor/Interactables
   - [ ] Texture
 * Landing gear bars
   - [ ] Model
-  - [ ] Texturw
+  - [ ] Texture
 * Moving Platforms
   - [ ] Model
   - [ ] Texture
