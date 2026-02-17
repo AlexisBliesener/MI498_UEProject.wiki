@@ -2,13 +2,8 @@
 90 min
 
 ## Agenda
-1. Review Bungie Feedback
-2. Design Questions
-3. Character and Game art Presentation
 
 ## Goals
 
 ## Notes
-[[In Class Notes Feb 17]]
-
-[[Meeting with Susan Bonner]]
+Talk about player face and other va faces
