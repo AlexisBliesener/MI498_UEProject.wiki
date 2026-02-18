@@ -52,7 +52,7 @@ Decor/Interactables
 * Bomb peices x3
   - [ ] Model
   - [ ] Texture
-* Bomb
+* Bomb LxWxH 0.5m x 0.5m x 0.5m
   - [ ] Model
   - [ ] Texture
 * Health pickup
@@ -61,7 +61,7 @@ Decor/Interactables
 * Landing gear bars
   - [ ] Model
   - [ ] Texture
-* Moving Platforms
+* Moving Platforms  LxWxH 5m x 5m x 0.25 m
   - [ ] Model
   - [ ] Texture
 * Moving Platform Piston
