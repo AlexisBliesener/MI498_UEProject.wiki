@@ -29,7 +29,7 @@ Ship modular kit
 * Doors
   - [ ] Model
   - [ ] Texture
-* Crows nest
+* Crows nest LxWxH 6m x 6m x 2m
   - [ ] Model
   - [ ] Texture
 * Rope / Pulley
