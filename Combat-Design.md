@@ -79,3 +79,10 @@ Short range fast attack, doesn’t have to reload and deals consistent DPS
 
 ### Other Info
 - Player should have 20 HP, and Explosive Barrels should do 12 damage. The player and Brute should be the only things able to survive it.
+
+- Occasionally enemies will drop health pickups.
+  - Random chance, starting at 10%.
+  - Just needs to be collided with to be picked up
+  - Immediate health gain.
+  - 5 health per pickup
+  - All enemies will have same drop chance (if possible though, would be a good idea to build in case they could be individually changed, we may want to play with the drop rates at some point.)
