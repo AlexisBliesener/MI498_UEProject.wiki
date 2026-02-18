@@ -25,3 +25,5 @@ Other related variables will be in the [[Harpoon]] blueprint.
   - The FOV that the camera while switch to when ADS
 - ADS Slow Movement Percentage
   - The percent by which movement and look speed will be slowed when ADS
+- Harpoon Release Jump Force
+  - The force added to the player when they release the harpoon with a jump
