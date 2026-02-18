@@ -1,28 +1,33 @@
-### [THIS WILL BE UPDATED SOON TO MOVE ALL VARIBLES INTO `BP_AverageEnemy`] 
 # Overview
-This component will control the Average Enemy. Based on [High Concept Document](https://docs.google.com/document/d/1y7TXF8hWoRVUnCY0O7IiF8TwYakI8iQo/edit)
+This component will control the Average Enemy. Based on [Combat Design](https://github.com/AlexisBliesener/MI498_UEProject/wiki/Combat-Design)
 
 ## How to Edit
 The Average Enemy blueprint is located in the `Enemies/AverageEnemy` folder and is called `BP_AverageEnemy`
 
-## Variables 
-### Health
-- Max Health
+## Variables (All variables are inside the `Default` category)
+### AttackStartDistance:
+- This is the range when enemy start to start the attacking behavior. For example, if this player is in this distance, that means the enemy sees the player and it will move towards the player 
+### AttackPerformDistance:
+- This is the range when the enemy starts to perform the attack (Shooting the pistol). Usually is less than the AttackStartDistance. So the enemy can get closer to the player and then ATTACK! 
+### Debug:
+- Check this if you want to see the distance of AttackStartDistance or AttackPerformDistance. 
+### PatrolRadius:
+- The radius to generate a random patrol point around the spawn point of the enemy.
+### - **Health**
+- Max Health _**(Editable/Shown only in the default blueprint)**_
   - The max amount of health the player will have
-### Weapon
-- Weapon Blueprint 
+### - **Weapon**
+- Weapon Blueprint _**(Editable/Shown only in the default blueprint)**_
   - The weapon blueprint for the enemy 
+- DamagePrimaryWeapon: 
+  - Damage amount for the pistol 
+- AttackCooldown
+  - The cooldown time between each shot
 
-## How to Change the damage amount for this enemy? 
-To change the damage amount go to `Content\Weapons\BP_Pistol.uasset` and then `weapon base` and `damage`
+## Debugging 
 
-## How to Change AI settings for this enemy? 
-Go to `Content\AI\StateTrees\AverageEnemy\ST_AverageEnemy.uasset` 
+<img width="1329" height="811" alt="image" src="https://github.com/user-attachments/assets/bac08f99-25d3-43c3-bbec-7c4911faa976" />
 
-<img width="484" height="192" alt="image" src="https://github.com/user-attachments/assets/b24979db-c04a-4cef-857a-4dce17e20b06" />
 
-- **AttackRange**: This is when the enemy starts to attack the player (Chase the player)
-- **bIsPlayerInRange**: IGNORE IT PLEASE 
-- **DistanceToPlayer**: IGNORE IT PLEASE 2
-- **MoveCloseToPlayer**: How close the enemy needs to be before it starts performing an attack [in this case, shooting the pistol]
-- **AttackDelay**: The time between each attack [in this case, the delay between pistol shots]
+- **AttackStartDistance**: YELLOW Circle (If the player is within this range, the enemy will move toward the player until it reaches the AttackPerformDistance and then start shooting)
+- **AttackPerformDistance**: RED Circle 
