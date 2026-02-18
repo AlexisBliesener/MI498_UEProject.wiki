@@ -2,6 +2,9 @@ Ship modular kit
 * Floors/Wood Panels 4x4 meters
   - [x] Model
   - [ ] Texture
+- Floor triangle
+  - [ ] Model
+  - [ ] Texture
 * Walls Captains quaters LxWxH 4m x 0.7m x 4m
   - [x] Model
   - [ ] Texture
