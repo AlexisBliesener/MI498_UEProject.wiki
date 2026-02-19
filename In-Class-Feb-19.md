@@ -8,4 +8,6 @@
 
 ## Goals
 
+1. Prepare team to log bugs after playtesting
+
 ## Notes
