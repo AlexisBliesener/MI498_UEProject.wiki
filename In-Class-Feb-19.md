@@ -1,9 +1,11 @@
 ## Approximate Meeting Time
-90 min
+45 min
 
 ## Agenda
+
+1. Dicuss Bug Backlog 
+2. Talk about player on UI and VA on UI
 
 ## Goals
 
 ## Notes
-Talk about player on ui and va on ui
