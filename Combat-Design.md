@@ -69,7 +69,7 @@ Short range fast attack, doesn’t have to reload and deals consistent DPS
 - Health: 30 HP (probably will be decreasing)
 - Behavior: Sight range is about the same as the blunderbuss range. Chases player down once he has line of sight, then doesn't stop until they're outside that range again.
 
-### Swinger
+### Swinging Enemy
 - Speed: Set speed and distance while swinging, after throwing bomb should be about 80% player speed
 - Attack: Throws bomb, which is a slow projectile and should have about half the explosion radius of the explosive barrel. Should be easy to avoid with movement abilities but hard to outrun and deal 8 damage (can also hit enemies and destroy breakable walls). Can throw a bomb once every 5 seconds.
    - If the player is too close, he uses a knife to deal 2 damage in half the range of the sword.
