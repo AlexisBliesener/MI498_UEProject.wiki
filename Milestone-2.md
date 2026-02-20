@@ -1,4 +1,4 @@
-# Milestone 2 Feedback Notes (Reorganized by Theme)
+# Milestone 2 Feedback Notes
 
 ------------------------------------------------------------------------
 
