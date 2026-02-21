@@ -59,21 +59,21 @@ Short range fast attack, doesn’t have to reload and deals consistent DPS
 
 ### Average Enemy (change name to Crewmate?)
 - Speed: Should be the same speed to around 20% faster than the player on the ground
-- Attack: Pistol shot. 3 damage, should be able to hit players walking in a straight line but not strafing or in the air. Attack once every 2-3 seconds, about half the range of the blunderbuss.
-- Health: 10 HP (dies in 1 shot from harpoon, 2 from blunderbuss, 3 hits from sword)
+- Attack: Pistol shot. 3 damage, should be able to hit players walking in a straight line but not strafing or in the air. Attack once every 2.5 seconds, about half the range of the blunderbuss.
+- Health: 10 HP (dies in 1 shot from harpoon, 2 from blunderbuss, 3 hits from sword).
 - Behavior: Sight range is about the same as harpoon shot range. Moves towards player and then stays in place near the edge of their pistol's range, only moves again to get back within range if player runs away.
 
 ### Brute
 - Speed: Should be about 60% player speed
 - Attack: Big punch attack. Should deal 6 damage and be very accurate. Has about a second of windup before the hit but should attack fast, since avoiding him won't be difficult. Same range as sword.
-- Health: 30 HP (probably will be decreasing)
+- Health: 20 HP.
 - Behavior: Sight range is about the same as the blunderbuss range. Chases player down once he has line of sight, then doesn't stop until they're outside that range again.
 
 ### Swinging Enemy
 - Speed: Set speed and distance while swinging, after throwing bomb should be about 80% player speed
-- Attack: Throws bomb, which is a slow projectile and should have about half the explosion radius of the explosive barrel. Should be easy to avoid with movement abilities but hard to outrun and deal 8 damage (can also hit enemies and destroy breakable walls). Can throw a bomb once every 5 seconds.
+- Attack: Throws bomb, which is a slow projectile and should have about half the explosion radius of the explosive barrel. Should be easy to avoid with movement abilities but hard to outrun and deal 6 damage (can also hit enemies and destroy breakable walls). Can throw a bomb once every 3 seconds.
    - If the player is too close, he uses a knife to deal 2 damage in half the range of the sword.
-- Health: 10 HP, drops bomb with a 3-second fuse time if he dies before throwing it.
+- Health: 10 HP.
 - Behavior: Swings along path until he sees player within blunderbuss range. Could go to nearest solid ground near his path to throw bomb, or just drop it at the closest point of his swing once they're within half of blunderbuss range.
    - If the player gets within about 3x sword range, he rushes in for melee attacks.
 
