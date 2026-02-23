@@ -43,7 +43,7 @@
 ##  Once you leave the Vault room/reach maximum loot
   - N: "Looks like ye've got everything. Now time te get back in once piece."
   - N: "Get back to that first ship, and launch yerself back over 'ere."
-  - S: "Well, no time like the present to escape immanent death. (if this line is hard to say, feel free to switch up the wording, such as immanent death -> certain death)
+  - S: "Well, no time like the present to escape certain death. 
 ##  Once within range of the escape cannon
   - N: "Quickly Captain, we're a getting out of 'ere!"
   - N: "Blast ye' self back to the ship!"
