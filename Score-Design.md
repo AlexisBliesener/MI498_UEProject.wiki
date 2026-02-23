@@ -12,7 +12,7 @@ This will be where all information related to the scoring system is stored.
 - Kill 5 enemies while air born: 2,500
 - Kill 4 enemies with alternating weapons: 2,500 (does not have to be in order, just needs to be a different kill than the previous weapon. Could be achieved with only 2 weapons)
 - Spend 20 seconds in mid-air: 2,500
-- Kill 3 enemies with the environment:  (this can be either an exploding barrel OR dragging an enemy off the map with the harpoon gun, as they'll hit the kill box (hopefully))
+- Kill 3 enemies with the environment: 2,500 (this can be either an exploding barrel OR dragging an enemy off the map with the harpoon gun, as they'll hit the kill box (hopefully))
 - Kill 3 enemies with a sword dash: 2,500
 - Kill 4 enemies within 10 seconds of each other: 2,500
 
