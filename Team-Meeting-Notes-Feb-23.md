@@ -27,7 +27,8 @@ Quote from Evan for inspiration: "My entire job is just to fuck around in a vide
 - Pushing barrels?
 
 
-Answers:
+## Answers:
+### picking a direction
 - Original design was more time trial than exploration
 - Is possible to get more of both by making the timer longer
 - Are they mutually exclusive? 
@@ -49,35 +50,40 @@ Answers:
   - Alerts all of the enemies to charge you?
   - Need to kill them off before you get it
 
-
+### cannon aiming
 - Change to mouse aiming for the cannon
 
+### getting stuck on the side of the ship
 - Make the dash a bigger movement
 - Make values higher on sword and harpoon gun 
 
-
+### tutorial / controls
 - Thinks having a tutorial would be really good to get 
 - Wait till after playtesting to see if one is truly needed
 - Put controls on the itch page for playtesting
 
+### piloting ships
 - Whole new feature.... No
 
+### What makes it different than a regular pirate
 - Vertically movement
 - clouds
 
+### motion sickness
 - Ignored
 - Mouse sensitivity settings?
 - Motion blur bringing it down?
-
 - Note: ships wobbling in the sky?
   - #I like this
 
+### Swinging vs reeling first
+- Swinging first
 - With the move away from the timer at the start this is not needed anymore
 - Have to stop moving to press a button which feels weird
 - Encourages using the swing 
 - Encourages using the other weapons while swinging around, other way you cant
 
-
+### Player image and crew image in UI
 - Player image looks weird if they are not talking
 - If we already have health bar and health number do we really need this?
 - Confusing if just showing the health and not responding to va?
@@ -94,8 +100,10 @@ Answers:
 - Crew pictures, yellow light?
 - Still images for all of them for the VA only
 
+### side mission scoring
 - Flat sub mission scores for exploration based game
 
+### interations with exploding barrels
 - stationary any projectile can explode them?
 - enemies dont want to shot them its their own cargo?
 - if we are intentionally placing, no interaction
