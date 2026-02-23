@@ -21,6 +21,7 @@ This will be where all information related to the scoring system is stored.
   ~~- 500, 500, 1K, 2K, 4K, 8K = 16,000~~
 - Flat point values:
   - Each mission worth 2,500: 15,000
+
   ~~- Same as above, but last mission worth 3,500 = 16,000 (to keep it the same as the first calculation)~~
 
 
