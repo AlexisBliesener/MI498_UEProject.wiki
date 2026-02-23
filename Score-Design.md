@@ -9,19 +9,19 @@ This will be where all information related to the scoring system is stored.
 - Points gained per second you stay in the Vault: 500 pts (10k after 20 seconds, 20k after 40 seconds, returning to start should take about 10-20 seconds with no detours)
 
 ## Mission Sub-Objectives
-- Kill 5 enemies while air born:
-- Kill 4 enemies with alternating weapons:  (does not have to be in order, just needs to be a different kill than the previous weapon. Could be achieved with only 2 weapons)
-- Spend 20 seconds in mid-air: 
+- Kill 5 enemies while air born: 2,500
+- Kill 4 enemies with alternating weapons: 2,500 (does not have to be in order, just needs to be a different kill than the previous weapon. Could be achieved with only 2 weapons)
+- Spend 20 seconds in mid-air: 2,500
 - Kill 3 enemies with the environment:  (this can be either an exploding barrel OR dragging an enemy off the map with the harpoon gun, as they'll hit the kill box (hopefully))
-- Kill 3 enemies with a sword dash: 
-- Kill 4 enemies within 10 seconds of each other: 
+- Kill 3 enemies with a sword dash: 2,500
+- Kill 4 enemies within 10 seconds of each other: 2,500
 
 ### Sub-mission score ideas:
-- Increasing point values: 
-  - 500, 500, 1K, 2K, 4K, 8K = 16,000
+~~- Increasing point values:~~
+  ~~- 500, 500, 1K, 2K, 4K, 8K = 16,000~~
 - Flat point values:
   - Each mission worth 2,500: 15,000
-  - Same as above, but last mission worth 3,500 = 16,000 (to keep it the same as the first calculation)
+  ~~- Same as above, but last mission worth 3,500 = 16,000 (to keep it the same as the first calculation)~~
 
 
 ## Enemy Kill Scores
