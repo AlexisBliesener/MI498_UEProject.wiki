@@ -1,5 +1,5 @@
 ## Bungie Weekly Meeting Concerns:
-Quote from Evan for inspiration: "My Evan's entire job is just to fuck around in a video game"
+Quote from Evan for inspiration: "My entire job is just to fuck around in a video game"
 
 - Time to lock in concerns: 
   - Still feeling like one path even thought we tried to make it exploring. Time makes it feel feel like a time trial. Which one are we doing? Scope on our player intention is to large. 
