@@ -94,7 +94,7 @@ Decor/Interactables
 * Exploding Barrel LxWxH 0.6x0.6x0.85
   - [x] Model
   - [ ] Texture
-* Barrel Stand
+* Barrel Stand LxWxH 4m x 1m x 2m
   - [ ] Model
   - [ ] Texture
 * Anchor
