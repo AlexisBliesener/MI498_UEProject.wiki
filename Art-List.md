@@ -11,6 +11,9 @@ Ship modular kit
 * Side Hull Peice LxWxH 4m x 0.7m x 4m
   - [x] Model
   - [ ] Texture
+* Front Hull Peice LxWxH 4m x 0.7m x 4m
+  - [x] Model
+  - [ ] Texture
 * Barrier 
   - [ ] Model
   - [ ] Texture
@@ -33,7 +36,7 @@ Ship modular kit
   - [ ] Model
   - [ ] Texture
 * Crows nest LxWxH 6m x 6m x 2m
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 * Rope / Pulley
   - [ ] Model
@@ -50,10 +53,10 @@ Decor/Interactables
   - [ ] Model
   - [ ] Texture
 * Bomb peices x3
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 * Bomb LxWxH 0.5m x 0.5m x 0.5m
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 * Health pickup
   - [ ] Model
@@ -62,7 +65,7 @@ Decor/Interactables
   - [ ] Model
   - [ ] Texture
 * Moving Platforms  LxWxH 5m x 5m x 0.25 m
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 * Moving Platform Piston
   - [ ] Model
@@ -158,7 +161,7 @@ Player
   - [x] Model
   - [ ] Texture
 * Harpoon gun
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 * Blunderbuss
   - [x] Model
