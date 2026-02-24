@@ -32,7 +32,7 @@ Ship modular kit
 * Mast LxWxH 1x1x40 1x1x30
   - [x] Model 
   - [ ] Texture
-* Doors
+* Doors LxWxH 3m x 1m x 3.7m
   - [ ] Model
   - [ ] Texture
 * Crows nest LxWxH 6m x 6m x 2m
@@ -67,7 +67,7 @@ Decor/Interactables
 * Moving Platforms  LxWxH 5m x 5m x 0.25 m
   - [x] Model
   - [ ] Texture
-* Moving Platform Piston
+* Moving Platform Piston LxWxH 5m x 5m x extendable
   - [ ] Model
   - [ ] Texture
 * Levers LxH 0.5x0.8
