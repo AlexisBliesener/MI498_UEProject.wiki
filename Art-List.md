@@ -23,7 +23,7 @@ Ship modular kit
 * Ladders
   - [ ] Model
   - [ ] Texture
-* stairs
+* stairs LxWxH 5m x 3m x 4m
   - [ ] Model
   - [ ] Texture
 * Sails LxWxH 1x21x1 1x17x1
