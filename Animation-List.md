@@ -4,11 +4,14 @@
 - [x] Land
 - [ ] Grab ledge
 - [ ] Pull up from ledge
-- [ ] Took damage
-- [ ] Died 
+- [x] Took damage
+- [x] Died 
 - [ ] Idle
+  - [x] blunderbuss and harpoon
+  - [ ] sword
 - [x] Falling
 - [ ] Fired from cannon
+- [ ] Enter cannon
 
 ## Blunderbuss 
 - [x] Primary fire
@@ -31,8 +34,8 @@
 
 ## Transistions
 - [ ] Sword to Harpoon Gun
-- [ ] Sword to Blunderbuss
-- [ ] Blunderbuss to Sword
+- [x] Sword to Blunderbuss
+- [x] Blunderbuss to Sword
 - [ ] Blunderbuss to Harpoon Gun
 - [ ] Harpoon Gun to Sword
 - [ ] Harpoon Gun to Blunderbuss
