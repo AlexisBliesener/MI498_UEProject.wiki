@@ -27,7 +27,7 @@
 
 ## Average Enemy
 - [ ] Fire
-- [ ] Take damage
+- [x] Take damage
 
 ## Brute
 - [ ] Punch
@@ -44,8 +44,8 @@
 - [ ] Toggle lever
 - [ ] Platform movement
 - [ ] Ambience
-- [ ] Bomb piece pick up
-- [ ] Explode vault
+- [x] Bomb piece pick up
+- [x] Explode vault
 - [ ] Loot pick up
 
 ## UI
@@ -53,5 +53,5 @@
 
 ## VA
 - [x] Objective VA
-- [ ] Player VA
+- [x] Player VA
 - [ ] Enemy VA
