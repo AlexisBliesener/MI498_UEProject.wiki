@@ -2,16 +2,15 @@
 # Overview
 This component will control the Swinging Enemy. Based on [Combat Design](https://github.com/AlexisBliesener/MI498_UEProject/wiki/Combat-Design)
 
+## Behaviour: 
+- He will swing until he sees a player wihtin `AttackStartDistance`. He will jump to the highest ground and the furthest point from the player ([Example](#example)) and then he will throw a bomb every `AttackCooldown` seconds. If the player tries to get closer to the enemy `Chase Range` then it will start following the player until it reaches `Melee Range` and then it will attack her (knife) 😓. If the enemy was chasing the player and the player was able to get out of the chase range then the enemy will stop following the player and wait `Wait Before Return to Swing` seconds and then the enemy will go back to swinging again! ([Example2](#example-2)) 
+
 ## How to Edit
 The Swinging Enemy blueprint is located in the `Enemies/SwingingEnemy` folder and is called `BP_SwingingEnemy`
 
 ## Variables (All variables are inside the `Default` category)
-### `AttackStartDistance`:
-- This is the range when enemy starts the attacking behavior. When the player reaches this distance, the swinging enemy will jump to the highest point and start throwing bombs. 
 ### `Debug`:
 - Check this if you want to see the distance of AttackStartDistance or Chase Range or Melee Range.
-### ~~AttackPerformDistance~~ [**IGNORE**]
-### ~~PatrolRadius~~ [**IGNORE**]
 ### - **Swinging**
 - `Swing Thrust Force`: 
 	- This is how much force to make the swinging enemy SWING
@@ -46,6 +45,10 @@ The Swinging Enemy blueprint is located in the `Enemies/SwingingEnemy` folder an
 - `Max Health` _**(Editable/Shown only in the default blueprint)**_
   - The max amount of health the enemy will have
 ### - **Combat**
+- `AttackStartDistance`:
+	- This is the range when enemy starts the attacking behavior. When the player reaches this distance, the swinging enemy will jump to the highest point and start throwing bombs.
+- ~~AttackPerformDistance~~ [**IGNORE**]
+- ~~PatrolRadius~~ [**IGNORE**]
 - `Melee Range`: 
 	- if the player is inside this range the enemy will stab the player (it should be less than the chase range)
 - `Melee ZTolerance`: 
@@ -75,10 +78,6 @@ The Swinging Enemy blueprint is located in the `Enemies/SwingingEnemy` folder an
 
 - **Cable Length**: RED Lines
 - **Max Swing Angle Degrees**: Blue Line
-
-## Behaviour: 
-- He will swing until he sees a player wihtin `AttackStartDistance`. He will jump to the highest ground and the furthest point from the player ([Example](#example)) and then he will throw a bomb every `AttackCooldown` seconds. If the player tries to get closer to the enemy `Chase Range` then it will start following the player until it reaches `Melee Range` and then it will attack her (knife) 😓. If the enemy was chasing the player and the player was able to get out of the chase range then the enemy will stop following the player and wait `Wait Before Return to Swing` seconds and then the enemy will go back to swinging again! ([Example2](#example-2)) 
-
 
 
 #### Example
