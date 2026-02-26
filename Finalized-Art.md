@@ -20,17 +20,26 @@
 <img alt="image" src="https://github.com/user-attachments/assets/756f1065-92a8-492e-b339-761061b46ff9" />
 
 ## Cannon
-<img alt="image" src="https://github.com/user-attachments/assets/cd2ef0cb-dbac-4691-9c30-7f4ec62e69bb" />
+<img alt="image" src="https://github.com/user-attachments/assets/6c976edb-9ee1-4db2-b4a9-dccb24062428" />
 
 ## Lever 
-<img alt="image" src="https://github.com/user-attachments/assets/a2c73485-9c21-492f-b00f-e0ec4a0fb834" />
+<img alt="image" src="https://github.com/user-attachments/assets/d946e529-bf2b-4ebb-a3c2-d081dd36f137" />
 
 ## Loot Pile 
-<img alt="image" src="https://github.com/user-attachments/assets/b14d2e61-0a45-4fd4-ba84-b81257efc9de" />
+<img alt="image" src="https://github.com/user-attachments/assets/182fab07-3f6e-4eaf-90f1-72518d3fe230" />
+
+## Exploding Barrel
+<img alt="image" src="https://github.com/user-attachments/assets/f42327ca-4d2b-40ab-8baa-8cc39f2e2de3" />
 
 ## Crates
 <img alt="image" src="https://github.com/user-attachments/assets/5f3c43b6-c814-45a4-aa3d-2dd81e2efe30" />
 <img alt="image" src="https://github.com/user-attachments/assets/ae264399-0eaf-426a-8b2e-c10b415605ae" />
+
+## Bomb
+<img alt="image" src="https://github.com/user-attachments/assets/7cbfc48a-649b-4b26-9a1f-53c81d861f4e" />
+
+## Moving Platform
+<img alt="image" src="https://github.com/user-attachments/assets/5d76eaf3-a570-4ccb-abae-9f5a8fab1914" />
 
 ## Mast and Sails
 <img alt="image" src="https://github.com/user-attachments/assets/52784400-bac4-49e6-8793-f2d86d22d8be" />
@@ -47,14 +56,11 @@
 ## Wooden Wall
 <img alt="image" src="https://github.com/user-attachments/assets/80a79781-cd01-4430-8ad0-f6fe489a51ba" />
 
-## Hull Side Piece
-<img alt="image" src="https://github.com/user-attachments/assets/7132fff7-c1c9-424f-a3c9-bdd9d192e18d" />
+## Hull Pieces
+<img alt="image" src="https://github.com/user-attachments/assets/0636d5a7-3589-46a3-8934-c9aaddd973ca" />
 
 ## Railing
 <img alt="image" src="https://github.com/user-attachments/assets/ac98ced6-ee80-4903-8295-6407de585018" />
-
-## Moving Platform
-<img alt="image" src="https://github.com/user-attachments/assets/5d76eaf3-a570-4ccb-abae-9f5a8fab1914" />
 
 ## Cross Hair
 <img alt="image" src="https://github.com/user-attachments/assets/ed4f575f-8d1f-4ada-ac74-333ef9682e9a" />
