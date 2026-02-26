@@ -66,7 +66,7 @@
 <img alt="image" src="https://github.com/user-attachments/assets/ac98ced6-ee80-4903-8295-6407de585018" />
 
 ## Cross Hair
-<img alt="image" src="https://github.com/user-attachments/assets/ed4f575f-8d1f-4ada-ac74-333ef9682e9a" />
+<img alt="image" src="https://github.com/user-attachments/assets/14a2bf8d-c7ec-467e-bc29-342e6fa169bd" />
 
 ## Health Bar
 <img alt="image" src="https://github.com/user-attachments/assets/50d00f61-247a-4446-8fa4-0ed057f8a316" />
