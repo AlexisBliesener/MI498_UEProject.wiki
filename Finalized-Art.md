@@ -41,6 +41,9 @@
 ## Wooden Deck Floor
 <img alt="image" src="https://github.com/user-attachments/assets/99b41c0a-1032-42b4-9c77-0ca917e7312b" />
 
+## Floor Material
+<img alt="image" src="https://github.com/user-attachments/assets/1415d472-e871-42cc-8c75-4c44781a9d44" />
+
 ## Wooden Wall
 <img alt="image" src="https://github.com/user-attachments/assets/80a79781-cd01-4430-8ad0-f6fe489a51ba" />
 
