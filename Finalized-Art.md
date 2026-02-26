@@ -35,6 +35,9 @@
 ## Mast and Sails
 <img alt="image" src="https://github.com/user-attachments/assets/52784400-bac4-49e6-8793-f2d86d22d8be" />
 
+## Crows Nest
+<img alt="image" src="https://github.com/user-attachments/assets/fe94772d-be55-4c1e-a9e0-91cf0170293b" />
+
 ## Wooden Deck Floor
 <img alt="image" src="https://github.com/user-attachments/assets/99b41c0a-1032-42b4-9c77-0ca917e7312b" />
 
@@ -46,6 +49,9 @@
 
 ## Railing
 <img alt="image" src="https://github.com/user-attachments/assets/14efcc59-cf5f-4f8d-99f8-02ebee04c087" />
+
+## Moving Platform
+<img alt="image" src="https://github.com/user-attachments/assets/5d76eaf3-a570-4ccb-abae-9f5a8fab1914" />
 
 ## Cross Hair
 <img alt="image" src="https://github.com/user-attachments/assets/ed4f575f-8d1f-4ada-ac74-333ef9682e9a" />
