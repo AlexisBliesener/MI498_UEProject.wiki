@@ -51,7 +51,7 @@
 <img alt="image" src="https://github.com/user-attachments/assets/7132fff7-c1c9-424f-a3c9-bdd9d192e18d" />
 
 ## Railing
-<img alt="image" src="https://github.com/user-attachments/assets/14efcc59-cf5f-4f8d-99f8-02ebee04c087" />
+<img alt="image" src="https://github.com/user-attachments/assets/ac98ced6-ee80-4903-8295-6407de585018" />
 
 ## Moving Platform
 <img alt="image" src="https://github.com/user-attachments/assets/5d76eaf3-a570-4ccb-abae-9f5a8fab1914" />
