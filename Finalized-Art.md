@@ -16,6 +16,9 @@
 ## Sword
 <img alt="image" src="https://github.com/user-attachments/assets/2cfbc7e9-f6e0-4b0c-ad04-cc8e3d80f7c7" />
 
+## Harpoon Gun
+<img alt="image" src="https://github.com/user-attachments/assets/ed593e5e-5dff-4a4a-95fc-6adc5178fc54" />
+
 ## Arm Prosthetic
 <img alt="image" src="https://github.com/user-attachments/assets/756f1065-92a8-492e-b339-761061b46ff9" />
 
