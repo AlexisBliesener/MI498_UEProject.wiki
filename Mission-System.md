@@ -18,10 +18,12 @@ The player blueprint is located in the MissionSystem folder and is called BP_Mis
   - Enemy class to spawn for combat waves
 - Enemy Spawn Points
   - World actors used as enemy spawn locations
-- Stage One Time Limit
-  - How much time the player will have to complete stage one, in seconds
-- Stage Two Additional Time
-  - How much additional time the player will get to complete stage two, in seconds
+- Exit Cannon
+  - The cannon that the player will use to return to their own ship
+- Planted Bomb
+  - The bomb that will explode the vault
+- Ships
+  - The Ship blueprints holding all peices of the ships
 - Stage Three Additional Time
   - How much additional time the player will get to complete stage three, in seconds
 - Time in Vault to Collect Single Loot
