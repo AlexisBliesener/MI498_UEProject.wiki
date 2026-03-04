@@ -5,7 +5,7 @@
 <img alt="image" src="https://github.com/user-attachments/assets/3c384880-71d9-4995-8e2a-474030a1b9e5" />
 
 ## Average Enemy
-<img alt="image" src="https://github.com/user-attachments/assets/986081d6-3715-4131-b543-f0e5f5c3067c" />
+<img alt="image" src="https://github.com/user-attachments/assets/6adc92fc-99ac-4ab8-9da7-4c7e4479a659" />
 
 ## Swinging Enemy
 <img  alt="image" src="https://github.com/user-attachments/assets/d3073a7e-bd74-4396-9dad-655cb63d8a04" />
