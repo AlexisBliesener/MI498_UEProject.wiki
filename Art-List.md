@@ -1,5 +1,5 @@
 Ship modular kit
-* Floors/Wood Panels 4x4 meters
+* Floors/Wood Panels LxWxH 4m x 4m x 0.04m
   - [x] Model
   - [ ] Texture
 - Floor triangle
