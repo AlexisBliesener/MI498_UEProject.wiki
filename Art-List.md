@@ -24,7 +24,7 @@ Ship modular kit
   - [ ] Model
   - [ ] Texture
 * stairs LxWxH 5m x 3m x 4m
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 * Sails LxWxH 1x21x1 1x17x1
   - [x] Model
@@ -33,7 +33,7 @@ Ship modular kit
   - [x] Model 
   - [ ] Texture
 * Doors LxWxH 3m x 1m x 3.7m
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 * Crows nest LxWxH 6m x 6m x 2m
   - [x] Model
@@ -68,7 +68,7 @@ Decor/Interactables
   - [x] Model
   - [ ] Texture
 * Moving Platform Piston LxWxH 5m x 5m x extendable
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 * Levers LxH 0.5x0.8
   - [x] Model
@@ -95,7 +95,7 @@ Decor/Interactables
   - [x] Model
   - [ ] Texture
 * Barrel Stand LxWxH 4m x 1m x 2m
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 * Anchor
   - [ ] Model
