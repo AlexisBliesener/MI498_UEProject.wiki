@@ -82,7 +82,7 @@ Decor/Interactables
 * Keys
   - [ ] Model
   - [ ] Texture
-* Treasure chest
+* Treasure chest LxWxH 1.8m x 1m x 1.2m
   - [ ] Model
   - [ ] Texture
 * Piles of loot / gear pickups LxWxH .8x.8x.5
