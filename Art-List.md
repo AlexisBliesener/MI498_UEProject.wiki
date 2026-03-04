@@ -112,7 +112,7 @@ Decor/Interactables
 * Crates & Open top Crates small 1m x 1m x 1m (stack) medium 1.5m x 1.5m x 1.5m large 3m x 3m x 3m
   - [x] Model
   - [ ] Texture
-* Pirate flags
+* Pirate flags LxWxH 4m x 3m x 0.1m
   - [ ] Model
   - [ ] Texture
 * Lighting (lamps/torches)
