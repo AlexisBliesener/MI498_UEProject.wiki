@@ -58,7 +58,7 @@ Decor/Interactables
 * Bomb LxWxH 0.5m x 0.5m x 0.5m
   - [x] Model
   - [ ] Texture
-* Health pickup
+* Health pickup LxWxH 0.3m x 0.3m x 0.5m 
   - [ ] Model
   - [ ] Texture
 * Landing gear bars
