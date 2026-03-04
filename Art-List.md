@@ -49,7 +49,7 @@ Decor/Interactables
 * Cannons LxWxH 3.78 x 3.78 x 0.319 
   - [x] Model
   - [ ] Texture
-* Cannon Balls
+* Cannon Balls LxWxH 0.6m x 0.6m x 0.6m
   - [ ] Model
   - [ ] Texture
 * Bomb peices x3
