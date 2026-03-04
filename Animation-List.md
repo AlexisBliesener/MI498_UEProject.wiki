@@ -24,21 +24,21 @@
 - [ ] Recharge dashes
 
 ## Harpoon Gun
-- [ ] Fire harpoon
+- [x] Fire harpoon
 - [ ] Hang from harpoon in hand (include legs)
 - [ ] Hang from harpoon attached to side (include legs)
-- [ ] Reload harpoon
+- [x] Reload harpoon
 - [ ] Pull player to harpoon
 - [ ] ADS
 - [ ] Fire harpoon ADS
 
 ## Transistions
-- [ ] Sword to Harpoon Gun
+- [x] Sword to Harpoon Gun
 - [x] Sword to Blunderbuss
 - [x] Blunderbuss to Sword
-- [ ] Blunderbuss to Harpoon Gun
-- [ ] Harpoon Gun to Sword
-- [ ] Harpoon Gun to Blunderbuss
+- [x] Blunderbuss to Harpoon Gun
+- [x] Harpoon Gun to Sword
+- [x] Harpoon Gun to Blunderbuss
 
 ## Brute
 - [ ] Primary attack
