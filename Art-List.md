@@ -184,7 +184,7 @@ Enemies
   - [ ] Model high poly
   - [ ] Texture
 * Pistol (for average guy)
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 * Bomb (for swinging guy)
   - [ ] Model
