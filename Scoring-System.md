@@ -22,6 +22,8 @@ The scoring manager blueprint is located in the ScoringSystem folder and is call
   - Base score awarded for killing a Swinger enemy
 - Airtime Score
   - Score added per second while airborne
+- Breakable Wall Score
+  - Score awared for breaking a breakable wall
 - In Air Kill Bonus
   - Flat bonus added if a kill happens midair
 - After Bomb Plant Global Mult
