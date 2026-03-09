@@ -163,6 +163,12 @@ Player
 * Harpoon gun
   - [x] Model
   - [ ] Texture
+- Harpoon
+  - [ ] Model
+  - [ ] Texture
+- Rope
+  - [ ] Model
+  - [ ] Texture
 * Blunderbuss
   - [x] Model
   - [ ] Texture
