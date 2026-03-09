@@ -16,6 +16,8 @@ The sword blueprint is located in the Weapons folder and is called BP_Sword.
   - The max amount of dash charges 
 - Dash Invincibility Seconds
   - How many seconds of invincibility the player will get after dashing
+- Dash Damage
+  - Amount of damage applied to actors hit during the dash
 
 ### Weapon Base
 - Range
