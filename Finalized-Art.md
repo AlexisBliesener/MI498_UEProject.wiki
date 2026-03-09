@@ -7,6 +7,9 @@
 ## Average Enemy
 <img alt="image" src="https://github.com/user-attachments/assets/6adc92fc-99ac-4ab8-9da7-4c7e4479a659" />
 
+## Average Enemy Pistol
+<img alt="image" src="https://github.com/user-attachments/assets/bff05451-43b0-4f9b-9636-62ef260ebfd9" />
+
 ## Swinging Enemy
 <img  alt="image" src="https://github.com/user-attachments/assets/d3073a7e-bd74-4396-9dad-655cb63d8a04" />
 
