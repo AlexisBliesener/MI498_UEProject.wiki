@@ -26,8 +26,11 @@ Ship modular kit
 * stairs LxWxH 5m x 3m x 4m
   - [x] Model
   - [ ] Texture
-* Sails LxWxH 1x21x1 1x17x1
+* Sails closed LxWxH 1x21x1 1x17x1
   - [x] Model
+  - [ ] Texture
+- Sails Open Rectangle sail LxWxH 17m x 0.1m x 8m Triangle sail LxWxH 15m x 0.1m x 9m
+  - [ ] Model
   - [ ] Texture
 * Mast LxWxH 1x1x40 1x1x30
   - [x] Model 
@@ -76,7 +79,7 @@ Decor/Interactables
 * Mechanical things/gears
   - [ ] Model
   - [ ] Texture
-* Steering wheel
+* Steering wheel LxWxH 1m x 1m x 2m
   - [ ] Model
   - [ ] Texture
 * Keys
@@ -115,7 +118,7 @@ Decor/Interactables
 * Pirate flags LxWxH 4m x 2.5m x 0.1m
   - [x] Model
   - [ ] Texture
-* Lighting (lamps/torches)
+* Lighting (lamps/torches) LxWxH 0.5m x 0.5m x 1m
   - [ ] Model
   - [ ] Texture
 * Bottles (yellow light)
@@ -167,7 +170,6 @@ Player
   - [ ] Model
   - [ ] Texture
 - Rope
-  - [ ] Model
   - [ ] Texture
 * Blunderbuss
   - [x] Model
