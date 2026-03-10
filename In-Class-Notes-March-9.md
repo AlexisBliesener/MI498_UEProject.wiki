@@ -29,3 +29,8 @@
 - I think there should be some damage knockback against enemies when using the blunderbuss, especially if you use the double shot and are close up to something. The brute no being moved after I used the double shot at perfect range feels off, and like it would be a cool way to get some more breathing room potentially. Could also lead to environmental kills, which would be very fun.
   - would be cool, add to blunderbuss
   - perchance the sword dash
+
+
+
+- changing key binds yellow light
+- rowboats moving along paths
