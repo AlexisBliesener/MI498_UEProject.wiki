@@ -49,14 +49,14 @@
 
 ## Average Enemy
 - [ ] Primary attack
-- [ ] Jog
+- [x] Jog
 - [ ] Idle
 - [ ] Took damage
 - [ ] Died
 
 ## Swinging Enemy
 - [ ] Primary attack
-- [ ] Swing from rope
+- [x] Swing from rope
 - [ ] Idle
 - [ ] Took damage
 - [ ] Died
