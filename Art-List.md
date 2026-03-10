@@ -41,7 +41,7 @@ Ship modular kit
 * Crows nest LxWxH 6m x 6m x 2m
   - [x] Model
   - [ ] Texture
-* Rope / Pulley
+* Rope / Pulley LxWxH 1.5m x 0.7m x 3m
   - [ ] Model
   - [ ] Texture
 * Air plane motors
@@ -83,6 +83,9 @@ Decor/Interactables
   - [ ] Model
   - [ ] Texture
 * Keys
+  - [ ] Model
+  - [ ] Texture
+- Sand Bags LxWxH 0.5m x 0.5m x 1m LxWxH 1m x 1m x 1.5m LxWxH 1m x 2m x 1m
   - [ ] Model
   - [ ] Texture
 * Treasure chest LxWxH 1.8m x 1m x 1.2m
