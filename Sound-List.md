@@ -29,16 +29,19 @@
 ## Average Enemy
 - [x] Fire
 - [x] Take damage
+- [ ] foot steps
 
 ## Brute
 - [ ] Punch
 - [x] Take damage
+- [ ] foot steps
 
 ## Swinging enemy
 - [x] Throw bomb
 - [ ] Punch
 - [x] Take damage
 - [ ] Swing Noise
+- [ ] foot steps
 
 ## Environment
 - [x] Cannon fire
