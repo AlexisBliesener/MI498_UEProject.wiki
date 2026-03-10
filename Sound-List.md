@@ -26,21 +26,21 @@
 - [x] Reel in player
 
 ## Average Enemy
-- [ ] Fire
+- [x] Fire
 - [x] Take damage
 
 ## Brute
 - [ ] Punch
-- [ ] Take damage
+- [x] Take damage
 
 ## Swinging enemy
-- [ ] Throw bomb
+- [x] Throw bomb
 - [ ] Punch
-- [ ] Take damage
+- [x] Take damage
 - [ ] Swing Noise
 
 ## Environment
-- [ ] Cannon fire NEED TO FIX
+- [x] Cannon fire
 - [ ] Toggle lever
 - [ ] Platform movement
 - [ ] Ambience
