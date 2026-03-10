@@ -35,3 +35,4 @@
 - changing key binds yellow light
 - rowboats moving along paths
 - Perhaps if when you died and came back, you could have a unique short voice line like, "I'm glad you're ok, let's try that again."
+- sound feedback when you dont have enough ammo to shoot, blunderbuss
