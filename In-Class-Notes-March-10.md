@@ -30,7 +30,7 @@
   - would be cool, add to blunderbuss
   - perchance the sword dash
 
-
+## Additional Notes from playtesting feedback
 
 - changing key binds yellow light
 - rowboats moving along paths
