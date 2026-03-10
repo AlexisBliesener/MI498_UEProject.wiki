@@ -13,6 +13,7 @@
 - [x] Primary Fire
 - [x] Secondary Fire
 - [x] Reload
+- [ ] Tried to fire with not enough ammo
 
 ## Sword
 - [x] Primary Fire
