@@ -42,7 +42,7 @@
 
 ## Brute
 - [ ] Primary attack
-- [ ] Jog
+- [x] Jog
 - [ ] Idle
 - [ ] Took damage
 - [ ] Died
