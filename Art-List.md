@@ -50,7 +50,7 @@ Decor/Interactables
   - [x] Model
   - [ ] Texture
 * Cannon Balls LxWxH 0.6m x 0.6m x 0.6m
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 * Bomb peices x3
   - [x] Model
@@ -59,7 +59,7 @@ Decor/Interactables
   - [x] Model
   - [ ] Texture
 * Health pickup LxWxH 0.3m x 0.3m x 0.5m 
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 * Landing gear bars
   - [ ] Model
@@ -67,7 +67,7 @@ Decor/Interactables
 * Moving Platforms  LxWxH 5m x 5m x 0.25 m
   - [x] Model
   - [ ] Texture
-* Moving Platform Piston LxWxH 5m x 5m x extendable
+* Moving Platform flight mechanism LxWxH 5m x 5m x extendable
   - [x] Model
   - [ ] Texture
 * Levers LxH 0.5x0.8
@@ -83,7 +83,7 @@ Decor/Interactables
   - [ ] Model
   - [ ] Texture
 * Treasure chest LxWxH 1.8m x 1m x 1.2m
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 * Piles of loot / gear pickups LxWxH .8x.8x.5
   - [x] Model
@@ -113,7 +113,7 @@ Decor/Interactables
   - [x] Model
   - [ ] Texture
 * Pirate flags LxWxH 4m x 2.5m x 0.1m
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 * Lighting (lamps/torches)
   - [ ] Model
@@ -155,7 +155,7 @@ Decor/Interactables
 Player
 * Player model (and weapon arm base) 1.85m Tall
   - [x] Model blockout
-  - [ ] Model high poly
+  - [x] Model high poly
   - [ ] Texture
 * Prosthetic Connection
   - [x] Model
@@ -179,7 +179,7 @@ Player
 Enemies 
 * Average guy model
   - [x] Model blockout
-  - [ ] Model high poly
+  - [x] Model high poly
   - [ ] Texture
 * Swinging guy model
   - [ ] Model blockout
@@ -193,5 +193,5 @@ Enemies
   - [x] Model
   - [ ] Texture
 * Bomb (for swinging guy)
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
