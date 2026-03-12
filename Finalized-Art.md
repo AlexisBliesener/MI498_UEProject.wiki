@@ -53,6 +53,12 @@
 <img alt="image" src="https://github.com/user-attachments/assets/5f3c43b6-c814-45a4-aa3d-2dd81e2efe30" />
 <img alt="image" src="https://github.com/user-attachments/assets/ae264399-0eaf-426a-8b2e-c10b415605ae" />
 
+## Cannon Ball
+<img alt="image" src="https://github.com/user-attachments/assets/244f5cb0-b73c-4d16-95e5-321a46d705a1" />
+
+## Health Pickup
+<img alt="image" src="https://github.com/user-attachments/assets/840ca370-3d4b-4d64-b1ce-de52e24e7efd" />
+
 ## Bomb
 <img alt="image" src="https://github.com/user-attachments/assets/7cbfc48a-649b-4b26-9a1f-53c81d861f4e" />
 
@@ -74,6 +80,9 @@
 
 ## Wooden Wall
 <img alt="image" src="https://github.com/user-attachments/assets/80a79781-cd01-4430-8ad0-f6fe489a51ba" />
+
+## Stairs
+<img alt="image" src="https://github.com/user-attachments/assets/f93b45fa-c8f7-4eb6-8b33-6948b86bad06" />
 
 ## Hull Pieces
 <img alt="image" src="https://github.com/user-attachments/assets/0636d5a7-3589-46a3-8934-c9aaddd973ca" />
