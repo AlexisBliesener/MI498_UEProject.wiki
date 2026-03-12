@@ -2,7 +2,7 @@
 <img alt="image" src="https://github.com/user-attachments/assets/c59a0d16-d667-4e7d-b6fa-6e8f4f81aaea" />
 
 ## Brute
-<img alt="image" src="https://github.com/user-attachments/assets/3c384880-71d9-4995-8e2a-474030a1b9e5" />
+<img alt="image" src="https://github.com/user-attachments/assets/18d00a5f-48b0-43a4-9fbf-57c38e90cec3" />
 
 ## Average Enemy
 <img alt="image" src="https://github.com/user-attachments/assets/6adc92fc-99ac-4ab8-9da7-4c7e4479a659" />
