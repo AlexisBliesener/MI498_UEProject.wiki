@@ -96,6 +96,12 @@
 ## Cross Hair
 <img alt="image" src="https://github.com/user-attachments/assets/e9276fb8-390c-4f94-98b6-50470d05851b" />
 
-## Health Bar
+## Health Bar (subject to change)
 <img alt="image" src="https://github.com/user-attachments/assets/50d00f61-247a-4446-8fa4-0ed057f8a316" />
+
+## Score Icon
+<img alt="ScoreIcon" src="https://github.com/user-attachments/assets/cdc0ee5e-df6c-4827-a9ae-cc9ac048b535" />
+
+## 3rd Stage Timer
+<img alt="image" src="https://github.com/user-attachments/assets/35231039-767d-4953-a28a-77f2cc41fad0" />
 
