@@ -69,6 +69,9 @@
 <img alt="image" src="https://github.com/user-attachments/assets/5d76eaf3-a570-4ccb-abae-9f5a8fab1914" />
 <img alt="image" src="https://github.com/user-attachments/assets/e5a968f2-a04b-4f35-b968-c591a6ea0114" />
 
+## Door
+<img alt="image" src="https://github.com/user-attachments/assets/94df508c-7bef-40b3-9880-22601bb96aea" />
+
 ## Mast and Sails
 <img alt="image" src="https://github.com/user-attachments/assets/52784400-bac4-49e6-8793-f2d86d22d8be" />
 
@@ -76,10 +79,7 @@
 <img alt="image" src="https://github.com/user-attachments/assets/fe94772d-be55-4c1e-a9e0-91cf0170293b" />
 
 ## Wooden Deck Floor
-<img alt="image" src="https://github.com/user-attachments/assets/99b41c0a-1032-42b4-9c77-0ca917e7312b" />
-
-## Floor Material
-<img alt="image" src="https://github.com/user-attachments/assets/1415d472-e871-42cc-8c75-4c44781a9d44" />
+<img alt="image" src="https://github.com/user-attachments/assets/67523d30-9a9d-4e00-9d65-67f6ace818f9" />
 
 ## Wooden Wall
 <img alt="image" src="https://github.com/user-attachments/assets/80a79781-cd01-4430-8ad0-f6fe489a51ba" />
