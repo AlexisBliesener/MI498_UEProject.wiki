@@ -56,6 +56,9 @@
 ## Cannon Ball
 <img alt="image" src="https://github.com/user-attachments/assets/244f5cb0-b73c-4d16-95e5-321a46d705a1" />
 
+## Barrel Rack
+<img alt="image" src="https://github.com/user-attachments/assets/63250b09-b2fd-4b91-b21f-9df7a3d8faf7" />
+
 ## Health Pickup
 <img alt="image" src="https://github.com/user-attachments/assets/840ca370-3d4b-4d64-b1ce-de52e24e7efd" />
 
