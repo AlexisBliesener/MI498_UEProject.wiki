@@ -13,8 +13,14 @@
 ## Swinging Enemy
 <img  alt="image" src="https://github.com/user-attachments/assets/d3073a7e-bd74-4396-9dad-655cb63d8a04" />
 
+## Swinging
+<img alt="swingingbomb" src="https://github.com/user-attachments/assets/2d72c43c-9fa0-4c2b-b882-1c81f9a71116" />
+
 ## Blunderbuss
-<img alt="image" src="https://github.com/user-attachments/assets/cc316208-6778-4047-9ab4-db8724499c44" />
+<img alt="blunderbuss" src="https://github.com/user-attachments/assets/5acf12c4-8333-4748-907b-ea867d34be74" />
+
+## Blunderbuss Reload Tools
+<img alt="blunderbussreload" src="https://github.com/user-attachments/assets/dd7d2d88-7a09-428f-a77e-9f66272c4eb8" />
 
 ## Sword
 <img alt="image" src="https://github.com/user-attachments/assets/2cfbc7e9-f6e0-4b0c-ad04-cc8e3d80f7c7" />
