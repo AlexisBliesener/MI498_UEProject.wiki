@@ -34,6 +34,12 @@
 ## Loot Pile 
 <img alt="image" src="https://github.com/user-attachments/assets/182fab07-3f6e-4eaf-90f1-72518d3fe230" />
 
+## Treasure Chest
+<img alt="image" src="https://github.com/user-attachments/assets/8acfb52d-f0a5-4da8-a1c6-80c692826dd0" />
+
+## Pirate Flag
+<img alt="image" src="https://github.com/user-attachments/assets/2447bd55-9569-46bf-8743-ecb5b09b4a3a" />
+
 ## Exploding Barrel
 <img alt="image" src="https://github.com/user-attachments/assets/f42327ca-4d2b-40ab-8baa-8cc39f2e2de3" />
 
@@ -46,6 +52,7 @@
 
 ## Moving Platform
 <img alt="image" src="https://github.com/user-attachments/assets/5d76eaf3-a570-4ccb-abae-9f5a8fab1914" />
+<img alt="image" src="https://github.com/user-attachments/assets/e5a968f2-a04b-4f35-b968-c591a6ea0114" />
 
 ## Mast and Sails
 <img alt="image" src="https://github.com/user-attachments/assets/52784400-bac4-49e6-8793-f2d86d22d8be" />
