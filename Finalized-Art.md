@@ -100,7 +100,7 @@
 <img alt="image" src="https://github.com/user-attachments/assets/50d00f61-247a-4446-8fa4-0ed057f8a316" />
 
 ## Score Icon
-<img alt="ScoreIcon" src="https://github.com/user-attachments/assets/cdc0ee5e-df6c-4827-a9ae-cc9ac048b535" />
+<img width="631" height="573" alt="image" src="https://github.com/user-attachments/assets/65268cf4-fbca-403b-b9d5-d27e689506a5" />
 
 ## 3rd Stage Timer
 <img alt="image" src="https://github.com/user-attachments/assets/35231039-767d-4953-a28a-77f2cc41fad0" />
