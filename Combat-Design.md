@@ -11,18 +11,19 @@ This includes Weapons, enemies, certain interactables, moment to moment gameplay
 Best at long range and large movements
 - LMB: Shoot harpoon, after shooting the player will zip-line to the point it attached to.
   - Single shot, long reload that de-spawns previous harpoon
-  - Highest single shot damage, 10 damage regardless of range.
+  - Deals 8 damage regardless of range.
   - Harpoon remains stuck into target until reloaded
   - Has pendulum physics from harpoon anchor point
   - When harpoon is already fired, hold button to swing the player around the object.
   - Visual indicator: have a cable going from barrel of harpoon gun to harpoon object anchor point
-  - R key to reload, which de-spawns the old harpoon. Reload should take 2-3 seconds.
+  - R key or Jump to reload, which de-spawns the old harpoon. Reload should take 2-3 seconds.
 - RMB: Hold to aim down sights
   - Decreases movement/turning speed, zooms in camera
 - Swinging Features:
   - Momentum builds while swinging
   - Add rope pull-in effect before reaching max rope range
   - Movement control and readability prioritized
+  - Jumping from harpoon while swinging/reeling in detaches player from line and increases their momentum
 - Pros: High damage and range, best movement
 - Cons: Hardest to hit moving target with, slow to fire, having harpoon out limits other movement
 
@@ -45,13 +46,13 @@ Medium range with bullet spread, comfortable generalist weapon
 ### Sword
 Short range fast attack, doesn’t have to reload and deals consistent DPS
 - LMB: Hold to slash repeatedly with sword
-  - Low damage but can swing really quickly. 4 damage per hit, swing once every half second when holding button.
+  - Low damage but can swing really quickly. 6 damage per hit, swing once every half second when holding button.
   - Short range but really easy to hit enemies within that range (wide hitbox)
 - Right Mouse Button: Dash
-  - Burst movement, moves in the direction that the player is looking
+  - Burst movement, moves in the direction that the player is looking and cancels other momentum
   - Gives about a half-second of invincibility frames while dashing
-  - Can be used for high jump/vertical movement but doesn’t get a ton of range
-  - 3 charges that reset upon touching ground
+  - Can be used for high jump/vertical movement but has limited range due to charges
+  - 3 charges that reset upon touching ground, 6 damage per dash
 - Pros: Simple to understand, consistent DPS, freedom of movement
 - Cons: Short range, low single hit damage, can’t move super far
 
@@ -59,13 +60,13 @@ Short range fast attack, doesn’t have to reload and deals consistent DPS
 
 ### Average Enemy (change name to Crewmate?)
 - Speed: Should be the same speed to around 20% faster than the player on the ground
-- Attack: Pistol shot. 3 damage, should be able to hit players walking in a straight line but not strafing or in the air. Attack once every 2.5 seconds, about half the range of the blunderbuss.
-- Health: 10 HP (dies in 1 shot from harpoon, 2 from blunderbuss, 3 hits from sword).
+- Attack: Pistol shot. 2 damage, should be able to hit players walking in a straight line but not strafing or in the air. Attack once every 2.5 seconds, about half the range of the blunderbuss.
+- Health: 10 HP (dies in 2 hits from most weapons).
 - Behavior: Sight range is about the same as harpoon shot range. Moves towards player and then stays in place near the edge of their pistol's range, only moves again to get back within range if player runs away.
 
 ### Brute
 - Speed: Should be about 60% player speed
-- Attack: Big punch attack. Should deal 6 damage and be very accurate. Has about a second of windup before the hit but should attack fast, since avoiding him won't be difficult. Same range as sword.
+- Attack: Big punch attack. Should deal 4 damage and be very accurate. Has about a second of windup before the hit but should attack fast, since avoiding him won't be difficult. Same range as sword.
 - Health: 20 HP.
 - Behavior: Sight range is about the same as the blunderbuss range. Chases player down once he has line of sight, then doesn't stop until they're outside that range again.
 
@@ -79,6 +80,7 @@ Short range fast attack, doesn’t have to reload and deals consistent DPS
 
 ### Other Info
 - Player should have 20 HP, and Explosive Barrels should do 12 damage. The player and Brute should be the only things able to survive it.
+- Player health is inflated to 200 in current build, enemy damage is currently multiplied by 10 to compensate.
 
 - Occasionally enemies will drop health pickups.
   - Random chance, starting at 10%.
