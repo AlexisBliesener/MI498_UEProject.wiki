@@ -14,8 +14,13 @@ This page will have specifics on everything the player will be able to interact 
 
 ## Treasure Pickups
 - Grab these to increase score, randomly scattered around the map
+- Pile of gold and gears
+- Automatically picked up
+
+## Treasure Chest
+- Big score increase pickup!
 - Treasure chest full of gold and gears
-- E to pick up
+- E to open
 
 ## Bomb Parts
 - 3 of these required to open command ship's Vault and add 1 minute to the timer
@@ -38,17 +43,16 @@ This page will have specifics on everything the player will be able to interact 
 - Used to activate/stop some moving platforms OR open captain's quarters on some ships
 
 ## Moving Platforms
-- Move along set paths (look like they're suspended from cables)
+- Move along set paths (look like pistons or suspended from cables)
 - Some hold enemies
 - Some can be moved with levers, others constantly move along path
 
-## Destructible Walls (yellow light)
+## Destructible Walls
 - Differently colored panels of wall/floor, destroyed upon getting hit with explosion
 - Can only be destroyed by explosive barrels
 
 ## Explosive Barrels
 - Fun red barrel with skull and crossbones
-- Explosion should defeat all enemies in a radius except for Brute (deals 50% of their HP in damage)
+- Explosion should defeat all enemies in a radius
 - Should deal 60% of player's HP in damage and send them FLYING
 - Destroys breakable walls
-- E to pick up and carry around
