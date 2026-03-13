@@ -18,30 +18,29 @@ This is where we will make decisions on player stats such as movement, health, a
 - Right Mouse Button: Aim down sights
 - R key: Reload harpoon
 - While harpoon is out, can't move further from it without reloading
-- Harpoon will start by zipping to the point, like a zip-line
-  - Players can reactivate the button to then swing on the rope instead of zipping to the point.
+- Harpoon will start by swinging, can move with arrow keys to gain momentum
+  - Players can hold the button 
 - Press reload button to detach the harpoon point early.
 
 ### Blunderbuss Controls
 - Left Mouse Button: Fire one slug
 - Right Mouse Button: Fire both slugs
-- R key: Reload harpoon
-- Firing slugs moves view upwards
-- Blunderbuss shots move player while airborne
-- Can use while grappling.
+- R key: Reload slugs
+- Firing slugs moves view upwards and then back down
+- Blunderbuss shots move player while airborne, much more knockback on double shot
 
 ### Cutlass Controls
 - Left Mouse Button: Sword slash
-- Right Mouse Button: Quick dash, half second of iframes. 3 charges.
+- Right Mouse Button: Quick dash, half second of iframes. 3 charges and deals damage.
   - Charges reset upon touching back down on the ground
   - On the ground, effectively have infinite charges. Currently, this is intentional.
-- Can dash into the air for basically a double jump!
+- Can dash into the air for multiple jumps that cancel air momentum
 
 ## Player Health
 - Player has 20 HP (same system as enemies for standardization, and because swinger bombs + explosive barrels can affect both player and enemies)
-- Basic enemy does 3 damage
-- Brawler does 6 damage
-- Swinger bomb does 8 damage
+- Basic enemy does 2 damage
+- Brawler does 4 damage
+- Swinger bomb does 6 damage
 - Swinger melee does 2 damage
 - Explosive Barrels do 12 damage
 
