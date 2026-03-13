@@ -3,8 +3,8 @@ This page will go into detail on game objectives and game loops.
 
 ## Stage 1: Build the Bomb
 - Players start at the bottom of flotilla and must make their way to the vault on the Command Ship at the top
-- 4 minute timer at first (needs testing, increased from 2 to give more time to explore)
-- Bomb pieces are stored in Captain's Quarters of medium-sized Main Ships, near the bottom of the flotilla
+- No timer, just exploration
+- Bomb pieces are stored in Captain's Quarters of the middle small ship, the medium right ship, and the crow's nest of the medium left ship.
 - Each Captain's Quarters is opened via lever on the ship
 - Killing enemies gives score and clears way, but not required
 
@@ -15,8 +15,8 @@ This page will go into detail on game objectives and game loops.
 - Opening Vault Door causes the door and ship's side engine to explode
 
 ## Stage 3: Loot and Leave
-- Reduced gravity (50% of original) as ships are now falling, +1 minute to timer
-  - This is more for the ships, player should still fall at the same pace.
+- Reduced gravity as ships are now falling, 2 minute timer to leave
+  - This is more for the ships, player should still fall at the same pace. (yellow light)
 - Parts of lower ships are destroyed (yellow light)
 - Vault gives constant score increase for time spent in it, enemies will spawn in waves to attack
 - All treasure score is doubled after vault is opened
