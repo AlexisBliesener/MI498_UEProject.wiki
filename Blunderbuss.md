@@ -18,6 +18,10 @@ The blunderbuss blueprint is located in the Weapons folder and is called BP_Blun
   - Curve that controls the camera recoil of the primary shot
 - Secondary Recoil Curve
   - Curve that controls the camera recoil of the secondary shot
+- Enemy Knockback Force Primary
+  - X value is the knockback applied away from the player onto the enemy, Y value is the knockback applied upwards. Applies only for the primary attack.
+- Enemy Knockback Force Secondary
+  - X value is the knockback applied away from the player onto the enemy, Y value is the knockback applied upwards. Applies only for the secondary attack.
 
 ### Weapon Base
 - Range
