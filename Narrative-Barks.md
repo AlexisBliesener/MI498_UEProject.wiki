@@ -3,7 +3,7 @@
 
 ## Player Death
 - "Captain..? CAPTAIN!!!"
-- ""So the tale of Saoirse Skye ends here..." (sur-shuh)
+- "So the tale of Saoirse Skye ends here..." (sur-shuh)
 - "Fly high Captain... fly high"
 
 
