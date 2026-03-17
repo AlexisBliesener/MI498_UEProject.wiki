@@ -3,7 +3,7 @@ Ship modular kit
   - [x] Model
   - [ ] Texture
 - Floor triangle
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 * Walls Captains quaters LxWxH 4m x 0.7m x 4m
   - [x] Model
@@ -30,7 +30,7 @@ Ship modular kit
   - [x] Model
   - [ ] Texture
 - Sails Open Rectangle sail LxWxH 17m x 0.1m x 8m Triangle sail LxWxH 15m x 0.1m x 9m
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 * Mast LxWxH 1x1x40 1x1x30
   - [x] Model 
@@ -42,7 +42,7 @@ Ship modular kit
   - [x] Model
   - [ ] Texture
 * Rope / Pulley LxWxH 1.5m x 0.7m x 3m
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 * Air plane motors
   - [ ] Model
@@ -80,13 +80,13 @@ Decor/Interactables
   - [ ] Model
   - [ ] Texture
 * Steering wheel LxWxH 1m x 1m x 2m
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 * Keys
   - [ ] Model
   - [ ] Texture
 - Sand Bags LxWxH 0.5m x 0.5m x 1m LxWxH 1m x 1m x 1.5m LxWxH 1m x 2m x 1m
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 * Treasure chest LxWxH 1.8m x 1m x 1.2m
   - [x] Model
@@ -122,7 +122,7 @@ Decor/Interactables
   - [x] Model
   - [ ] Texture
 * Lighting (lamps/torches) LxWxH 0.5m x 0.5m x 1m
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 * Bottles (yellow light)
   - [ ] Model
@@ -170,10 +170,10 @@ Player
   - [x] Model
   - [ ] Texture
 - Harpoon
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 - Rope
-  - [ ] Texture
+  - [x] Texture
 * Blunderbuss
   - [x] Model
   - [ ] Texture
@@ -187,12 +187,12 @@ Enemies
   - [x] Model high poly
   - [ ] Texture
 * Swinging guy model
-  - [ ] Model blockout
+  - [x] Model blockout
   - [ ] Model high poly
   - [ ] Texture
 * Brute model
   - [x] Model blockout
-  - [ ] Model high poly
+  - [x] Model high poly
   - [ ] Texture
 * Pistol (for average guy)
   - [x] Model
