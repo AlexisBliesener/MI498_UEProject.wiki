@@ -29,7 +29,7 @@
 ## Average Enemy
 - [x] Fire
 - [x] Take damage
-- [ ] foot steps
+- [x] foot steps
 
 ## Brute
 - [x] Punch
