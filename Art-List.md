@@ -44,7 +44,7 @@ Ship modular kit
 * Rope / Pulley LxWxH 1.5m x 0.7m x 3m
   - [x] Model
   - [ ] Texture
-* Air plane motors
+* Air plane motors LxWxH 20m x 10m x 10m
   - [ ] Model
   - [ ] Texture
 
@@ -64,7 +64,7 @@ Decor/Interactables
 * Health pickup LxWxH 0.3m x 0.3m x 0.5m 
   - [x] Model
   - [ ] Texture
-* Landing gear bars
+* Landing gear bars LxWxH 46m x 2m x 4m
   - [ ] Model
   - [ ] Texture
 * Moving Platforms  LxWxH 5m x 5m x 0.25 m
@@ -103,16 +103,16 @@ Decor/Interactables
 * Barrel Stand LxWxH 4m x 1m x 2m
   - [x] Model
   - [ ] Texture
-* Anchor
+* Anchor LxWxH 3m x 1m x 4m
   - [ ] Model
   - [ ] Texture
 * Rope Pile
   - [ ] Model
   - [ ] Texture
-* Rope Ratlines
+* Rope Ratlines LxWxH 12.5m x 0.5m x 25m 20m x 0.5m x 40m 30m x 0.5m x 60m
   - [ ] Model
   - [ ] Texture
-* Chains
+* Chains Link LxWxH 0.7m x 0.3m x 1m
   - [ ] Model
   - [ ] Texture
 * Crates & Open top Crates small 1m x 1m x 1m (stack) medium 1.5m x 1.5m x 1.5m large 3m x 3m x 3m
@@ -145,7 +145,7 @@ Decor/Interactables
 * Candles (yellow light)
   - [ ] Model
   - [ ] Texture
-* Buckets (yellow light)
+* Buckets LxWxH 0.3m x 0.3m x 0.3m
   - [ ] Model
   - [ ] Texture
 * Sack Bags (yellow light)
