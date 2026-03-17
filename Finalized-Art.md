@@ -1,20 +1,15 @@
+# Table of Contents
+* [**Player**](#Player-and-Weapons)
+* [**Enemies**](#Enemies-and-Weapons)
+* [**Interactables**](#Interactables)
+* [**Environment**](#Environment)
+* [**Ship Kit**](#Ship-Kit)
+* [**UI**](#UI)
+
+
+# Player and Weapons
 ## Player Character
 <img alt="image" src="https://github.com/user-attachments/assets/c59a0d16-d667-4e7d-b6fa-6e8f4f81aaea" />
-
-## Brute
-<img alt="image" src="https://github.com/user-attachments/assets/18d00a5f-48b0-43a4-9fbf-57c38e90cec3" />
-
-## Average Enemy
-<img alt="image" src="https://github.com/user-attachments/assets/6adc92fc-99ac-4ab8-9da7-4c7e4479a659" />
-
-## Average Enemy Pistol
-<img alt="image" src="https://github.com/user-attachments/assets/bff05451-43b0-4f9b-9636-62ef260ebfd9" />
-
-## Swinging Enemy
-<img  alt="image" src="https://github.com/user-attachments/assets/d3073a7e-bd74-4396-9dad-655cb63d8a04" />
-
-## Swinging
-<img alt="swingingbomb" src="https://github.com/user-attachments/assets/2d72c43c-9fa0-4c2b-b882-1c81f9a71116" />
 
 ## Blunderbuss
 <img alt="blunderbuss" src="https://github.com/user-attachments/assets/5acf12c4-8333-4748-907b-ea867d34be74" />
@@ -31,6 +26,29 @@
 ## Arm Prosthetic
 <img alt="image" src="https://github.com/user-attachments/assets/756f1065-92a8-492e-b339-761061b46ff9" />
 
+# Enemies and Weapons
+## Brute
+![image png](https://github.com/user-attachments/assets/e68ddde2-d63e-43a1-8732-273a5c4fe1c4)
+
+## Average Enemy
+<img alt="image" src="https://github.com/user-attachments/assets/6adc92fc-99ac-4ab8-9da7-4c7e4479a659" />
+
+## Average Enemy Pistol
+<img alt="image" src="https://github.com/user-attachments/assets/bff05451-43b0-4f9b-9636-62ef260ebfd9" />
+
+## Swinging Enemy
+<img  alt="image" src="https://github.com/user-attachments/assets/d3073a7e-bd74-4396-9dad-655cb63d8a04" />
+
+## Swinging Enemy Bomb
+<img alt="swingingbomb" src="https://github.com/user-attachments/assets/2d72c43c-9fa0-4c2b-b882-1c81f9a71116" />
+
+# Interactables
+## Bomb
+![Screenshot_2026-03-17_023325 png](https://github.com/user-attachments/assets/c7cf3b85-f468-4c87-bd10-464e009e7033)
+
+## Health Pickup
+<img alt="image" src="https://github.com/user-attachments/assets/840ca370-3d4b-4d64-b1ce-de52e24e7efd" />
+
 ## Cannon
 <img alt="image" src="https://github.com/user-attachments/assets/6c976edb-9ee1-4db2-b4a9-dccb24062428" />
 
@@ -43,11 +61,22 @@
 ## Treasure Chest
 <img alt="image" src="https://github.com/user-attachments/assets/8acfb52d-f0a5-4da8-a1c6-80c692826dd0" />
 
-## Pirate Flag
-<img alt="image" src="https://github.com/user-attachments/assets/2447bd55-9569-46bf-8743-ecb5b09b4a3a" />
-
 ## Exploding Barrel
 <img alt="image" src="https://github.com/user-attachments/assets/f42327ca-4d2b-40ab-8baa-8cc39f2e2de3" />
+
+## Moving Platform
+<img alt="image" src="https://github.com/user-attachments/assets/5d76eaf3-a570-4ccb-abae-9f5a8fab1914" />
+<img alt="image" src="https://github.com/user-attachments/assets/e5a968f2-a04b-4f35-b968-c591a6ea0114" />
+
+## Door
+<img alt="image" src="https://github.com/user-attachments/assets/94df508c-7bef-40b3-9880-22601bb96aea" />
+
+## Steering Wheel
+![Screenshot_2026-03-17_023337 png](https://github.com/user-attachments/assets/7c0c0a2c-553b-44f3-9d04-356483db4202)
+
+# Environment 
+## Pirate Flag
+<img alt="image" src="https://github.com/user-attachments/assets/2447bd55-9569-46bf-8743-ecb5b09b4a3a" />
 
 ## Crates
 <img alt="image" src="https://github.com/user-attachments/assets/5f3c43b6-c814-45a4-aa3d-2dd81e2efe30" />
@@ -59,19 +88,7 @@
 ## Barrel Rack
 <img alt="image" src="https://github.com/user-attachments/assets/63250b09-b2fd-4b91-b21f-9df7a3d8faf7" />
 
-## Health Pickup
-<img alt="image" src="https://github.com/user-attachments/assets/840ca370-3d4b-4d64-b1ce-de52e24e7efd" />
-
-## Bomb
-<img alt="image" src="https://github.com/user-attachments/assets/7cbfc48a-649b-4b26-9a1f-53c81d861f4e" />
-
-## Moving Platform
-<img alt="image" src="https://github.com/user-attachments/assets/5d76eaf3-a570-4ccb-abae-9f5a8fab1914" />
-<img alt="image" src="https://github.com/user-attachments/assets/e5a968f2-a04b-4f35-b968-c591a6ea0114" />
-
-## Door
-<img alt="image" src="https://github.com/user-attachments/assets/94df508c-7bef-40b3-9880-22601bb96aea" />
-
+# Ship Kit
 ## Mast and Sails
 <img alt="image" src="https://github.com/user-attachments/assets/52784400-bac4-49e6-8793-f2d86d22d8be" />
 
@@ -93,6 +110,7 @@
 ## Railing
 <img alt="image" src="https://github.com/user-attachments/assets/ac98ced6-ee80-4903-8295-6407de585018" />
 
+# UI
 ## Cross Hair
 <img alt="image" src="https://github.com/user-attachments/assets/e9276fb8-390c-4f94-98b6-50470d05851b" />
 
