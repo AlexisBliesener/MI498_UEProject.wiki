@@ -16,7 +16,7 @@
 ## Blunderbuss 
 - [x] Primary fire
 - [x] Secondary fire
-- [ ] Reload
+- [x] Reload
 
 ## Sword
 - [x] Slash
@@ -25,7 +25,7 @@
 
 ## Harpoon Gun
 - [x] Fire harpoon
-- [ ] Hang from harpoon in hand (include legs)
+- [x] Hang from harpoon in hand (include legs)
 - [ ] Hang from harpoon attached to side (include legs)
 - [x] Reload harpoon
 - [ ] Pull player to harpoon
@@ -41,21 +41,21 @@
 - [x] Harpoon Gun to Blunderbuss
 
 ## Brute
-- [ ] Primary attack
+- [x] Primary attack
 - [x] Jog
 - [ ] Idle
 - [ ] Took damage
 - [ ] Died
 
 ## Average Enemy
-- [ ] Primary attack
+- [x] Primary attack
 - [x] Jog
 - [ ] Idle
-- [ ] Took damage
+- [x] Took damage
 - [ ] Died
 
 ## Swinging Enemy
-- [ ] Primary attack
+- [x] Primary attack
 - [ ] Secondary attack
 - [x] Swing from rope
 - [ ] Idle
