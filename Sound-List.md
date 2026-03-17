@@ -32,16 +32,16 @@
 - [ ] foot steps
 
 ## Brute
-- [ ] Punch
+- [x] Punch
 - [x] Take damage
-- [ ] foot steps
+- [x] foot steps
 
 ## Swinging enemy
 - [x] Throw bomb
 - [ ] Punch
 - [x] Take damage
-- [ ] Swing Noise
-- [ ] foot steps
+- [x] Swing Noise
+- [x] foot steps
 
 ## Environment
 - [x] Cannon fire
@@ -59,3 +59,4 @@
 - [x] Objective VA
 - [x] Player VA
 - [ ] Enemy VA
+- [ ] Character barks
