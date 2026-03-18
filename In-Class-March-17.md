@@ -8,3 +8,5 @@
 
 ## Notes
 [[In Class Notes March 17]]
+
+[[Ryan Meeting March 17]]
