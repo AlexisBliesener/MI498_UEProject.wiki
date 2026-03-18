@@ -88,6 +88,9 @@
 ## Barrel Rack
 <img alt="image" src="https://github.com/user-attachments/assets/63250b09-b2fd-4b91-b21f-9df7a3d8faf7" />
 
+## Sandbags
+<img alt="image" src="https://github.com/user-attachments/assets/285ab0ff-7cdb-4f8a-ac71-a515aafc5b9e" />
+
 # Ship Kit
 ## Mast and Sails
 <img alt="image" src="https://github.com/user-attachments/assets/52784400-bac4-49e6-8793-f2d86d22d8be" />
@@ -109,6 +112,9 @@
 
 ## Railing
 <img alt="image" src="https://github.com/user-attachments/assets/ac98ced6-ee80-4903-8295-6407de585018" />
+
+## Rope and Pulley
+<img alt="image" src="https://github.com/user-attachments/assets/6d503923-cf3c-4145-b4e6-3dfd37f34414" />
 
 # UI
 ## Cross Hair
