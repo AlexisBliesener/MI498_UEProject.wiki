@@ -10,7 +10,6 @@
 - [ ] Blunderbuss Ammo
 - [ ] Sword Dash Charges
 - [ ] Banner
-- [ ] Bomb peices
 - [ ] Objective Icons
   - [ ] Bomb one
   - [ ] Bomb two
