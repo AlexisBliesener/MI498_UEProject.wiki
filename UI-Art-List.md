@@ -46,6 +46,7 @@
 
 # Main Menu
 - [ ] Background
+- [ ] Title
 
 # Pause Menu / Settings
 - [ ] Transparent map background
