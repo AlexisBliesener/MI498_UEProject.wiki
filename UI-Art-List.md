@@ -7,7 +7,7 @@
 * [**Other**](#Other)
 
 # HUD
-- [ ] Blunderbuss Ammo
+- [x] Blunderbuss Ammo
 - [ ] Sword Dash Charges
 - [ ] Banner
 - [ ] Objective Icons
