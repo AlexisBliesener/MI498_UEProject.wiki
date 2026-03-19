@@ -102,7 +102,7 @@
 <img alt="image" src="https://github.com/user-attachments/assets/67523d30-9a9d-4e00-9d65-67f6ace818f9" />
 
 ## Wooden Wall
-<img alt="image" src="https://github.com/user-attachments/assets/80a79781-cd01-4430-8ad0-f6fe489a51ba" />
+<img  alt="image" src="https://github.com/user-attachments/assets/11118c8b-8152-4ec7-9b49-6d9e7c458b55" />
 
 ## Stairs
 <img alt="image" src="https://github.com/user-attachments/assets/f93b45fa-c8f7-4eb6-8b33-6948b86bad06" />
