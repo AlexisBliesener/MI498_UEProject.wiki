@@ -95,6 +95,9 @@
 ## Mast and Sails
 <img alt="image" src="https://github.com/user-attachments/assets/52784400-bac4-49e6-8793-f2d86d22d8be" />
 
+## Open Sails
+<img alt="image" src="https://github.com/user-attachments/assets/4522ac8e-68b4-45f1-8e50-4decfaad87d0" />
+
 ## Crows Nest
 <img alt="image" src="https://github.com/user-attachments/assets/fe94772d-be55-4c1e-a9e0-91cf0170293b" />
 
