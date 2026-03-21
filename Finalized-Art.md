@@ -78,6 +78,9 @@
 ## Pirate Flag
 <img alt="image" src="https://github.com/user-attachments/assets/2447bd55-9569-46bf-8743-ecb5b09b4a3a" />
 
+## Lamp
+<img alt="image" src="https://github.com/user-attachments/assets/1ac13481-19d5-47db-b876-96adaed0d122" />
+
 ## Crates
 <img alt="image" src="https://github.com/user-attachments/assets/5f3c43b6-c814-45a4-aa3d-2dd81e2efe30" />
 <img alt="image" src="https://github.com/user-attachments/assets/ae264399-0eaf-426a-8b2e-c10b415605ae" />
