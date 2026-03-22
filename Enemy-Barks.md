@@ -6,6 +6,8 @@
 
 - Finally, HAVE FUN! You're playing a pirate who's screaming as they're getting blasted by a cyborg privateer/other pirate. You're allowed to be a little over the top ;)
 
+- Link to Google Drive: https://drive.google.com/drive/folders/1m2v4p47ZSrK0q8yeltI9121O2H_qxDNq?usp=sharing
+
 
 ## Average Enemy - Can go a multitude of ways. Most will sound weak, but others can be as if they're being surprised.
 - *basic dying noises*
