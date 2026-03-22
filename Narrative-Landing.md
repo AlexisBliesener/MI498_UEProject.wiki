@@ -14,3 +14,4 @@ Or as the game would tell you:
 - [[Bomb-mission voice lines]]
 - [[Player Barks]]
 - [[Narrative Barks]]
+- [[Enemy Barks]]
