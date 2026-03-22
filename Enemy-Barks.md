@@ -25,5 +25,5 @@
 - *basic dying noises*
 - "Why couldn't you just stand still?"
 - "And they called me annoying"
-- 
+- "I didn't even use my special bomb!"
 
