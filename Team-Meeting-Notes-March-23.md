@@ -7,6 +7,7 @@ Quote from Evan for inspiration: "just be comfy"
 - Switching weapons auto reloads the rest somehow..., I am assuming this is not wanted
 - Did not know the tab screen was a thing, is there a way we can make this more obvious?
 - They were not feeling the escalation of the game, but they were only in the explore phase for a long time
+- Shoul blunderbuss knockback be based on where the ground is?
 - Sword parry?
 - Checkpoints?
 - Send out playtest form wider?
