@@ -26,7 +26,7 @@ Quote from Evan for inspiration: "just be comfy"
 
 #### Bungie Feedback
 
-- Add an interact button to allow players to exit the cannon
+- Allow players to exit the cannon with interact
 - Include an on-screen prompt displaying controls while inside the cannon
 - Adjust cannon controls to reduce sensitivity drop only, no lazy follor
 - Remove auto-reload when swapping weapons
