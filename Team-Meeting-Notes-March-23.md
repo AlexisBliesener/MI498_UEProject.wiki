@@ -24,3 +24,30 @@ Quote from Evan for inspiration: "just be comfy"
 
 ## Answers:
 
+#### Bungie Feedback
+
+- Add an interact button to allow players to exit the cannon
+- Include an on-screen prompt displaying controls while inside the cannon
+- Adjust cannon controls to reduce sensitivity drop only, no lazy follor
+- Remove auto-reload when swapping weapons
+- Implement a shorter reload time for the Blunderbuss when only one shot remains
+- Add the Tab menu to the controls list
+- Improve visibility of the Tab menu by adding a pull-out tab (potentially labeled "Tab")
+- Consider shifting more enemies to the back ships for better encounter pacing
+- Add in the combat music on finding bomb pieces instead of when fighting
+- Keep the Blunderbuss behavior unchanged overall
+- No sword parry mechanic
+- Add checkpoints at each bomb piece, with a significant score penalty for reloading from a checkpoint
+- After fixing issues from the next tuesday playtest send out playtesting survey to the MSU game server
+
+#### Playtester Feedback
+- Remove score rewards for being airborne
+
+#### Open Questions / Design Considerations
+
+- Wants to add environmental decals (e.g., water stains, puddles, oil spills)
+- The environment needs to feel grittier / less clean overall
+- Explore vertex painting and detail maps to layer dirt and wear onto surfaces
+- Update pause behavior so that Escape both pauses and unpauses the game (bug)
+- The Blunderbuss may feel better with a slightly longer range (Tristan to look at)
+- Ensure the Blunderbuss remains the easiest weapon to use
