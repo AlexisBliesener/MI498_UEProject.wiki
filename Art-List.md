@@ -1,4 +1,5 @@
-Ship modular kit
+## Ship modular kit
+### Green Light
 * Floors/Wood Panels LxWxH 4m x 4m x 0.04m
   - [x] Model
   - [ ] Texture
@@ -45,11 +46,13 @@ Ship modular kit
   - [x] Model
   - [ ] Texture
 
+### Yellow Light
 * Barrier (yellow light)
   - [ ] Model
   - [ ] Texture
 
-Decor/Interactables
+## Decor/Interactables
+### Green Light
 * Cannons LxWxH 3.78 x 3.78 x 0.319 
   - [x] Model
   - [ ] Texture
@@ -120,6 +123,7 @@ Decor/Interactables
   - [x] Model
   - [ ] Texture
 
+### Yellow Light
 * Mechanical things/gears (yellow light)
   - [ ] Model
   - [ ] Texture
@@ -160,7 +164,9 @@ Decor/Interactables
   - [ ] Model
   - [ ] Texture
 
-Player
+## Player
+### Green Light
+
 * Player model (and weapon arm base) 1.85m Tall
   - [x] Model blockout
   - [x] Model high poly
@@ -183,7 +189,8 @@ Player
   - [x] Model
   - [ ] Texture
 
-Enemies 
+## Enemies 
+### Green Light
 * Average guy model
   - [x] Model blockout
   - [x] Model high poly
