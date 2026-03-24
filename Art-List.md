@@ -119,11 +119,11 @@
 * Buckets LxWxH 0.3m x 0.3m x 0.3m
   - [x] Model
   - [ ] Texture
-* Sack Bags
-  - [x] Model
-  - [ ] Texture
 
 ### Yellow Light
+* Sack Bags (yellow light)
+  - [ ] Model
+  - [ ] Texture
 * Mechanical things/gears (yellow light)
   - [ ] Model
   - [ ] Texture
