@@ -6,6 +6,8 @@ The blunderbuss blueprint is located in the Weapons folder and is called BP_Blun
 
 ## Variables
 ### Blunderbuss
+- Two Ammo Reload Time
+  - How much time it will take to reload the blunderbuss if it is missing two ammo
 - Primary Attack Knockback Force
   - This variable is how much for will be used to launch the player backwards when they fire the weapon off of the ground, primary attack version.
 - Secondary Attack Knockback Force
@@ -24,6 +26,8 @@ The blunderbuss blueprint is located in the Weapons folder and is called BP_Blun
   - X value is the knockback applied away from the player onto the enemy, Y value is the knockback applied upwards. Applies only for the secondary attack.
 - Hit VFX
   - The vfx that plays when the blunderbuss shot hits something
+- Tracer VFX
+  - The beam vfx that will be used to make the blunderbuss tracer lines
 
 ### Weapon Base
 - Range
@@ -37,4 +41,4 @@ The blunderbuss blueprint is located in the Weapons folder and is called BP_Blun
 - Secondary Attack Needed Ammo
   - How much ammo that the secondary attack will use
 - Reload Time
-  - How load it takes the blunderbuss to reload
+  - How load it takes the blunderbuss to reload a singular ammo
