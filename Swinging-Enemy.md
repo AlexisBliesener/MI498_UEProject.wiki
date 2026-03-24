@@ -33,22 +33,23 @@ The Swinging Enemy blueprint is located in the `Enemies/SwingingEnemy` folder an
   - The weapon blueprint for the enemy 
 - `Launch Speed Bomb`: 
 	- How fast the bomb is thrown
-- `Second Attack Damage`: 
-	- Bomb damage
-- `Second Attack Radius`: 
-	- How big the explosion radius is
-- `DamagePrimaryWeapon`: 
-  - Damage amount for the Bomb
+- `Knife Attack Damage`: 
+	- Knife damage
+- `Knife Attack Radius`: 
+	- How big the knife radius is
+- `Explosion Radius`: 
+	- How big the explosion radius is for the bomb 
 - `AttackCooldown`
   - The cooldown time between each throw
+- `DamagePrimaryWeapon`: 
+  - Damage amount for the Bomb
+### - **Drops**
+- `PercentChanceOfHealthDrop` 
+  - The percent chance of health drop
 ### - **Health**
 - `Max Health` _**(Editable/Shown only in the default blueprint)**_
   - The max amount of health the enemy will have
 ### - **Combat**
-- `AttackStartDistance`:
-	- This is the range when enemy starts the attacking behavior. When the player reaches this distance, the swinging enemy will jump to the highest point and start throwing bombs.
-- ~~AttackPerformDistance~~ [**IGNORE**]
-- ~~PatrolRadius~~ [**IGNORE**]
 - `Melee Range`: 
 	- if the player is inside this range the enemy will stab the player (it should be less than the chase range)
 - `Melee ZTolerance`: 
@@ -58,6 +59,16 @@ The Swinging Enemy blueprint is located in the `Enemies/SwingingEnemy` folder an
 - `Chase Range`: 
    - if the player is not in melee range, the enemy will chase the player inside this range. 
    - if player leaves Chase Range but is still inside `AttackStartDistance` then the enemy will throw bombs.
+- `AttackStartDistance`:
+	- This is the range when enemy starts the attacking behavior. When the player reaches this distance, the swinging enemy will jump to the highest point and start throwing bombs.
+- ~~AttackPerformDistance~~ [**IGNORE**]
+- ~~PatrolRadius~~ [**IGNORE**]
+- `EyeHeightOffset`:
+     - How high the eyes are from the center of the enemy (it is used to detect the player) 
+- `WaitAtLastKnownLocationTime`:
+     - How many seconds does the enemy wait at the last known player location after losing sight and before returning to swinging 
+- `LoseSightRadius`:
+     - Maximum sight distance to not see the target that has been already seen
 
 ## Debugging 
 
