@@ -19,9 +19,9 @@ The Average Enemy blueprint is located in the `Enemies/AverageEnemy` folder and 
 - `EyeHeightOffset`:
      - How high the eyes are from the center of the enemy (it is used to detect the player) 
 - `WaitAtLastKnownLocationTime`:
-     - The radius to generate a random patrol point around the spawn point of the enemy.
-- `LoseSightRadius`:
      - How many seconds does the enemy wait at the last known player location after losing sight and before returning to patrol
+- `LoseSightRadius`:
+     - Maximum sight distance to not see the target that has been already seen
 ### - **Weapon**
 - `Weapon Blueprint` _**(Editable/Shown only in the default blueprint)**_
   - The weapon blueprint for the enemy 
