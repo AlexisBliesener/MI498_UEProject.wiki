@@ -13,7 +13,7 @@
 - [x] Primary Fire
 - [x] Secondary Fire
 - [x] Reload
-- [ ] Tried to fire with not enough ammo
+- [x] Tried to fire with not enough ammo
 
 ## Sword
 - [x] Primary Fire
@@ -38,7 +38,7 @@
 
 ## Swinging enemy
 - [x] Throw bomb
-- [ ] Punch
+- [x] Punch
 - [x] Take damage
 - [x] Swing Noise
 - [x] foot steps
@@ -46,11 +46,11 @@
 ## Environment
 - [x] Cannon fire
 - [ ] Toggle lever
-- [ ] Platform movement
+- [x] Platform movement
 - [ ] Ambience
 - [x] Bomb piece pick up
 - [x] Explode vault
-- [ ] Loot pick up
+- [x] Loot pick up
 
 ## UI
 - [ ] Button click
