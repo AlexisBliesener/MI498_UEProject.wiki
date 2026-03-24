@@ -14,14 +14,11 @@ Ship modular kit
 * Front Hull Peice LxWxH 4m x 0.7m x 4m
   - [x] Model
   - [ ] Texture
-* Barrier 
-  - [ ] Model
-  - [ ] Texture
 * Railings LxWxH 4m x .5m x 2m
   - [x] Model
   - [ ] Texture
 * Ladders
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 * stairs LxWxH 5m x 3m x 4m
   - [x] Model
@@ -45,6 +42,10 @@ Ship modular kit
   - [x] Model
   - [ ] Texture
 * Air plane motors LxWxH 20m x 10m x 10m
+  - [x] Model
+  - [ ] Texture
+
+* Barrier (yellow light)
   - [ ] Model
   - [ ] Texture
 
@@ -65,7 +66,7 @@ Decor/Interactables
   - [x] Model
   - [ ] Texture
 * Landing gear bars LxWxH 46m x 2m x 4m
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 * Moving Platforms  LxWxH 5m x 5m x 0.25 m
   - [x] Model
@@ -76,14 +77,8 @@ Decor/Interactables
 * Levers LxH 0.5x0.8
   - [x] Model
   - [ ] Texture
-* Mechanical things/gears
-  - [ ] Model
-  - [ ] Texture
 * Steering wheel LxWxH 1m x 1m x 2m
   - [x] Model
-  - [ ] Texture
-* Keys
-  - [ ] Model
   - [ ] Texture
 - Sand Bags LxWxH 0.5m x 0.5m x 1m LxWxH 1m x 1m x 1.5m LxWxH 1m x 2m x 1m
   - [x] Model
@@ -94,9 +89,6 @@ Decor/Interactables
 * Piles of loot / gear pickups LxWxH .8x.8x.5
   - [x] Model
   - [ ] Texture
-* Piles of loot / gears not pickups
-  - [ ] Model
-  - [ ] Texture
 * Exploding Barrel LxWxH 0.6x0.6x0.85
   - [x] Model
   - [ ] Texture
@@ -104,16 +96,13 @@ Decor/Interactables
   - [x] Model
   - [ ] Texture
 * Anchor LxWxH 3m x 1m x 4m
-  - [ ] Model
-  - [ ] Texture
-* Rope Pile
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 * Rope Ratlines LxWxH 12.5m x 0.5m x 25m 20m x 0.5m x 40m 30m x 0.5m x 60m
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 * Chains Link LxWxH 0.7m x 0.3m x 1m
-  - [ ] Model
+  - [x] Model
   - [ ] Texture
 * Crates & Open top Crates small 1m x 1m x 1m (stack) medium 1.5m x 1.5m x 1.5m large 3m x 3m x 3m
   - [x] Model
@@ -123,6 +112,25 @@ Decor/Interactables
   - [ ] Texture
 * Lighting (lamps/torches) LxWxH 0.5m x 0.5m x 1m
   - [x] Model
+  - [ ] Texture
+* Buckets LxWxH 0.3m x 0.3m x 0.3m
+  - [x] Model
+  - [ ] Texture
+* Sack Bags
+  - [x] Model
+  - [ ] Texture
+
+* Mechanical things/gears (yellow light)
+  - [ ] Model
+  - [ ] Texture
+* Keys (yellow light)
+  - [ ] Model
+  - [ ] Texture
+* Piles of loot / gears not pickups (yellow light)
+  - [ ] Model
+  - [ ] Texture
+* Rope Pile (yellow light)
+  - [ ] Model
   - [ ] Texture
 * Bottles (yellow light)
   - [ ] Model
@@ -143,12 +151,6 @@ Decor/Interactables
   - [ ] Model
   - [ ] Texture
 * Candles (yellow light)
-  - [ ] Model
-  - [ ] Texture
-* Buckets LxWxH 0.3m x 0.3m x 0.3m
-  - [ ] Model
-  - [ ] Texture
-* Sack Bags (yellow light)
   - [ ] Model
   - [ ] Texture
 * Wood Plank (yellow light)
@@ -176,7 +178,7 @@ Player
   - [x] Texture
 * Blunderbuss
   - [x] Model
-  - [ ] Texture
+  - [x] Texture
 * Sword
   - [x] Model
   - [ ] Texture
@@ -188,7 +190,7 @@ Enemies
   - [ ] Texture
 * Swinging guy model
   - [x] Model blockout
-  - [ ] Model high poly
+  - [x] Model high poly
   - [ ] Texture
 * Brute model
   - [x] Model blockout
