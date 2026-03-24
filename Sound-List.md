@@ -51,6 +51,7 @@
 - [x] Bomb piece pick up
 - [x] Explode vault
 - [x] Loot pick up
+- [ ] Open treasure chest
 
 ## UI
 - [ ] Button click
