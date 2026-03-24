@@ -2,13 +2,13 @@
 - [x] Jog
 - [x] Jump
 - [x] Land
-- [ ] Grab ledge
-- [ ] Pull up from ledge
+- [x] Grab ledge
+- [x] Pull up from ledge
 - [x] Took damage
 - [x] Died 
-- [ ] Idle
+- [x] Idle
   - [x] blunderbuss and harpoon
-  - [ ] sword
+  - [x] sword
 - [x] Falling
 - [ ] Fired from cannon
 - [ ] Enter cannon
@@ -26,7 +26,7 @@
 ## Harpoon Gun
 - [x] Fire harpoon
 - [x] Hang from harpoon in hand (include legs)
-- [ ] Hang from harpoon attached to side (include legs)
+- [x] Hang from harpoon attached to side (include legs)
 - [x] Reload harpoon
 - [ ] Pull player to harpoon
 - [ ] ADS
@@ -43,22 +43,22 @@
 ## Brute
 - [x] Primary attack
 - [x] Jog
-- [ ] Idle
+- [x] Idle
 - [ ] Took damage
 - [ ] Died
 
 ## Average Enemy
 - [x] Primary attack
 - [x] Jog
-- [ ] Idle
+- [x] Idle
 - [x] Took damage
 - [ ] Died
 
 ## Swinging Enemy
 - [x] Primary attack
-- [ ] Secondary attack
+- [x] Secondary attack
 - [x] Swing from rope
-- [ ] Idle
+- [x] Idle
 - [ ] Took damage
 - [ ] Died
 
