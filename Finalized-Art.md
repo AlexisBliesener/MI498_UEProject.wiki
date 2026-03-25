@@ -87,6 +87,9 @@
 ## Lamp
 <img alt="image" src="https://github.com/user-attachments/assets/1ac13481-19d5-47db-b876-96adaed0d122" />
 
+## Bucket
+<img alt="image" src="https://github.com/user-attachments/assets/04c85ca7-61bd-4950-9ec0-10682168a0d5" />
+
 ## Crates
 <img alt="image" src="https://github.com/user-attachments/assets/5f3c43b6-c814-45a4-aa3d-2dd81e2efe30" />
 <img alt="image" src="https://github.com/user-attachments/assets/ae264399-0eaf-426a-8b2e-c10b415605ae" />
