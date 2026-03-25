@@ -78,6 +78,12 @@
 ## Pirate Flag
 <img alt="image" src="https://github.com/user-attachments/assets/2447bd55-9569-46bf-8743-ecb5b09b4a3a" />
 
+## Chain
+<img alt="image" src="https://github.com/user-attachments/assets/c25df720-229d-4cd2-8cf3-7050b40085ee" />
+
+## Anchor
+<img alt="image" src="https://github.com/user-attachments/assets/204b7525-7696-4791-8c9a-aa91d70f359a" />
+
 ## Lamp
 <img alt="image" src="https://github.com/user-attachments/assets/1ac13481-19d5-47db-b876-96adaed0d122" />
 
