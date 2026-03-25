@@ -110,6 +110,14 @@
 ## Open Sails
 <img alt="image" src="https://github.com/user-attachments/assets/4522ac8e-68b4-45f1-8e50-4decfaad87d0" />
 
+## Engine
+<img alt="image" src="https://github.com/user-attachments/assets/7dc2a2c6-a06c-42a5-9749-385c0d0a4b99" />
+<img alt="image" src="https://github.com/user-attachments/assets/2484af4a-4bde-4f2e-9bbf-3b99a32aeddd" />
+
+## Landing Skid
+<img alt="image" src="https://github.com/user-attachments/assets/aa2be545-c497-4197-bdd8-becef4a98416" />
+
+
 ## Crows Nest
 <img alt="image" src="https://github.com/user-attachments/assets/fe94772d-be55-4c1e-a9e0-91cf0170293b" />
 
