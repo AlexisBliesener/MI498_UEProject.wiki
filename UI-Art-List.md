@@ -7,14 +7,15 @@
 * [**Other**](#Other)
 
 # HUD
+- [ ] Damage Indicator
 - [x] Blunderbuss Ammo
 - [ ] Sword Dash Charges
 - [ ] Banner
 - [ ] Objective Icons
-  - [ ] Bomb one
-  - [ ] Bomb two
-  - [ ] Bomb three
-  - [ ] Bomb combined
+  - [x] Bomb one
+  - [x] Bomb two
+  - [x] Bomb three
+  - [x] Bomb combined
   - [ ] Vault door
   - [ ] Loot
   - [ ] Leave
