@@ -104,6 +104,12 @@
 <img alt="image" src="https://github.com/user-attachments/assets/285ab0ff-7cdb-4f8a-ac71-a515aafc5b9e" />
 
 # Ship Kit
+## Ratlines - has 3 sizes
+<img alt="image" src="https://github.com/user-attachments/assets/543b7a81-9220-4a5d-b0e0-19c5935d91fe" />
+
+## Ladder
+<img alt="image" src="https://github.com/user-attachments/assets/5a8c4b36-e55b-44c5-8514-13167f9e0a37" />
+
 ## Mast and Sails
 <img alt="image" src="https://github.com/user-attachments/assets/52784400-bac4-49e6-8793-f2d86d22d8be" />
 
