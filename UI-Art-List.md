@@ -11,14 +11,14 @@
 - [x] Blunderbuss Ammo
 - [ ] Sword Dash Charges
 - [ ] Banner
-- [ ] Objective Icons
+- [x] Objective Icons
   - [x] Bomb one
   - [x] Bomb two
   - [x] Bomb three
   - [x] Bomb combined
-  - [ ] Vault door
-  - [ ] Loot
-  - [ ] Leave
+  - [x] Vault door
+  - [x] Loot
+  - [x] Leave
 - [x] Score Icon
 - [x] Timer
 - [ ] Side Mission Icons
