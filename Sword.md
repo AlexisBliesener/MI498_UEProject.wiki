@@ -18,6 +18,8 @@ The sword blueprint is located in the Weapons folder and is called BP_Sword.
   - How many seconds of invincibility the player will get after dashing
 - Dash Damage
   - Amount of damage applied to actors hit during the dash
+- Dash Gravity Off Time
+  - The time gravity is turned off during a sword dash
 - Enemy Knockback Foce 
   - X value is the knockback applied away from the player onto the enemy, Y value is the knockback applied upwards
 - Slash VFX
