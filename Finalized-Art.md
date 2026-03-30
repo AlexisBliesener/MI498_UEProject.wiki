@@ -172,7 +172,7 @@
 <img  alt="image" src="https://github.com/user-attachments/assets/0cafe43d-b7e4-4b10-a975-056e5088f177" />
 
 ## Bomb Pieces
-<img alt="image" src="https://github.com/user-attachments/assets/109c2b29-e7ab-4836-955f-da809a161e24" />
+<img alt="image" src="https://github.com/user-attachments/assets/1e24f488-8e7b-41c5-87ca-b88b20b90ecd" />
 
 ## Objective Icons
 <img  alt="image" src="https://github.com/user-attachments/assets/60c45a2e-ba75-4c2d-ac1e-cef0583b6ffe" />
