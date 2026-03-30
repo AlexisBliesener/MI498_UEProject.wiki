@@ -13,7 +13,7 @@
 <img alt="image" src="https://github.com/user-attachments/assets/499a03a5-689f-4405-830c-757f0618b2a4" />
 
 ## Blunderbuss
-<img alt="blunderbuss" src="https://github.com/user-attachments/assets/5acf12c4-8333-4748-907b-ea867d34be74" />
+<img alt="image" src="https://github.com/user-attachments/assets/322bd59b-4add-4d93-82e4-3d63e38c64a5" />
 
 ## Blunderbuss Reload Tools
 <img alt="blunderbussreload" src="https://github.com/user-attachments/assets/dd7d2d88-7a09-428f-a77e-9f66272c4eb8" />
