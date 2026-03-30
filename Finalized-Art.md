@@ -19,7 +19,7 @@
 <img alt="blunderbussreload" src="https://github.com/user-attachments/assets/dd7d2d88-7a09-428f-a77e-9f66272c4eb8" />
 
 ## Sword
-<img alt="image" src="https://github.com/user-attachments/assets/2cfbc7e9-f6e0-4b0c-ad04-cc8e3d80f7c7" />
+<img alt="image" src="https://github.com/user-attachments/assets/01e1fdb0-2fbe-4815-9d0d-74b77de63d5f" />
 
 ## Harpoon Gun
 <img alt="image" src="https://github.com/user-attachments/assets/ed593e5e-5dff-4a4a-95fc-6adc5178fc54" />
