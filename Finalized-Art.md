@@ -10,6 +10,7 @@
 # Player and Weapons
 ## Player Character
 <img alt="image" src="https://github.com/user-attachments/assets/c59a0d16-d667-4e7d-b6fa-6e8f4f81aaea" />
+<img alt="image" src="https://github.com/user-attachments/assets/499a03a5-689f-4405-830c-757f0618b2a4" />
 
 ## Blunderbuss
 <img alt="blunderbuss" src="https://github.com/user-attachments/assets/5acf12c4-8333-4748-907b-ea867d34be74" />
