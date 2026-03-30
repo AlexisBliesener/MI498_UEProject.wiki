@@ -176,5 +176,9 @@
 ## Bomb Pieces
 <img alt="image" src="https://github.com/user-attachments/assets/109c2b29-e7ab-4836-955f-da809a161e24" />
 
+## Objective Icons
+<img  alt="image" src="https://github.com/user-attachments/assets/ca43afe9-10d8-46b6-ba7b-00ca3acd6578" />
+
+
 
 
