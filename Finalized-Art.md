@@ -169,9 +169,7 @@
 <img alt="image" src="https://github.com/user-attachments/assets/35231039-767d-4953-a28a-77f2cc41fad0" />
 
 ## Blunderbuss Ammo
-<img alt="image" src="https://github.com/user-attachments/assets/3d681cf4-ac6b-43a2-bf8c-ae712a506217" />
-<img alt="image" src="https://github.com/user-attachments/assets/218439a8-76af-43c8-8474-f209d0718f9d" />
-<img alt="image" src="https://github.com/user-attachments/assets/3f523899-e6d5-4154-af9e-c38e1f662ef9" />
+<img  alt="image" src="https://github.com/user-attachments/assets/0cafe43d-b7e4-4b10-a975-056e5088f177" />
 
 ## Bomb Pieces
 <img alt="image" src="https://github.com/user-attachments/assets/109c2b29-e7ab-4836-955f-da809a161e24" />
