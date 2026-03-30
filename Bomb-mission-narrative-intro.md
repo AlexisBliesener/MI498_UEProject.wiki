@@ -1,0 +1,3 @@
+# This page will hold instructions for how the camera should zoom around the map and what it should show before we hand control to the player. Beneath will be the voice lines said by our narrator that will be put over the video
+
+- We should also have a way to skip this cutscene, like esc or enter. Maybe it should be a hold function, but some way would be greatly appreciated by play testers I'm sure.
