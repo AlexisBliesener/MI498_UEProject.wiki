@@ -12,6 +12,7 @@ Or as the game would tell you:
 
 ## In-game stuff
 - [[Bomb-mission voice lines]]
+- [[Bomb-mission narrative intro]]
 - [[Player Barks]]
 - [[Narrative Barks]]
 - [[Enemy Barks]]
