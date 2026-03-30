@@ -163,10 +163,10 @@
 <img alt="image" src="https://github.com/user-attachments/assets/50d00f61-247a-4446-8fa4-0ed057f8a316" />
 
 ## Score Icon
-<img width="631" height="573" alt="image" src="https://github.com/user-attachments/assets/65268cf4-fbca-403b-b9d5-d27e689506a5" />
+<img  alt="image" src="https://github.com/user-attachments/assets/c48bde1e-e7c0-4ecb-ab3c-0571ff6af381" />
 
 ## 3rd Stage Timer
-<img alt="image" src="https://github.com/user-attachments/assets/35231039-767d-4953-a28a-77f2cc41fad0" />
+<img alt="image" src="https://github.com/user-attachments/assets/f8a55aa5-0c8b-4cab-b82c-926647fcd5a7" />
 
 ## Blunderbuss Ammo
 <img  alt="image" src="https://github.com/user-attachments/assets/0cafe43d-b7e4-4b10-a975-056e5088f177" />
@@ -175,7 +175,7 @@
 <img alt="image" src="https://github.com/user-attachments/assets/109c2b29-e7ab-4836-955f-da809a161e24" />
 
 ## Objective Icons
-<img  alt="image" src="https://github.com/user-attachments/assets/ca43afe9-10d8-46b6-ba7b-00ca3acd6578" />
+<img  alt="image" src="https://github.com/user-attachments/assets/60c45a2e-ba75-4c2d-ac1e-cef0583b6ffe" />
 
 
 
