@@ -10,6 +10,7 @@
 # Player and Weapons
 ## Player Character
 <img alt="image" src="https://github.com/user-attachments/assets/c59a0d16-d667-4e7d-b6fa-6e8f4f81aaea" />
+<img alt="image" src="https://github.com/user-attachments/assets/e1183a57-bece-44d0-a240-abd8e6a9a1dc" />
 <img alt="image" src="https://github.com/user-attachments/assets/499a03a5-689f-4405-830c-757f0618b2a4" />
 
 ## Blunderbuss
@@ -30,15 +31,19 @@
 # Enemies and Weapons
 ## Brute
 ![image png](https://github.com/user-attachments/assets/e68ddde2-d63e-43a1-8732-273a5c4fe1c4)
+<img  alt="image" src="https://github.com/user-attachments/assets/759c397a-f72c-4266-a61f-a7684753c294" />
 
 ## Average Enemy
 <img alt="image" src="https://github.com/user-attachments/assets/6adc92fc-99ac-4ab8-9da7-4c7e4479a659" />
+<img  alt="image" src="https://github.com/user-attachments/assets/d739352c-74c7-4cd8-9943-d1a3210ff664" />
 
 ## Average Enemy Pistol
 <img alt="image" src="https://github.com/user-attachments/assets/bff05451-43b0-4f9b-9636-62ef260ebfd9" />
 
 ## Swinging Enemy
 <img  alt="image" src="https://github.com/user-attachments/assets/d3073a7e-bd74-4396-9dad-655cb63d8a04" />
+<img  alt="image" src="https://github.com/user-attachments/assets/ce2c9e13-674f-4d62-9c0a-3b6e7a56f26b" />
+
 
 ## Swinging Enemy Bomb
 <img alt="swingingbomb" src="https://github.com/user-attachments/assets/2d72c43c-9fa0-4c2b-b882-1c81f9a71116" />
@@ -63,7 +68,10 @@
 <img alt="image" src="https://github.com/user-attachments/assets/8acfb52d-f0a5-4da8-a1c6-80c692826dd0" />
 
 ## Exploding Barrel
-<img alt="image" src="https://github.com/user-attachments/assets/f42327ca-4d2b-40ab-8baa-8cc39f2e2de3" />
+<img  alt="image" src="https://github.com/user-attachments/assets/1db2fdf0-96a8-4588-a626-c59210daa315" />
+
+## Regular Barrel
+<img alt="image" src="https://github.com/user-attachments/assets/60d0a699-e7ae-48ef-839f-d1f92c835e68" />
 
 ## Moving Platform
 <img alt="image" src="https://github.com/user-attachments/assets/5d76eaf3-a570-4ccb-abae-9f5a8fab1914" />
@@ -94,6 +102,7 @@
 ## Crates
 <img alt="image" src="https://github.com/user-attachments/assets/5f3c43b6-c814-45a4-aa3d-2dd81e2efe30" />
 <img alt="image" src="https://github.com/user-attachments/assets/ae264399-0eaf-426a-8b2e-c10b415605ae" />
+<img alt="image" src="https://github.com/user-attachments/assets/b2ba22da-91e9-42de-9ba8-1fe9031daf67" />
 
 ## Cannon Ball
 <img alt="image" src="https://github.com/user-attachments/assets/244f5cb0-b73c-4d16-95e5-321a46d705a1" />
