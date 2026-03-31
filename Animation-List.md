@@ -10,8 +10,8 @@
   - [x] blunderbuss and harpoon
   - [x] sword
 - [x] Falling
-- [ ] Fired from cannon
-- [ ] Enter cannon
+- [x] Fired from cannon
+- [x] Enter cannon
 
 ## Blunderbuss 
 - [x] Primary fire
@@ -21,16 +21,16 @@
 ## Sword
 - [x] Slash
 - [x] Dash
-- [ ] Recharge dashes
+- [x] Recharge dashes
 
 ## Harpoon Gun
 - [x] Fire harpoon
 - [x] Hang from harpoon in hand (include legs)
 - [x] Hang from harpoon attached to side (include legs)
 - [x] Reload harpoon
-- [ ] Pull player to harpoon
-- [ ] ADS
-- [ ] Fire harpoon ADS
+- [x] Pull player to harpoon
+- [x] ADS
+- [x] Fire harpoon ADS
 
 ## Transistions
 - [x] Sword to Harpoon Gun
@@ -44,23 +44,35 @@
 - [x] Primary attack
 - [x] Jog
 - [x] Idle
-- [ ] Took damage
-- [ ] Died
+- [x] Took damage
+- [x] Died
+- [ ] Jump
+  - [ ] Start jump
+  - [ ] In air
+  - [ ] Land
 
 ## Average Enemy
 - [x] Primary attack
 - [x] Jog
 - [x] Idle
 - [x] Took damage
-- [ ] Died
+- [x] Died
+- [ ] Jump
+  - [ ] Start jump
+  - [ ] In air
+  - [ ] Land
 
 ## Swinging Enemy
 - [x] Primary attack
 - [x] Secondary attack
 - [x] Swing from rope
 - [x] Idle
-- [ ] Took damage
-- [ ] Died
+- [x] Took damage
+- [x] Died
+- [ ] Jump
+  - [ ] Start jump
+  - [ ] In air
+  - [ ] Land
 
 
 
