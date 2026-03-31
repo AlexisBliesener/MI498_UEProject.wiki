@@ -8,13 +8,13 @@
   - [x] Texture
 * Walls Captains quaters LxWxH 4m x 0.7m x 4m
   - [x] Model
-  - [ ] Texture
+  - [x] Texture
 * Side Hull Peice LxWxH 4m x 0.7m x 4m
   - [x] Model
-  - [ ] Texture
+  - [x] Texture
 * Front Hull Peice LxWxH 4m x 0.7m x 4m
   - [x] Model
-  - [ ] Texture
+  - [x] Texture
 * Railings LxWxH 4m x .5m x 2m
   - [x] Model
   - [ ] Texture
@@ -35,7 +35,7 @@
   - [ ] Texture
 * Doors LxWxH 3m x 1m x 3.7m
   - [x] Model
-  - [ ] Texture
+  - [x] Texture
 * Crows nest LxWxH 6m x 6m x 2m
   - [x] Model
   - [ ] Texture
@@ -94,10 +94,10 @@
   - [ ] Texture
 * Exploding Barrel LxWxH 0.6x0.6x0.85
   - [x] Model
-  - [ ] Texture
+  - [x] Texture
 * Barrel Stand LxWxH 4m x 1m x 2m
   - [x] Model
-  - [ ] Texture
+  - [x] Texture
 * Anchor LxWxH 3m x 1m x 4m
   - [x] Model
   - [ ] Texture
@@ -109,13 +109,13 @@
   - [ ] Texture
 * Crates & Open top Crates small 1m x 1m x 1m (stack) medium 1.5m x 1.5m x 1.5m large 3m x 3m x 3m
   - [x] Model
-  - [ ] Texture
+  - [x] Texture
 * Pirate flags LxWxH 4m x 2.5m x 0.1m
   - [x] Model
   - [ ] Texture
 * Lighting (lamps/torches) LxWxH 0.5m x 0.5m x 1m
   - [x] Model
-  - [ ] Texture
+  - [x] Texture
 * Buckets LxWxH 0.3m x 0.3m x 0.3m
   - [x] Model
   - [ ] Texture
@@ -187,7 +187,7 @@
   - [x] Texture
 * Sword
   - [x] Model
-  - [ ] Texture
+  - [x] Texture
 
 ## Enemies 
 ### Green Light
