@@ -9,8 +9,8 @@
 # HUD
 - [ ] Damage Indicator
 - [x] Blunderbuss Ammo
-- [ ] Sword Dash Charges
-- [ ] Banner
+- [x] Sword Dash Charges
+- [x] Banner
 - [x] Objective Icons
   - [x] Bomb one
   - [x] Bomb two
@@ -34,12 +34,12 @@
   - [x] Sword
   - [x] Harpoon Gun
 - [ ] Letter grade
+- [x] Tab Icon
 
 # Score Screen
 - [ ] Background
 - [ ] Letter grade
 - [ ] Arrow buttons
-- [ ] Tab Icon
 - [ ] Final score image
 
 # Fail Screen
@@ -50,8 +50,8 @@
 - [ ] Title
 
 # Pause Menu / Settings
-- [ ] Transparent map background
-- [ ] Transparent map button
+- [x] Transparent map background
+- [x] Transparent map button
 - [ ] Scroll bar
 - [ ] On sound icon
 - [ ] Off sound icon
