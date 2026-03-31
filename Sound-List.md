@@ -8,6 +8,8 @@
 - [x] Take damage
 - [x] Low health indicator
 - [x] Die
+- [ ] enter cannon
+- [ ] exit cannon
 
 ## Blunderbuss
 - [x] Primary Fire
@@ -45,16 +47,19 @@
 
 ## Environment
 - [x] Cannon fire
-- [ ] Toggle lever
+- [x] Toggle lever
 - [x] Platform movement
-- [ ] Ambience
+- [x] Ambience
 - [x] Bomb piece pick up
 - [x] Explode vault
 - [x] Loot pick up
-- [ ] Open treasure chest
+- [x] Open treasure chest
+- [ ] Health pickup
+- [ ] door open close
+- [ ] Exploding barrel
 
 ## UI
-- [ ] Button click
+- [x] Button click
 
 ## VA
 - [x] Objective VA
