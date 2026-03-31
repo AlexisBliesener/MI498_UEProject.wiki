@@ -5,3 +5,6 @@
 
 ## Bungie Feedback
 - Likes the skill challenge, likes the airborne kill, but maybe a certain amount of time in the air or a certain height so its not so exploitable. Should we make these not exploitable?
+
+## Team Questions
+- Enemies jumping?
