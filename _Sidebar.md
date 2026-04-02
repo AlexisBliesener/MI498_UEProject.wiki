@@ -26,6 +26,7 @@
 - [Design & Wireframes](https://www.figma.com/design/wvsGarY5TpgROLMWgNx0oX/Alexander-Durand-Hollis-s-team-library?node-id=3313-2&p=f)
 - [[UI Style Guide]]
 - [[UI Art List]]
+- [[UI Finalized Art]]
 - [UI Playtesting Notes](https://docs.google.com/document/d/1PFCEZFEmagr5QkJIod0ysq0yJM0ko8uqO_EAbKGkPqk/edit?tab=t.0)
 
 ## Development
