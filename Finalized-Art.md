@@ -158,7 +158,7 @@
 # UI
 ## Cross Hair
 Active (will land on something) crosshairs in the top row, inactive on the bottom row.
-<img width="351" height="280" alt="Screenshot 2026-03-31 185641" src="https://github.com/user-attachments/assets/509bd5ac-6b7d-4a5c-9b09-fd7f7e960636" />
+<img alt="Screenshot 2026-03-31 185641" src="https://github.com/user-attachments/assets/509bd5ac-6b7d-4a5c-9b09-fd7f7e960636" />
 
 ## Health Bar (subject to change)
 <img alt="image" src="https://github.com/user-attachments/assets/50d00f61-247a-4446-8fa4-0ed057f8a316" />
