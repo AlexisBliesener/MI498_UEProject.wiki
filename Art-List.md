@@ -17,7 +17,7 @@
   - [x] Texture
 * Railings LxWxH 4m x .5m x 2m
   - [x] Model
-  - [ ] Texture
+  - [x] Texture
 * Ladders
   - [x] Model
   - [ ] Texture
@@ -32,7 +32,7 @@
   - [ ] Texture
 * Mast LxWxH 1x1x40 1x1x30
   - [x] Model 
-  - [ ] Texture
+  - [x] Texture
 * Doors LxWxH 3m x 1m x 3.7m
   - [x] Model
   - [x] Texture
@@ -44,7 +44,7 @@
   - [ ] Texture
 * Air plane motors LxWxH 20m x 10m x 10m
   - [x] Model
-  - [ ] Texture
+  - [x] Texture
 
 ### Yellow Light
 * Barrier (yellow light)
@@ -55,16 +55,16 @@
 ### Green Light
 * Cannons LxWxH 3.78 x 3.78 x 0.319 
   - [x] Model
-  - [ ] Texture
+  - [x] Texture
 * Cannon Balls LxWxH 0.6m x 0.6m x 0.6m
   - [x] Model
   - [ ] Texture
 * Bomb peices x3
   - [x] Model
-  - [ ] Texture
+  - [x] Texture
 * Bomb LxWxH 0.5m x 0.5m x 0.5m
   - [x] Model
-  - [ ] Texture
+  - [x] Texture
 * Health pickup LxWxH 0.3m x 0.3m x 0.5m 
   - [x] Model
   - [ ] Texture
@@ -106,19 +106,19 @@
   - [ ] Texture
 * Chains Link LxWxH 0.7m x 0.3m x 1m
   - [x] Model
-  - [ ] Texture
+  - [z] Texture
 * Crates & Open top Crates small 1m x 1m x 1m (stack) medium 1.5m x 1.5m x 1.5m large 3m x 3m x 3m
   - [x] Model
   - [x] Texture
 * Pirate flags LxWxH 4m x 2.5m x 0.1m
   - [x] Model
-  - [ ] Texture
+  - [x] Texture
 * Lighting (lamps/torches) LxWxH 0.5m x 0.5m x 1m
   - [x] Model
   - [x] Texture
 * Buckets LxWxH 0.3m x 0.3m x 0.3m
   - [x] Model
-  - [ ] Texture
+  - [x] Texture
 
 ### Yellow Light
 * Sack Bags (yellow light)
@@ -176,10 +176,10 @@
   - [ ] Texture
 * Harpoon gun
   - [x] Model
-  - [ ] Texture
+  - [x] Texture
 - Harpoon
   - [x] Model
-  - [ ] Texture
+  - [x] Texture
 - Rope
   - [x] Texture
 * Blunderbuss
@@ -194,7 +194,7 @@
 * Average guy model
   - [x] Model blockout
   - [x] Model high poly
-  - [ ] Texture
+  - [x] Texture
 * Swinging guy model
   - [x] Model blockout
   - [x] Model high poly
