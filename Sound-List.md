@@ -8,8 +8,8 @@
 - [x] Take damage
 - [x] Low health indicator
 - [x] Die
-- [ ] enter cannon
-- [ ] exit cannon
+- [x] enter cannon
+- [x] exit cannon
 
 ## Blunderbuss
 - [x] Primary Fire
@@ -20,7 +20,7 @@
 ## Sword
 - [x] Primary Fire
 - [x] Dash
-- [ ] Reload
+- [x] Reload
 
 ## Harpoon Gun
 - [x] Primary Fire
@@ -54,9 +54,14 @@
 - [x] Explode vault
 - [x] Loot pick up
 - [x] Open treasure chest
-- [ ] Health pickup
-- [ ] door open close
-- [ ] Exploding barrel
+- [x] Health pickup
+- [x] door open close
+- [x] Exploding barrel
+
+## Mission
+- [ ] Finished side mission
+- [ ] Mission objective change
+- [ ] Consistently collecting loot
 
 ## UI
 - [x] Button click
