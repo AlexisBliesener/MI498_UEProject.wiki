@@ -46,10 +46,10 @@
 - [x] Idle
 - [x] Took damage
 - [x] Died
-- [ ] Jump
-  - [ ] Start jump
-  - [ ] In air
-  - [ ] Land
+- [x] Jump
+  - [x] Start jump
+  - [x] In air
+  - [x] Land
 
 ## Average Enemy
 - [x] Primary attack
@@ -57,10 +57,10 @@
 - [x] Idle
 - [x] Took damage
 - [x] Died
-- [ ] Jump
-  - [ ] Start jump
-  - [ ] In air
-  - [ ] Land
+- [x] Jump
+  - [x] Start jump
+  - [x] In air
+  - [x] Land
 
 ## Swinging Enemy
 - [x] Primary attack
@@ -69,10 +69,10 @@
 - [x] Idle
 - [x] Took damage
 - [x] Died
-- [ ] Jump
-  - [ ] Start jump
-  - [ ] In air
-  - [ ] Land
+- [x] Jump
+  - [x] Start jump
+  - [x] In air
+  - [x] Land
 
 
 
