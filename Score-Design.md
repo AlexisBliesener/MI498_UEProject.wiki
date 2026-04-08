@@ -40,8 +40,8 @@ This will be where all information related to the scoring system is stored.
 - Airtime bonus for 3 minutes, with bomb modifier but NO other score: 24,000 pts. Players can't be airborne 100% of the time obviously, but assuming player doesn't really do anything else except finish the objective and hang out in the air, they should be able to get at least B rank without too much difficulty.
 
 ## Ranks
-- D rank: 25k or less points (literally not obtainable unless you fail to do the main mission)
-- C rank: 25k to 40k (seems like a big jump, but realistically getting it would mean avoiding almost any airtime, killing less than 30 enemies and doing NOTHING else, basically purposely avoiding most things in the game)
-- B rank: 40k to 55k (probably pretty normal for beginners, assumes some kills will be midair and/or player spends a decent chunk of time in the vault)
-- A rank: 55k to 75k (also a big jump, but most runs should land in here due to treasure pickups and midair/combo bonus)
-- S rank: More than 75k (will probably require bonus modifier stacking or spending a chunk of time in the vault plus picking up treasure on way down)
+- D rank: 49k or less points (literally not obtainable unless you fail to do the main mission)
+- C rank: 50k to 100k (seems like a big jump, but realistically getting it would mean avoiding almost any airtime, killing less than 30 enemies and doing NOTHING else, basically purposely avoiding most things in the game)
+- B rank: 100k to 150k (probably pretty normal for beginners, assumes some kills will be midair and/or player spends a decent chunk of time in the vault)
+- A rank: 150k to 200k (also a big jump, but most runs should land in here due to treasure pickups and midair/combo bonus)
+- S rank: More than 200k (will probably require bonus modifier stacking or spending a chunk of time in the vault plus picking up treasure on way down)
