@@ -26,10 +26,10 @@
   - [ ] Texture
 * Sails closed LxWxH 1x21x1 1x17x1
   - [x] Model
-  - [ ] Texture
+  - [x] Texture
 - Sails Open Rectangle sail LxWxH 17m x 0.1m x 8m Triangle sail LxWxH 15m x 0.1m x 9m
   - [x] Model
-  - [ ] Texture
+  - [x] Texture
 * Mast LxWxH 1x1x40 1x1x30
   - [x] Model 
   - [x] Texture
@@ -58,7 +58,7 @@
   - [x] Texture
 * Cannon Balls LxWxH 0.6m x 0.6m x 0.6m
   - [x] Model
-  - [ ] Texture
+  - [x] Texture
 * Bomb peices x3
   - [x] Model
   - [x] Texture
@@ -67,25 +67,25 @@
   - [x] Texture
 * Health pickup LxWxH 0.3m x 0.3m x 0.5m 
   - [x] Model
-  - [ ] Texture
+  - [x] Texture
 * Landing gear bars LxWxH 46m x 2m x 4m
   - [x] Model
   - [ ] Texture
 * Moving Platforms  LxWxH 5m x 5m x 0.25 m
   - [x] Model
-  - [ ] Texture
+  - [x] Texture
 * Moving Platform flight mechanism LxWxH 5m x 5m x extendable
   - [x] Model
-  - [ ] Texture
+  - [x] Texture
 * Levers LxH 0.5x0.8
   - [x] Model
-  - [ ] Texture
+  - [x] Texture
 * Steering wheel LxWxH 1m x 1m x 2m
   - [x] Model
   - [ ] Texture
 - Sand Bags LxWxH 0.5m x 0.5m x 1m LxWxH 1m x 1m x 1.5m LxWxH 1m x 2m x 1m
   - [x] Model
-  - [ ] Texture
+  - [x] Texture
 * Treasure chest LxWxH 1.8m x 1m x 1.2m
   - [x] Model
   - [ ] Texture
@@ -100,7 +100,7 @@
   - [x] Texture
 * Anchor LxWxH 3m x 1m x 4m
   - [x] Model
-  - [ ] Texture
+  - [x] Texture
 * Rope Ratlines LxWxH 12.5m x 0.5m x 25m 20m x 0.5m x 40m 30m x 0.5m x 60m
   - [x] Model
   - [ ] Texture
@@ -119,6 +119,9 @@
 * Buckets LxWxH 0.3m x 0.3m x 0.3m
   - [x] Model
   - [x] Texture
+* Rope Pile 
+  - [ ] Model
+  - [ ] Texture
 
 ### Yellow Light
 * Sack Bags (yellow light)
@@ -131,9 +134,6 @@
   - [ ] Model
   - [ ] Texture
 * Piles of loot / gears not pickups (yellow light)
-  - [ ] Model
-  - [ ] Texture
-* Rope Pile (yellow light)
   - [ ] Model
   - [ ] Texture
 * Bottles (yellow light)
@@ -170,7 +170,7 @@
 * Player model (and weapon arm base) 1.85m Tall
   - [x] Model blockout
   - [x] Model high poly
-  - [ ] Texture
+  - [x] Texture
 * Prosthetic Connection
   - [x] Model
   - [ ] Texture
@@ -198,14 +198,14 @@
 * Swinging guy model
   - [x] Model blockout
   - [x] Model high poly
-  - [ ] Texture
+  - [x] Texture
 * Brute model
   - [x] Model blockout
   - [x] Model high poly
-  - [ ] Texture
+  - [x] Texture
 * Pistol (for average guy)
   - [x] Model
-  - [ ] Texture
+  - [x] Texture
 * Bomb (for swinging guy)
   - [x] Model
   - [ ] Texture
