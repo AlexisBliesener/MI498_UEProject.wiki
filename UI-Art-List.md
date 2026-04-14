@@ -7,7 +7,7 @@
 * [**Other**](#Other)
 
 # HUD
-- [ ] Damage Indicator
+- [x] Damage Indicator
 - [x] Blunderbuss Ammo
 - [x] Sword Dash Charges
 - [x] Banner
@@ -22,39 +22,33 @@
 - [x] Score Icon
 - [x] Timer
 - [ ] Side Mission Icons
-  - [ ] 1
-  - [ ] 2
-  - [ ] 3
-  - [ ] 4
-  - [ ] 5
+  - [x] 1
+  - [x] 2
+  - [x] 3
+  - [x] 4
+  - [x] 5
   - [ ] 6
 - [ ] Health Bar
 - [x] Crosshairs
   - [x] Blunderbuss
   - [x] Sword
   - [x] Harpoon Gun
-- [ ] Letter grade
 - [x] Tab Icon
 
 # Score Screen
-- [ ] Background
-- [ ] Letter grade
-- [ ] Arrow buttons
-- [ ] Final score image
-
-# Fail Screen
-- [ ] Arrow indicators
+- [x] Arrow buttons
+- [x] Final score image
 
 # Main Menu
-- [ ] Background
+- [x] Background
 - [ ] Title
 
 # Pause Menu / Settings
 - [x] Transparent map background
 - [x] Transparent map button
-- [ ] Scroll bar
-- [ ] On sound icon
-- [ ] Off sound icon
+- [x] Scroll bar
+- [x] On sound icon
+- [x] Off sound icon
 
 # Other
 - [ ] Logo
