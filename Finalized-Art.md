@@ -40,8 +40,9 @@
 <img alt="image" src="https://github.com/user-attachments/assets/bff05451-43b0-4f9b-9636-62ef260ebfd9" />
 
 ## Swinging Enemy
-<img alt="image-12" src="https://github.com/user-attachments/assets/e875bc71-06af-47ba-abeb-10229b08a331" />
-<img  alt="image" src="https://github.com/user-attachments/assets/ce2c9e13-674f-4d62-9c0a-3b6e7a56f26b" />
+<img  alt="image" src="https://github.com/user-attachments/assets/dca0b0ac-b9f5-4862-9494-ada10895ba73" />
+<img alt="image" src="https://github.com/user-attachments/assets/496a6cbc-a18f-4f21-ac27-c6ced9b60f7e" />
+
 
 ## Swinging Enemy Bomb
 <img alt="swingingbomb" src="https://github.com/user-attachments/assets/2d72c43c-9fa0-4c2b-b882-1c81f9a71116" />
