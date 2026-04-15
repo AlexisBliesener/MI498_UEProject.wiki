@@ -51,7 +51,7 @@
 ![Screenshot_2026-03-17_023325 png](https://github.com/user-attachments/assets/c7cf3b85-f468-4c87-bd10-464e009e7033)
 
 ## Health Pickup
-<img alt="image" src="https://github.com/user-attachments/assets/840ca370-3d4b-4d64-b1ce-de52e24e7efd" />
+<img alt="image" src="https://github.com/user-attachments/assets/217d7807-a20a-4eac-b356-26d80ed91368" />
 
 ## Cannon
 <img alt="image-19" src="https://github.com/user-attachments/assets/8911d748-f103-4a7a-9caa-48bd76ff021d" />
