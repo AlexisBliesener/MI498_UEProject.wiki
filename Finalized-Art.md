@@ -57,7 +57,7 @@
 <img alt="image-19" src="https://github.com/user-attachments/assets/8911d748-f103-4a7a-9caa-48bd76ff021d" />
 
 ## Lever 
-<img alt="image" src="https://github.com/user-attachments/assets/d946e529-bf2b-4ebb-a3c2-d081dd36f137" />
+<img alt="image" src="https://github.com/user-attachments/assets/5724f7d5-da44-41ef-843f-d2140577ac3c" />
 
 ## Loot Pile 
 <img alt="image" src="https://github.com/user-attachments/assets/182fab07-3f6e-4eaf-90f1-72518d3fe230" />
@@ -72,8 +72,8 @@
 <img alt="image" src="https://github.com/user-attachments/assets/60d0a699-e7ae-48ef-839f-d1f92c835e68" />
 
 ## Moving Platform
-<img alt="image" src="https://github.com/user-attachments/assets/5d76eaf3-a570-4ccb-abae-9f5a8fab1914" />
-<img alt="image" src="https://github.com/user-attachments/assets/e5a968f2-a04b-4f35-b968-c591a6ea0114" />
+<img alt="image" src="https://github.com/user-attachments/assets/a40aa32a-b264-494e-8e0b-0364029f34c4" />
+<img alt="image" src="https://github.com/user-attachments/assets/ecc75ad9-d0d3-4b9d-9b86-6a6a58c0785f" />
 
 ## Door
 <img alt="image-24" src="https://github.com/user-attachments/assets/fd5b1d91-d908-41bd-a02c-b8a0e81d837a" />
