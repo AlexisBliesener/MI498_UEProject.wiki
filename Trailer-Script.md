@@ -8,4 +8,7 @@
 
 ## Lines for the trailer
 - "Ahoy there Captains! I be yer first mate, and I'll a show ya the ropes."
-- 
+- "Up here in the clouds, it's a dangerous place!"
+- "These 'er ships are filled to da sails with some uh... unsavory types"
+- "But, it's also home to gunpowder, cogs n gold, and sweet, sweet treasure!"
+- "So... Get a ready te take to the skies aboard this 'er ship, and plunder the clouds in: Skybooter!"
