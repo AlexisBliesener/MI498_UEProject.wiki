@@ -6,6 +6,12 @@ The player blueprint is located in the MissionSystem folder and is called BP_Mis
 
 ## Variables
 ### Mission Controller
+- Cloud Spawner
+  - Should be found in level, handles after vault explosion, clouds explosions rotations
+- Vault Treasure
+  - Should be found in level, the treasure in the vault
+- Outside Vault door
+  - The door that leads into the vault battle room
 - Bomb Pieces
   - Bomb piece actors required for Stage One completion
 - Vault Door
@@ -24,6 +30,12 @@ The player blueprint is located in the MissionSystem folder and is called BP_Mis
   - The bomb that will explode the vault
 - Ships
   - The Ship blueprints holding all peices of the ships
+- Ships to Rotate
+  - Ships to rotate to any directions after vault explosion
+- Ship Path Back
+  - Ships that are needed to get back after vault explosion
+- Vault Beacon
+  - The beacon that shows where the vault room is
 - Stage Three Additional Time
   - How much additional time the player will get to complete stage three, in seconds
 - Time in Vault to Collect Single Loot
