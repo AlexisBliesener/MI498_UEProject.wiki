@@ -5,7 +5,7 @@
 - Have the player jump into a cannon and fire to the first ship.
 - Show off the player struggling/dying to enemies, to sync up with the audio.
 - Show the exploding barrels, treasures chests, and the inside of the vault room, all in time with the audio.
-- ~~Once we have the bomb blowing up cinematic, show that off as well.~~
+- Once we have the bomb blowing up cinematic, show that off as well.
 - Have the player dominate a few enemies, blasting them off the side, slicing a few apart, and swinging/blasting around at high speeds
 - Have a swing animation/something swing across the screen, like a rope and cut to the main menu where the name of the game is present in time with the narration saying the name out loud.
 
