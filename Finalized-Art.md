@@ -117,7 +117,7 @@
 <img alt="image" src="https://github.com/user-attachments/assets/543b7a81-9220-4a5d-b0e0-19c5935d91fe" />
 
 ## Ladder
-<img alt="image" src="https://github.com/user-attachments/assets/5a8c4b36-e55b-44c5-8514-13167f9e0a37" />
+<img alt="image" src="https://github.com/user-attachments/assets/ca293f39-850a-4a4b-94fb-9fb9bb42b4f7" />
 
 ## Mast and Sails
 <img alt="image" src="https://github.com/user-attachments/assets/52784400-bac4-49e6-8793-f2d86d22d8be" />
