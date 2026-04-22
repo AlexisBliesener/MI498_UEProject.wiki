@@ -44,7 +44,7 @@
 <img alt="image" src="https://github.com/user-attachments/assets/496a6cbc-a18f-4f21-ac27-c6ced9b60f7e" />
 
 ## Swinging Enemy Bomb
-<img alt="swingingbomb" src="https://github.com/user-attachments/assets/2d72c43c-9fa0-4c2b-b882-1c81f9a71116" />
+<img alt="image" src="https://github.com/user-attachments/assets/d4d2cbeb-9cf0-4b2d-bb04-7c725b0e361e" />
 
 # Interactables
 ## Bomb
