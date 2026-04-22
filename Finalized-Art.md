@@ -154,4 +154,8 @@
 ## Rope and Pulley
 <img alt="image" src="https://github.com/user-attachments/assets/6d503923-cf3c-4145-b4e6-3dfd37f34414" />
 
+## Rope Piles
+<img alt="image" src="https://github.com/user-attachments/assets/708f2e19-190a-4fe4-bf01-0214ae5d935c" />
+
+
 
