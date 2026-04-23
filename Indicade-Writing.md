@@ -3,7 +3,12 @@ Descriptions for what is needed for each category is in the task card.
 
 ## Short Game Description
 
+Skybooter is a first-person shooter where you swing your way through the clouds as a self-made pirate, attempting to steal your next big score from a convoy of other pirates by moving quickly with your specially made appendages for quick, high flying movement.
+
 ## Long Game Description
+
+Skybooter is a first-person shooter that takes place high above the traditional seas where you would find such unsavory individuals. Through the power of new technology, pirates have taken to the skies for unlimited freedom and even more daring adventures. You play as a pirate captain named Saoirse Skye, who has a few missing limbs, but she doesn’t let that slow her down. Instead of just using a classic hook for a hand, she uses the opportunity to push the bounds of adventure, using unique weapons such as a grappling hook, blunderbuss, and sword attachments on her right arm. Captain Skye is able to use these tools to swing, blast, and slash her way through the level, creating high-flying speeds that would normally be impossible. Use these as well as the cannons placed around the map to fly around, taking down scallywags, plundering anything not bolted down, and carving yourself a legacy in Skybooter!
+
 
 ## Tags
 - First-person shooter
