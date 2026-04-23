@@ -9,6 +9,7 @@
 - [Capacity](https://docs.google.com/spreadsheets/d/1PjOKKvoBMAUSc57elyWoV5I5Wh5AvZTtBP-l0ulq6Mg/edit?usp=sharing)
 - [[How to Log Bugs]]
 - [[Trailer Script]]
+- [[Indicade Writing]]
 
 
 ## Design
