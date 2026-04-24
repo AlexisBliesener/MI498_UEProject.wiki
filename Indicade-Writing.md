@@ -25,4 +25,6 @@ Only one that isn't writing. Leave link to uploaded video here.
 
 ## Artistic Statement
 
+Skybooter was created to deliver a feeling of high flying adventure and creative freedom of movement. We really want people to feel smart and engaged whenever they are moving around, until using your tools of attack are just as vital for moving around the level. We also wanted to create a realistic style level to allow the player to fly around in, and really sell this feeling of being high in the clouds on this epic adventure with minimal limitations once you’re able to fully take hold of the movement system. To accomplish this, we emphasized that the player has made their own homemade tools, through the deadly prosthetics attached to her arm, allowing her to perform aerial maneuvers far beyond what could normally be done by a human. Due to this, she’s a class above everyone else around her, and we hope the players are able to really feel that power whenever they are swinging around the masts of these ships and blasting enemies over the rails. 
+
 ## Statement of Innovation
