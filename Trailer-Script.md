@@ -16,3 +16,6 @@
 - "But, it's also home to gunpowder, cogs n gold, and sweet, sweet treasure!"
 - "Swing, slash, and blast yer way around this high-flying scene to swindle these scurvy dogs, and claim yer own legacy."
 - "So... Get a ready te take to the skies aboard this 'er ship, and plunder the clouds in: Skybooter!"
+
+## Voice Over
+https://drive.google.com/drive/folders/17UAXwCtK-1H3LeNUhGfwUb_T-1XKJj1E
