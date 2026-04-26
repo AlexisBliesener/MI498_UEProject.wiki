@@ -3,10 +3,11 @@ Descriptions for what is needed for each category is in the task card.
 
 ## Short Game Description
 
-Skybooter is a first-person shooter where you swing your way through the clouds as a self-made pirate, attempting to steal your next big score from a convoy of other pirates by moving quickly with your specially made appendages for quick, high flying movement.
+Skybooter is a first-person shooter where you swing your way through the clouds as a self-made pirate, attempting to steal your next big score from a convoy of unsavory scallywags by moving quickly with your specially made appendages for quick, high flying movement.
 
 Alexis comments:
 - maybe a different description than "other pirates"
+ - Complete
 
 ## Long Game Description
 
