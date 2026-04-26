@@ -7,7 +7,7 @@ Skybooter is a first-person shooter where you swing your way through the clouds 
 
 Alexis comments:
 - maybe a different description than "other pirates"
- - Complete
+  - Complete
 
 ## Long Game Description
 
@@ -22,11 +22,11 @@ Skybooter is a first-person shooter that takes place high above the traditional 
 - Single player
 - Fast-Paced
 - Atmospheric
-- Cyborg
 - Heist
 
 Alexis comments:
 - I think cyborg might see to sci fi?
+  - Complete
 
 ## Video Documentation
 Only one that isn't writing. Leave link to uploaded video here.
@@ -42,6 +42,10 @@ Alexis comments:
 - this makes her sound rich to me (I do understand what your going for but I dont think "class above" necessarily sells it?) "she’s a class above everyone else around her,"
 - perchance take a look at how many times really is used
 
+
+From  Tristan: 
+ - Complete
+
 ## Statement of Innovation
 
 This game pushed a lot of boundaries for a student made-project, with a team composed mostly of people that haven’t used Unreal before. For starters, our technical designers had to work around a way to get enemies to move around on moving ships, where the navigation mesh would constantly be moving around. To fix this, they created a hidden duplicate nav-mesh, and then translated enemy movements from a stationary boat to the one that moved around, allowing us to keep our enemies moving in time with far less technical impact, allowing the game to run smoother, and the player feel as if they are in an environment that feels like humans have gotten used to. To really sell our avatar, we made sure to put just as much care into our player model, despite it being a first-person game. We did this so that in certain moments we could pull back from the view, and show off the player character. This also created the challenge for our animator to make animations that worked in both first person and third person, but it’s one that they readily took on and rose to the occasion for. We also really wanted to sell the artistic version of the player moving around under the pretense of using homemade contraptions, so each weapon doubling as a movement tool in some way was a big priority for us, and it’s one that eventually helped us realize the full, rag-tag feeling that pirates often have, even more so in our new setting, high above the clouds.
@@ -52,3 +56,6 @@ Alexis comments:
 - should we be using "we" instead of "they" as our pronoun? "To fix this, they created a hidden duplicate nav-mesh,"
 - using "feel" twice in this sentence is breaking the flow a bit for me "and the player feel as if they are in an environment that feels like humans have gotten used to."
 - Im not sure how I feel about the wording of this "and the player feel as if they are in an environment that feels like humans have gotten used to." Maybe say something more along the lines of making the enemies feel like they know the area? Thats kinda already what your saying but I think the wording could be stronger.
+
+Tristan:
+ - Complete
