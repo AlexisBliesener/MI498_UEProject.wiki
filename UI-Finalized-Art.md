@@ -20,3 +20,6 @@ Active (will land on something) crosshairs in the top row, inactive on the botto
 
 ## Objective Icons
 <img  alt="image" src="https://github.com/user-attachments/assets/60c45a2e-ba75-4c2d-ac1e-cef0583b6ffe" />
+
+## App Icon 
+<img  alt="image" src="https://github.com/user-attachments/assets/4035c847-9f52-4179-8939-20ba8c4d6b8b" />
