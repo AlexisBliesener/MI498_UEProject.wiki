@@ -29,7 +29,7 @@ Alexis comments:
   - Complete
 
 ## Video Documentation
-Only one that isn't writing. Leave link to uploaded video here.
+https://youtu.be/gkel1kJ7fv8
 
 ## Artistic Statement
 
