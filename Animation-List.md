@@ -65,6 +65,7 @@
 ## Swinging Enemy
 - [x] Primary attack
 - [x] Secondary attack
+- [x] Jog
 - [x] Swing from rope
 - [x] Idle
 - [x] Took damage
