@@ -8,9 +8,9 @@ Daringly leading her crew on these rag-tag excursions, Saoirse Skye is a 'cyborg
 ## Important other characters
 - Helmsman/First Mate (yellow light)
 
-- Rigging Master (yellow light)
+- ~Rigging Master (yellow light)~
 
-- Weapons Specialist (yellow light)
+- ~Weapons Specialist (yellow light)~
 
 ## Enemy Characters
 - Average Crew Member
